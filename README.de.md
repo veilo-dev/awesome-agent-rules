@@ -12,7 +12,7 @@
 <img src="https://img.shields.io/badge/Quelldateien-w%C3%B6chentlich%20gepr%C3%BCft-38bdf8?style=flat-square&amp;labelColor=161b29" alt="Quelldateien: wöchentlich geprüft">
 <img src="https://img.shields.io/badge/zuletzt%20gepr%C3%BCft-2026--12--24-64748b?style=flat-square&amp;labelColor=161b29" alt="zuletzt geprüft: 2026-12-24"><br>
 <a href="https://www.veilo.dev/resources/agent-rules"><img src="https://img.shields.io/badge/Website-suchen%20und%20filtern-a78bfa?style=flat-square&amp;labelColor=161b29" alt="Website: suchen und filtern"></a>
-<a href="https://www.veilo.dev/go/x?from=repo"><img src="https://img.shields.io/badge/folgen-%40yanqingbuilds-0f1419?style=flat-square&amp;labelColor=161b29&amp;logo=x" alt="folgen: @yanqingbuilds"></a>
+<a href="https://www.veilo.dev/go/x?from=repo_rules_top"><img src="https://img.shields.io/badge/folgen-%40yanqingbuilds-0f1419?style=flat-square&amp;labelColor=161b29&amp;logo=x" alt="folgen: @yanqingbuilds"></a>
 </p>
 
 <div align="center">
@@ -28,6 +28,8 @@ Installiere diese Liste als Skill in Claude Code, Cursor oder Codex und lass dei
 ```bash
 npx skills add veilo-dev/awesome-agent-rules
 ```
+
+> Klick oben rechts auf **⭐ Star** und **Watch → Custom → Releases**, dann benachrichtigt dich GitHub, sobald neue Regelsammlungen veröffentlicht werden. Die wöchentliche Auswahl mit Einordnung gibt es auf X bei **[@yanqingbuilds](https://www.veilo.dev/go/x?from=repo_rules_cta)** (Projekt-News: **[@veilodev](https://x.com/veilodev)**).
 
 ## 🔄 Update-Status und Repositorys mit den meisten Sternen
 
@@ -70,6 +72,8 @@ Der erste Sterne-Stand wurde am 2026-12-24 erfasst. Veränderungen und Neuzugän
 <sub>📄 AGENTS.md · TypeScript · 6.5 KB</sub></td>
 </tr>
 </table>
+
+Eine Regel gefunden, die du übernehmen möchtest? Ein ⭐ Star hilft anderen, die Liste zu finden; neue Funde gibt es auf X bei [@yanqingbuilds](https://www.veilo.dev/go/x?from=repo_rules_mid).
 
 ## 📚 Inhalt
 
@@ -1832,6 +1836,20 @@ Verlangt Git-Worktrees für die Arbeit an Branches, die Prüfung auf vorhandene 
 Die Regeldateien bleiben in ihren Repositorys und unterliegen deren Lizenz. Diese Liste enthält nur kurze Zusammenfassungen, Fakten und Links. Die Lizenzhinweise dienen der schnellen Orientierung und sind keine Rechtsberatung.
 
 Die Zusammenfassungen schreibt ein Modell; sie können fehlerhaft oder veraltet sein. Lies die Originaldatei, bevor du eine Regel übernimmst oder einen Befehl ausführst. Die Vorschaukarten werden aus den hier gezeigten Daten erzeugt.
+
+## 🔗 Schwesterverzeichnisse für Open Source
+
+Von denselben Maintainern, nach derselben belegbasierten Methode:
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/veilo-dev/awesome-open-source-ai-tools"><b>Ausgewählte Open-Source-KI-Tools</b></a><br>
+160+ KI-Tools, die jeweils mindestens drei verschiedene Nutzer auf Reddit oder Hacker News in mindestens drei verschiedenen Threads anderen empfohlen haben. Ankündigungsposts und Eigenwerbung zählen nicht.<br>
+<sub><a href="https://github.com/veilo-dev/awesome-open-source-ai-tools">⭐ Auf GitHub mit Star markieren</a> · <a href="https://www.veilo.dev/resources/open-source-ai-tools">suchen und filtern</a></sub></td>
+</tr>
+</table>
+
+Neue Funde jede Woche auf X: [@yanqingbuilds](https://www.veilo.dev/go/x?from=repo_rules_foot) folgen.
 
 ## ✉️ Repository vorschlagen oder entfernen lassen
 

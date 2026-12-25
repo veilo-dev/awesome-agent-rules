@@ -12,7 +12,7 @@
 <img src="https://img.shields.io/badge/source%20files-re--checked%20weekly-38bdf8?style=flat-square&amp;labelColor=161b29" alt="source files: re-checked weekly">
 <img src="https://img.shields.io/badge/last%20checked-2026--12--24-64748b?style=flat-square&amp;labelColor=161b29" alt="last checked: 2026-12-24"><br>
 <a href="https://www.veilo.dev/resources/agent-rules"><img src="https://img.shields.io/badge/website-browse%20and%20filter-a78bfa?style=flat-square&amp;labelColor=161b29" alt="website: browse and filter"></a>
-<a href="https://www.veilo.dev/go/x?from=repo"><img src="https://img.shields.io/badge/follow-%40yanqingbuilds-0f1419?style=flat-square&amp;labelColor=161b29&amp;logo=x" alt="follow: @yanqingbuilds"></a>
+<a href="https://www.veilo.dev/go/x?from=repo_rules_top"><img src="https://img.shields.io/badge/follow-%40yanqingbuilds-0f1419?style=flat-square&amp;labelColor=161b29&amp;logo=x" alt="follow: @yanqingbuilds"></a>
 </p>
 
 <div align="center">
@@ -28,6 +28,8 @@ Install this list as a skill in Claude Code, Cursor or Codex, then ask your agen
 ```bash
 npx skills add veilo-dev/awesome-agent-rules
 ```
+
+> Click **⭐ Star** and **Watch → Custom → Releases** at the top right, and GitHub notifies you whenever new rule sets are released. For the weekly picks explained, follow **[@yanqingbuilds](https://www.veilo.dev/go/x?from=repo_rules_cta)** on X (project news: **[@veilodev](https://x.com/veilodev)**).
 
 ## 🔄 Update Status & Most-Starred
 
@@ -70,6 +72,8 @@ The first star snapshot was taken on 2026-12-24. Star changes and new entries ap
 <sub>📄 AGENTS.md · TypeScript · 6.5 KB</sub></td>
 </tr>
 </table>
+
+Found a rule worth borrowing? Leave a ⭐ Star so others find it too, and follow [@yanqingbuilds](https://www.veilo.dev/go/x?from=repo_rules_mid) on X for the next ones.
 
 ## 📚 Contents
 
@@ -1832,6 +1836,20 @@ Requires git worktrees for branch work, an existing-PR check before starting iss
 The rule files stay in their own repositories, under those repositories' licences. This list carries only short summaries, facts and links. Licence notes are a quick orientation, not legal advice.
 
 Summaries are written by a model and can be wrong or out of date. Read the original file before you copy a rule or run a command. Preview cards are generated from the facts shown here.
+
+## 🔗 Sister Open-Source Directories
+
+Built by the same maintainers with the same evidence-first method:
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/veilo-dev/awesome-open-source-ai-tools"><b>Awesome Open-Source AI Tools</b></a><br>
+160+ AI tools that at least three different people on Reddit or Hacker News recommended to someone else, in at least three separate threads. Launch posts and self-promotion are not counted.<br>
+<sub><a href="https://github.com/veilo-dev/awesome-open-source-ai-tools">⭐ Star on GitHub</a> · <a href="https://www.veilo.dev/resources/open-source-ai-tools">browse and filter</a></sub></td>
+</tr>
+</table>
+
+New finds every week on X: follow [@yanqingbuilds](https://www.veilo.dev/go/x?from=repo_rules_foot).
 
 ## ✉️ Suggest or remove a repository
 

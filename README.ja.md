@@ -12,7 +12,7 @@
 <img src="https://img.shields.io/badge/%E5%85%83%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB-%E6%AF%8E%E9%80%B1%E5%86%8D%E7%A2%BA%E8%AA%8D-38bdf8?style=flat-square&amp;labelColor=161b29" alt="元ファイル: 毎週再確認">
 <img src="https://img.shields.io/badge/%E6%9C%80%E7%B5%82%E7%A2%BA%E8%AA%8D-2026--12--24-64748b?style=flat-square&amp;labelColor=161b29" alt="最終確認: 2026-12-24"><br>
 <a href="https://www.veilo.dev/resources/agent-rules"><img src="https://img.shields.io/badge/%E3%82%A6%E3%82%A7%E3%83%96%E3%82%B5%E3%82%A4%E3%83%88-%E7%B5%9E%E3%82%8A%E8%BE%BC%E3%81%BF%E6%A4%9C%E7%B4%A2-a78bfa?style=flat-square&amp;labelColor=161b29" alt="ウェブサイト: 絞り込み検索"></a>
-<a href="https://www.veilo.dev/go/x?from=repo"><img src="https://img.shields.io/badge/%E3%83%95%E3%82%A9%E3%83%AD%E3%83%BC-%40yanqingbuilds-0f1419?style=flat-square&amp;labelColor=161b29&amp;logo=x" alt="フォロー: @yanqingbuilds"></a>
+<a href="https://www.veilo.dev/go/x?from=repo_rules_top"><img src="https://img.shields.io/badge/%E3%83%95%E3%82%A9%E3%83%AD%E3%83%BC-%40yanqingbuilds-0f1419?style=flat-square&amp;labelColor=161b29&amp;logo=x" alt="フォロー: @yanqingbuilds"></a>
 </p>
 
 <div align="center">
@@ -28,6 +28,8 @@
 ```bash
 npx skills add veilo-dev/awesome-agent-rules
 ```
+
+> 右上の **⭐ Star** と **Watch → Custom → Releases** を押しておくと、新しいルール集が公開されるたびに GitHub から通知が届きます。毎週の注目項目の解説は X の **[@yanqingbuilds](https://www.veilo.dev/go/x?from=repo_rules_cta)** で（プロジェクトのお知らせは **[@veilodev](https://x.com/veilodev)**）。
 
 ## 🔄 更新状況とスター数上位
 
@@ -70,6 +72,8 @@ npx skills add veilo-dev/awesome-agent-rules
 <sub>📄 AGENTS.md · TypeScript · 6.5 KB</sub></td>
 </tr>
 </table>
+
+参考になるルールは見つかりましたか。⭐ Star を付けると、ほかの人にも届きやすくなります。新着は X の [@yanqingbuilds](https://www.veilo.dev/go/x?from=repo_rules_mid) で紹介しています。
 
 ## 📚 目次
 
@@ -1832,6 +1836,20 @@ pull request には、実際の変更前後の出力とユーザー向けのタ�
 ルールファイルは各リポジトリに置かれたままで、そのリポジトリのライセンスが適用されます。このリストに載せているのは短い要約、事実情報、リンクだけです。ライセンスの注記は目安であり、法的助言ではありません。
 
 要約はモデルが書いたもので、誤りや古い内容を含むことがあります。ルールを流用したりコマンドを実行したりする前に、元ファイルを確認してください。プレビューカードは、ここに載せた情報から生成しています。
+
+## 🔗 姉妹オープンソースディレクトリ
+
+同じメンテナーが、同じく根拠を重視する方法でまとめています。
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/veilo-dev/awesome-open-source-ai-tools"><b>オープンソース AI ツール厳選集</b></a><br>
+160+ 件の AI ツールを収録。いずれも、Reddit または Hacker News の 3 人以上のユーザーが 3 つ以上の別々のスレッドで他の人に薦めたものです。公開告知の投稿と自己宣伝は数えていません。<br>
+<sub><a href="https://github.com/veilo-dev/awesome-open-source-ai-tools">⭐ GitHub で Star を付ける</a> · <a href="https://www.veilo.dev/resources/open-source-ai-tools">絞り込み検索</a></sub></td>
+</tr>
+</table>
+
+毎週の新着は X で紹介しています：[@yanqingbuilds](https://www.veilo.dev/go/x?from=repo_rules_foot) をフォロー。
 
 ## ✉️ リポジトリの推薦・掲載取り下げ
 

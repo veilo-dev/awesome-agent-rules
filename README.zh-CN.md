@@ -12,7 +12,7 @@
 <img src="https://img.shields.io/badge/%E6%9D%A5%E6%BA%90%E6%96%87%E4%BB%B6-%E6%AF%8F%E5%91%A8%E5%A4%8D%E6%9F%A5-38bdf8?style=flat-square&amp;labelColor=161b29" alt="来源文件: 每周复查">
 <img src="https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%A3%80%E6%9F%A5-2026--12--24-64748b?style=flat-square&amp;labelColor=161b29" alt="最近检查: 2026-12-24"><br>
 <a href="https://www.veilo.dev/resources/agent-rules"><img src="https://img.shields.io/badge/%E7%BD%91%E7%AB%99-%E5%9C%A8%E7%BA%BF%E7%AD%9B%E9%80%89-a78bfa?style=flat-square&amp;labelColor=161b29" alt="网站: 在线筛选"></a>
-<a href="https://www.veilo.dev/go/x?from=repo"><img src="https://img.shields.io/badge/%E5%85%B3%E6%B3%A8-%40yanqingbuilds-0f1419?style=flat-square&amp;labelColor=161b29&amp;logo=x" alt="关注: @yanqingbuilds"></a>
+<a href="https://www.veilo.dev/go/x?from=repo_rules_top"><img src="https://img.shields.io/badge/%E5%85%B3%E6%B3%A8-%40yanqingbuilds-0f1419?style=flat-square&amp;labelColor=161b29&amp;logo=x" alt="关注: @yanqingbuilds"></a>
 </p>
 
 <div align="center">
@@ -28,6 +28,8 @@
 ```bash
 npx skills add veilo-dev/awesome-agent-rules
 ```
+
+> 点右上角的 **⭐ Star** 和 **Watch → Custom → Releases**，每次有新的规则集发布，GitHub 都会通知你。想看每周精选解读，可以在 X 关注 **[@yanqingbuilds](https://www.veilo.dev/go/x?from=repo_rules_cta)**（项目动态：**[@veilodev](https://x.com/veilodev)**）。
 
 ## 🔄 更新状态与高星仓库
 
@@ -70,6 +72,8 @@ npx skills add veilo-dev/awesome-agent-rules
 <sub>📄 AGENTS.md · TypeScript · 6.5 KB</sub></td>
 </tr>
 </table>
+
+找到了值得借鉴的实战规则？顺手点一颗 ⭐ Star，让更多人看到；新发现会先发在 X：[@yanqingbuilds](https://www.veilo.dev/go/x?from=repo_rules_mid)。
 
 ## 📚 目录
 
@@ -1832,6 +1836,20 @@ npx skills add veilo-dev/awesome-agent-rules
 规则文件仍留在各自的仓库里，适用该仓库的许可证。本清单只提供简短概括、事实信息和链接。许可证提示只供快速参考，不构成法律意见。
 
 概括由模型撰写，可能有误或过时。照搬规则或运行命令之前，请先阅读原文件。预览卡片根据本页列出的信息生成。
+
+## 🔗 姊妹开源合集
+
+同一批维护者，用同样看证据的方法整理：
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/veilo-dev/awesome-open-source-ai-tools"><b>开源 AI 工具精选</b></a><br>
+160+ 个 AI 工具，每个都有至少 3 位不同的 Reddit 或 Hacker News 用户在至少 3 个不同的讨论串里推荐给别人。发布帖和自我推广不计。<br>
+<sub><a href="https://github.com/veilo-dev/awesome-open-source-ai-tools">⭐ 去 GitHub 点 Star</a> · <a href="https://www.veilo.dev/resources/open-source-ai-tools">在线筛选</a></sub></td>
+</tr>
+</table>
+
+每周的新发现都发在 X：关注 [@yanqingbuilds](https://www.veilo.dev/go/x?from=repo_rules_foot)。
 
 ## ✉️ 推荐或撤下仓库
 
