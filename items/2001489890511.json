@@ -1,0 +1,29 @@
+{
+ "cat": "safety",
+ "for_who": "C++, Go and Java contributors running iOS user space on arm64 Android.",
+ "hardware": "AGENTS.md · C++ · 12.2 KB",
+ "id": "2001489890511",
+ "install": "scripts/test-guest.sh",
+ "language": "C++",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No firmware files, extracted or disassembled content, keys, protection bypasses, GPL-incompatible or Apple open-source code; nothing committed from work or build directories.",
+ "name": "tiann/iDroid",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "iOS",
+  "Android"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 12498,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 20439,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/tiann/iDroid",
+ "users": 1,
+ "what": "Forbids committing Apple firmware material or copied Apple code, requires SPDX headers and DCO sign-off, and maps kernel, app, GPU and guest directories."
+}

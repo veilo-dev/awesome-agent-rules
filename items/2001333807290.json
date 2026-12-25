@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Teams building a plugin marketplace UI for non-technical users, with Chinese and English copy.",
+ "hardware": "AGENTS.md · TypeScript · 5.6 KB",
+ "id": "2001333807290",
+ "install": "",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No internal jargon in the UI, no warnings for routine states, no errors without next steps, no confirmations for reversible actions, never presenting unscanned as safe.",
+ "name": "dsh-market/dsh-market",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 5743,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 15398,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/dsh-market/dsh-market",
+ "users": 1,
+ "what": "Requires product, feature and UI changes to pass plain-language, quiet-by-default, actionable-error and acceptance-checklist rules aimed at ordinary users."
+}

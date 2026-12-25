@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to an NGINX-based WAF with Python, Lua and Docker components",
+ "hardware": "AGENTS.md · Python · 11.8 KB",
+ "id": "200203456148",
+ "install": "",
+ "language": "Python",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "Never commit secrets; never edit or commit the generated installer dist directory.",
+ "name": "bunkerity/bunkerweb",
+ "platforms": [
+  "Linux"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 12060,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 11442,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/bunkerity/bunkerweb",
+ "users": 1,
+ "what": "Maps BunkerWeb's scheduler, API, UI, database, Lua pipeline and plugin layout, and sets pre-commit linting, YAML integration specs and commit conventions."
+}

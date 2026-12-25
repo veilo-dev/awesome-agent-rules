@@ -1,0 +1,26 @@
+{
+ "cat": "workflow",
+ "for_who": "JavaScript library contributors and AI agents preparing axios pull requests",
+ "hardware": "AGENTS.md · JavaScript · 15.3 KB",
+ "id": "20023088740",
+ "install": "npm run lint",
+ "language": "JavaScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No hand edits to generated output, no undiscussed runtime dependencies, no raw Error throws, no in-place config mutation; outsiders cannot change dependencies or workflows.",
+ "name": "axios/axios",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 15633,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 109546,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/axios/axios",
+ "users": 1,
+ "what": "Requires a prerelease changelog entry, listed local checks and regression tests for every pull request, plus module boundaries and security guards for axios code."
+}

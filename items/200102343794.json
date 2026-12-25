@@ -1,0 +1,28 @@
+{
+ "cat": "architecture",
+ "for_who": "C++ contributors to the Apache bRPC RPC framework using Make, CMake or Bazel",
+ "hardware": "CLAUDE.md + AGENTS.md · C++ · 8.2 KB",
+ "id": "200102343794",
+ "install": "cmake -B build -DBUILD_UNIT_TESTS=ON && cmake --build build -j6 && cd build && ctest",
+ "language": "C++",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Keep protocol-specific code out of core files, don't hide general changes in protocol files, and don't commit build directories, local paths or credentials.",
+ "name": "apache/brpc",
+ "platforms": [
+  "macOS",
+  "Linux"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 8385,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 17662,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/apache/brpc",
+ "users": 2,
+ "what": "Maps bRPC's core libraries, keeps protocol-specific code in policy modules, and requires unit tests and passing CI for changes."
+}

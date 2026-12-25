@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Developers and agents writing SageMaker example notebooks with Python SDK v3.",
+ "hardware": "AGENTS.md · Jupyter Notebook · 7.9 KB",
+ "id": "200107937815",
+ "install": "",
+ "language": "Jupyter Notebook",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No v2 code or raw AWS clients and CLI unless asked; no hardcoded account or resource identifiers; no interactive input, invented shims, or committed cell outputs.",
+ "name": "aws/amazon-sagemaker-examples",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 8051,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 11040,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/aws/amazon-sagemaker-examples",
+ "users": 1,
+ "what": "Requires SageMaker Python SDK v3 code, maps user tasks and v2 patterns to v3 interfaces, and lays out capability folders and notebook conventions."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Java/Micronaut and Vue 3 monorepo contributors working on Kestra open source.",
+ "hardware": "AGENTS.md · Java · 31.1 KB",
+ "id": "200204164353",
+ "install": "./gradlew build -x integrationTest",
+ "language": "Java",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No field injection, business logic in controllers, repository dependencies in worker code, styling outside the design system, hand-written Pebble delimiter checks, or nested test classes.",
+ "name": "kestra-io/kestra",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 31838,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 30592,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/kestra-io/kestra",
+ "users": 1,
+ "what": "Maps Gradle modules and sets layering rules for controllers, workers and the UI design system, plus targeted test commands per changed area."
+}

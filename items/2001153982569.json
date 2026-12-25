@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Rust PDF parser with Node, Python and WASM bindings",
+ "hardware": "AGENTS.md · Rust · 8.5 KB",
+ "id": "2001153982569",
+ "install": "",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "",
+ "name": "run-llama/liteparse",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 8680,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 13785,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/run-llama/liteparse",
+ "users": 1,
+ "what": "Maps the Rust core, Node, Python and WASM binding crates, and lists which files to edit for new output formats, OCR engines or CLI options."
+}

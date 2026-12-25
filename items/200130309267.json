@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors and AI agents working on the Dart/Flutter dio Melos monorepo.",
+ "hardware": "AGENTS.md · Dart · 22.5 KB",
+ "id": "200130309267",
+ "install": "",
+ "language": "Dart",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No unapproved breaking changes, drive-by dependency bumps, work on main, bulk git staging, force pushes during review, version bumps, or unrun test claims.",
+ "name": "cfug/dio",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 23030,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 12836,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/cfug/dio",
+ "users": 1,
+ "what": "Sets contribution rules for dio: motivated single-concern PRs, regression tests, API compatibility, gitmoji or Conventional commits, mandatory AI attribution and per-package changelog entries."
+}

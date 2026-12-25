@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Python developers extending an MCP server for IDA Pro reverse engineering",
+ "hardware": "CLAUDE.md · Python · 4.2 KB",
+ "id": "200954963562",
+ "install": "uv run ida-mcp-test tests/crackme03.elf -q",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No IDA SDK calls off the main thread; debugger or destructive tools must be marked unsafe; do not weaken tests to hide wrong API behaviour.",
+ "name": "mrexodia/ida-pro-mcp",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 4255,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 13862,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/mrexodia/ida-pro-mcp",
+ "users": 1,
+ "what": "Maps the IDA Pro MCP server's API modules and requires main-thread IDA SDK calls, typed batch-first tools, unsafe markers and semantic headless tests."
+}

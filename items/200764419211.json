@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to Electrobun working on its Zig, TypeScript and native wrapper code.",
+ "hardware": "CLAUDE.md · Zig · 1.5 KB",
+ "id": "200764419211",
+ "install": "",
+ "language": "Zig",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Never run Electrobun out of node_modules; run build commands from the package folder.",
+ "name": "blackboardsh/electrobun",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 1560,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 13166,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/blackboardsh/electrobun",
+ "users": 1,
+ "what": "Requires building Electrobun through the Hutch CLI from the package folder, forbids running it from node_modules, and maps the main source directories."
+}

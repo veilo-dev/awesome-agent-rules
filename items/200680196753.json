@@ -1,0 +1,29 @@
+{
+ "cat": "workflow",
+ "for_who": "Python game-automation maintainers using AI agents to review pull requests",
+ "hardware": "AGENTS.md · Python · 11.5 KB",
+ "id": "200680196753",
+ "install": "",
+ "language": "Python",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No demanding fixes for pre-existing defects, no unevidenced or style-only blockers, no unrelated refactors, no committing temporary screenshots, logs or build outputs.",
+ "name": "moesnow/March7thAssistant",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows",
+  "Android"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 11741,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 13897,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/moesnow/March7thAssistant",
+ "users": 1,
+ "what": "Sets code review rules: flag only issues a PR introduces or worsens, write in Simplified Chinese, check unattended-run failure recovery, and separate blocking from optional findings."
+}

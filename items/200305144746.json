@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Python contributors to tinygrad, including AMD and NVIDIA GPU driver work",
+ "hardware": "AGENTS.md · Python · 0.5 KB",
+ "id": "200305144746",
+ "install": "python -m mypy tinygrad/",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Do not amend commits; add a new one where amending would need a force push. Do not insert unneeded GPU kernel modules.",
+ "name": "tinygrad/tinygrad",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 466,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 34308,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/tinygrad/tinygrad",
+ "users": 1,
+ "what": "Sets parallel pytest, mypy and ruff commands, points to profiling docs, bans commit amending, and warns against loading unneeded GPU kernel modules."
+}

@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to Rust-backed Neovim plugins with Lua UI and FFI bindings",
+ "hardware": "AGENTS.md · Rust · 5.6 KB",
+ "id": "2001029972503",
+ "install": "make lint",
+ "language": "Rust",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No breaking changes to public Rust, Lua, C or Bun APIs; no module or top-of-file comments; no private doc comments; never break core picker navigation.",
+ "name": "dmtrKovalenko/fff",
+ "platforms": [
+  "Linux"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 5784,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 11368,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/dmtrKovalenko/fff",
+ "users": 1,
+ "what": "Maps the Rust search core and Neovim Lua UI, forbids breaking top-level APIs, and sets comment, visibility, locking and UI testing rules."
+}

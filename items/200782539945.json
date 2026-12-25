@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Next.js and TypeScript developers using Bun on an AI search app",
+ "hardware": "AGENTS.md · TypeScript · 8.5 KB",
+ "id": "200782539945",
+ "install": "bun lint && bun typecheck && bun format:check && bun run build && bun run test",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No pull requests adding search or AI providers or vendor integrations; run tests through the Vitest script, not Bun's runner; anonymous mode only for single-user local use.",
+ "name": "miurla/morphic",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 8742,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 9436,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/miurla/morphic",
+ "users": 1,
+ "what": "Requires lint, typecheck, format check, build and Vitest tests to pass before pull requests, and maps the Next.js app, AI, database and component directories."
+}

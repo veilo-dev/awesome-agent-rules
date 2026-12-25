@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Maintainers and contributors of a Node and Python agent skill library",
+ "hardware": "AGENTS.md · Python · 12.3 KB",
+ "id": "2001134426800",
+ "install": "npm run validate && npm run test",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No direct or admin-bypass merges to main, npm publishing, bulk Core approvals or generated artifacts in community PRs; API keys stay in gitignored files.",
+ "name": "sickn33/agentic-awesome-skills",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 12626,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 54843,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/sickn33/agentic-awesome-skills",
+ "users": 1,
+ "what": "Requires preflight checks, skill content review, pull-request-only changes to main, a mandated maintainer skill, and zero pending Core reviews before releases."
+}

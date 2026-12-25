@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors to a multi-language C++ serialization library, including those using AI tools.",
+ "hardware": "AGENTS.md · C++ · 4.5 KB",
+ "id": "20019953044",
+ "install": "tests/TestAll.sh",
+ "language": "C++",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No unagreed wire-format changes, AI author or co-author credits, public vulnerability reports, formatting generated files, or speculative scan-driven fixes.",
+ "name": "google/flatbuffers",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 4620,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 26704,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/google/flatbuffers",
+ "users": 1,
+ "what": "Requires focused pull requests with reproductions and regression tests, preserved wire compatibility, regenerated goldens, and a critical self-review before opening."
+}

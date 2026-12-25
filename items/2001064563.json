@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Java and C contributors to Netty working across maintenance and development branches.",
+ "hardware": "AGENTS.md · Java · 3.9 KB",
+ "id": "2001064563",
+ "install": "./mvnw verify -DskipTests",
+ "language": "Java",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Don't weaken validation to pass tests; avoid new mocking, test sleeps and elapsed-time assertions; only bug fixes go to 4.1; agents draft only trivial PR text.",
+ "name": "netty/netty",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 4022,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 35079,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/netty/netty",
+ "users": 1,
+ "what": "Sets Maven build, checkstyle, revapi and buffer-leak checks, per-branch Java baselines, regression-test requirements and input-validation rules for security-sensitive changes."
+}

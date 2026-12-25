@@ -1,0 +1,25 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to an AI design skill built with Rust, Bun and JavaScript.",
+ "hardware": "CLAUDE.md + AGENTS.md · Rust · 85.9 KB",
+ "id": "2001097346685",
+ "install": "cargo test --workspace",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No new standalone skills or per-domain reference files, no catalog data or committed runtime state, no tracked binaries, no banned prose phrases.",
+ "name": "pbakaus/impeccable",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 87971,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 130443,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/pbakaus/impeccable",
+ "users": 2,
+ "what": "Maps a design skill, its Rust engine crates, generated provider folders and private-service split, with rules for command references, staleness checks and feature gating."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to a Python LLM evaluation library managed with uv and Make",
+ "hardware": "CLAUDE.md · Python · 6.5 KB",
+ "id": "200637924634",
+ "install": "make check",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Run Python tools through uv; put scratch documents in the gitignored _experiments directory and requested plans in plan/.",
+ "name": "vibrantlabsai/ragas",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 6613,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 16684,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/vibrantlabsai/ragas",
+ "users": 1,
+ "what": "Sets Make targets for install, format, type check and tests, requires uv for Python tooling, and maps the source, test and example directories."
+}

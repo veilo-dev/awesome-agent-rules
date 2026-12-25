@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors to a TypeScript monorepo with a desktop app and simulator app.",
+ "hardware": "AGENTS.md · TypeScript · 0.6 KB",
+ "id": "20056352157",
+ "install": "",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "",
+ "name": "infinitered/reactotron",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 647,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 15603,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/infinitered/reactotron",
+ "users": 1,
+ "what": "Routes agents to docs on monorepo layout, build and test, runtime verification, CI trust for fork pull requests, and releasing."
+}

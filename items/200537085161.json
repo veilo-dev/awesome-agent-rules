@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "C++, Rust and TypeScript contributors to the workerd JavaScript runtime",
+ "hardware": "AGENTS.md · C++ · 29.7 KB",
+ "id": "200537085161",
+ "install": "bazel build //src/workerd/server:workerd",
+ "language": "C++",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No fixup commits, inline Rust tests or unused includes; prefer KJ over STL types; keep internal JSG objects away from user-overridable functions.",
+ "name": "cloudflare/workerd",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 30424,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 9891,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/cloudflare/workerd",
+ "users": 1,
+ "what": "Maps workerd's source directories, Bazel and just commands, test variants and where to make changes, and sets KJ-over-STL, C++ safety and commenting conventions."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Coding agents generating 3D or CAD models with Sculta via MCP or shell.",
+ "hardware": "AGENTS.md · Rust · 9.1 KB",
+ "id": "2001481116531",
+ "install": "",
+ "language": "Rust",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "Advises against boolean-merging separate parts just to preview or export them, and against routine checkpoints before non-exploratory edits.",
+ "name": "wrong-nebula/sculta",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 9293,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 37299,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/wrong-nebula/sculta",
+ "users": 1,
+ "what": "Guides agents using the Sculta 3D modeling engine to build, check watertightness, lint, and export models through its MCP server or command line."
+}

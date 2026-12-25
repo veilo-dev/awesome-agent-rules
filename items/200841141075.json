@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to Pocket ID's Go backend, SvelteKit 5 frontend and shared UI package",
+ "hardware": "AGENTS.md · Go · 12.1 KB",
+ "id": "200841141075",
+ "install": "go test -tags=exclude_frontend,unit ./...",
+ "language": "Go",
+ "license": "BSD-2-Clause",
+ "license_kind": "permissive",
+ "limits": "No editing generated i18n or frontend build output, non-English locales, GORM AutoMigrate, non-slog logging, Lucide icons, or app-specific code in the UI package.",
+ "name": "pocket-id/pocket-id",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 12395,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 11201,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/pocket-id/pocket-id",
+ "users": 1,
+ "what": "Maps the Go and SvelteKit monorepo, keeps shared UI primitives app-agnostic, and sets migration parity, build tag, generated-file and UI layout rules."
+}

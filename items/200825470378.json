@@ -1,0 +1,28 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors using AI agents on Beszel's Go hub, agent and React UI",
+ "hardware": "AGENTS.md · Go · 12.6 KB",
+ "id": "200825470378",
+ "install": "make test",
+ "language": "Go",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No unapproved enhancement PRs, renumbered or removed CBOR keys, edits to existing migrations, committed locale files, version changes, hypothetical bug fixes, or untrue testing claims.",
+ "name": "henrygd/beszel",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 12866,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 28373,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/henrygd/beszel",
+ "users": 1,
+ "what": "Requires maintainer approval before enhancement PRs, one change per PR, hub-agent version compatibility, agent metric benchmarks, and passing Go and frontend checks."
+}

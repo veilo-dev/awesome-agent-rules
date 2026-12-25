@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors using AI agents on CVAT's Python codebase with PostgreSQL migrations.",
+ "hardware": "AGENTS.md · Python · 3.2 KB",
+ "id": "200139156354",
+ "install": "",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No unverified claims or unrequested changes; no unasked pushes, amends, force pushes or reviewed-PR rebases; no committing users' uncommitted work; no tool-named branch prefixes.",
+ "name": "cvat-ai/cvat",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 3260,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 17351,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/cvat-ai/cvat",
+ "users": 1,
+ "what": "Requires agents to verify claims, stay within task scope, self-review diffs against engineering guidelines, and follow branch naming and commit-splitting rules."
+}

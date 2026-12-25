@@ -1,0 +1,28 @@
+{
+ "cat": "safety",
+ "for_who": "Python SDK contributors editing code or GitHub Actions workflows that call Claude",
+ "hardware": "CLAUDE.md · Python · 3.8 KB",
+ "id": "2001000486904",
+ "install": "python -m mypy src/ scripts/",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Keep Claude jobs away from publishing credentials and the production environment; never log tokens or environment variables; don't weaken the workflow hardening check.",
+ "name": "anthropics/claude-agent-sdk-python",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 3897,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 8858,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/anthropics/claude-agent-sdk-python",
+ "users": 1,
+ "what": "Requires firewalled runners, enforced network allow lists and auto permission mode for CI jobs calling Claude, plus ruff, mypy and pytest commands."
+}

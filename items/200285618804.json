@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "C# Windows Forms developers working on a localized .NET 9 tray app.",
+ "hardware": "CLAUDE.md · C# · 3.1 KB",
+ "id": "200285618804",
+ "install": "",
+ "language": "C#",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No source code comments, no commits unless asked, no shortened words like img or cnt, no Upper Camel Case for abbreviations such as URL.",
+ "name": "runcat-dev/RunCat365",
+ "platforms": [
+  "Windows"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 3138,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 10388,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/runcat-dev/RunCat365",
+ "users": 1,
+ "what": "Maps a Windows tray app's metric repositories, animation timers and settings, and sets localization, naming, commit, pull request and two-file version bump rules."
+}

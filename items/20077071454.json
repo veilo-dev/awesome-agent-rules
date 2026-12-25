@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to GoReleaser's Go codebase and documentation site.",
+ "hardware": "AGENTS.md · Go · 1.5 KB",
+ "id": "20077071454",
+ "install": "task lint",
+ "language": "Go",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No Pro-only implementation, no hand-editing generated files, no removing config fields (deprecate them), no pipe-name prefixes inside individual pipe errors.",
+ "name": "goreleaser/goreleaser",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 1490,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 16222,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/goreleaser/goreleaser",
+ "users": 1,
+ "what": "Requires backward-compatible config changes, keeps Pro-only code out, forbids hand-editing generated files, and sets pipe error-wrapping and validation rules."
+}

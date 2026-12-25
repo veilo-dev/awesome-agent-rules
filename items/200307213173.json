@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "Maintainers of a generated Python API SDK with strict release security",
+ "hardware": "AGENTS.md · Python · 4.4 KB",
+ "id": "200307213173",
+ "install": "./scripts/lint",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No public vulnerability disclosure, long-lived PyPI tokens, arbitrary payload caps, automatic Python floor changes or merges, or shrinking test payloads to pass.",
+ "name": "openai/openai-python",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 4470,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 32442,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/openai/openai-python",
+ "users": 1,
+ "what": "Sets security rules for credentials, dependencies and publishing, a validation sequence for Python-version changes, and a ban on arbitrary payload size caps."
+}

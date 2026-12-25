@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "vcpkg contributors patching ports and preparing pull requests",
+ "hardware": "AGENTS.md · CMake · 0.8 KB",
+ "id": "20068312233",
+ "install": "",
+ "language": "CMake",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Do not create patches through shell output redirection. Do not invent pull request checklists.",
+ "name": "microsoft/vcpkg",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 826,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 27688,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/microsoft/vcpkg",
+ "users": 1,
+ "what": "Requires git-generated port patch files and completion of the repository's pull request template checklists, with maintainer review guidance consulted before opening a pull request."
+}

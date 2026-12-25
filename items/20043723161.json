@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors changing Helm's Go SDK or CLI who must preserve compatibility.",
+ "hardware": "AGENTS.md · Go · 3.5 KB",
+ "id": "20043723161",
+ "install": "make test",
+ "language": "Go",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No breaking public API signatures, CLI commands, flags or expected behaviour, except minimal changes for security fixes. Commits need DCO sign-off.",
+ "name": "helm/helm",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 3626,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 30829,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/helm/helm",
+ "users": 1,
+ "what": "Maps Helm's CLI, public and internal Go packages, requires backward compatibility for APIs and commands, and sets testing, sign-off and branching rules."
+}

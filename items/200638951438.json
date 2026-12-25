@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "Contributors to a public Java, React and Python/TypeScript SDK monorepo",
+ "hardware": "AGENTS.md · Java · 10.5 KB",
+ "id": "200638951438",
+ "install": "cd apps/opik-backend && mvn test",
+ "language": "Java",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No secrets or .env files, no customer names or security issues in commits or PRs, no hand-editing generated model price files, no string-built SQL.",
+ "name": "comet-ml/opik",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 10733,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 23710,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/comet-ml/opik",
+ "users": 1,
+ "what": "Forbids secrets, sensitive logging, concatenated SQL and unchecked user-supplied outbound URLs, and sets monorepo test, commit and pull request rules."
+}

@@ -1,0 +1,27 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Unity Editor MCP bridge using Python and C#.",
+ "hardware": "CLAUDE.md · C# · 9.6 KB",
+ "id": "200950564038",
+ "install": "cd Server && uv run pytest tests/ -v",
+ "language": "C#",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No untested features, one-off helpers, impossible-case error handling, direct commits to main, or comments on unchanged code; delete rather than deprecate.",
+ "name": "CoplayDev/unity-mcp",
+ "platforms": [
+  "macOS",
+  "Windows"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 9848,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 16950,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/CoplayDev/unity-mcp",
+ "users": 1,
+ "what": "Maps the Python server and Unity C# plugin layers, mirrored tool domains, registration patterns, compatibility shims, and test requirements for new tools."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors using AI agents on pandas' Python, Cython and C/C++ codebase.",
+ "hardware": "AGENTS.md · Python · 3.4 KB",
+ "id": "200858127",
+ "install": "",
+ "language": "Python",
+ "license": "BSD-3-Clause",
+ "license_kind": "permissive",
+ "limits": "No pushing, opening or replying on the upstream GitHub repo for the user; only read-only actions. Quoted agent text must be marked; disputed review findings shouldn't drive code changes.",
+ "name": "pandas-dev/pandas",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 3488,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 50918,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/pandas-dev/pandas",
+ "users": 1,
+ "what": "Forbids agents from acting on upstream issues or pull requests, requires agent disclosure and a self-review before review requests, and maps the repository."
+}

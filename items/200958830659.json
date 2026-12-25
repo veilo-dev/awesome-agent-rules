@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Python developers contributing to Google's Agent Development Kit",
+ "hardware": "AGENTS.md · Python · 1.4 KB",
+ "id": "200958830659",
+ "install": "",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "",
+ "name": "google/adk-python",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 1420,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 22807,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/google/adk-python",
+ "users": 1,
+ "what": "Maps ADK's core components, including Agent, Runner, Tool, Session and Workflow, and points to skill files for architecture and setup details."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "TypeScript pnpm/Nx monorepo contributors to routing libraries with React, Solid, Vue bindings",
+ "hardware": "AGENTS.md · TypeScript · 6.0 KB",
+ "id": "200165670309",
+ "install": "",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No hand edits to the lockfile or generated route trees, no unapproved dependency workarounds, no weakened install safeguards, no server-side UI reactivity.",
+ "name": "TanStack/router",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 6192,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 15493,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/TanStack/router",
+ "users": 1,
+ "what": "Requires failing regression tests first, Nx-run unit, type, lint, e2e and build checks, changesets for published code, and a final client bundle-size pass."
+}

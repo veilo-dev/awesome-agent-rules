@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors and agents working in Ghost's TypeScript pnpm and Nx monorepo",
+ "hardware": "AGENTS.md · TypeScript · 6.4 KB",
+ "id": "2009852918",
+ "install": "pnpm check",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No npm or Yarn, no server state in Express app locals, no Shade stylesheet imports in embedded apps, no splitting sentences across translation calls.",
+ "name": "TryGhost/Ghost",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 6576,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 56091,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/TryGhost/Ghost",
+ "users": 1,
+ "what": "Routes agents through Ghost's monorepo, setting boundaries for Admin UI, Core services, startup concurrency and theme-exposed server state, plus pnpm validation commands."
+}

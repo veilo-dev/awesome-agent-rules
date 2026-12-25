@@ -1,0 +1,25 @@
+{
+ "cat": "safety",
+ "for_who": "Teams using AIWG-managed coding agents that need strict authorization and verification rules.",
+ "hardware": "CLAUDE.md + AGENTS.md · Python · 20.1 KB",
+ "id": "2001171949255",
+ "install": "",
+ "language": "Python",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No unapproved removals, scope expansion or force pushes; no deleting or skipping tests; no suppressing CI signals; no AI attribution; no guessing interfaces.",
+ "name": "elder-plinius/OBLITERATUS",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 20565,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 10900,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/elder-plinius/OBLITERATUS",
+ "users": 2,
+ "what": "Requires explicit user authorization before removals or irreversible operations, research before code changes, verification before claiming completion, and no AI attribution in commits."
+}

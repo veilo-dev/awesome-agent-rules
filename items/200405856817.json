@@ -1,0 +1,31 @@
+{
+ "cat": "architecture",
+ "for_who": "Flutter and Rust monorepo developers building server management apps with FFI.",
+ "hardware": "CLAUDE.md · Dart · 26.7 KB",
+ "id": "200405856817",
+ "install": "flutter test --timeout 30s",
+ "language": "Dart",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No code formatters, error-string matching, hand-edited generated files, second app instance, FRB integrate command, force pushes, or bare Material page routes.",
+ "name": "lollipopkit/ServerBox",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows",
+  "Web",
+  "iOS",
+  "Android"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 27316,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 9389,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/lollipopkit/ServerBox",
+ "users": 1,
+ "what": "Maps the Flutter/Rust workspace, requiring server commands and parsing in Rust, all dialing through a route layer, and typed rather than string-matched errors."
+}

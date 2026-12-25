@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Rust and Elixir zero-trust VPN built on WireGuard",
+ "hardware": "CLAUDE.md · Elixir · 3.3 KB",
+ "id": "200257787813",
+ "install": "",
+ "language": "Elixir",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No PR titles over 64 characters, test plans or session links in descriptions, or comments about past code. Install declared tools only through mise.",
+ "name": "firezone/firezone",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 3355,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 9231,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/firezone/firezone",
+ "users": 1,
+ "what": "Maps the Rust data plane and Elixir control plane, including connlib's threads, and sets review, comment and Conventional Commit pull request rules."
+}

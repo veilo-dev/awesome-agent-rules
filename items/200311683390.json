@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Agents and contributors working on ImHex, a C++ project built with CMake.",
+ "hardware": "AGENTS.md · C++ · 0.4 KB",
+ "id": "200311683390",
+ "install": "",
+ "language": "C++",
+ "license": "GPL-2.0",
+ "license_kind": "copyleft",
+ "limits": "Agent-written comments, issues and pull requests must not go unlabelled; each needs a footer stating AI wrote it.",
+ "name": "WerWolv/ImHex",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 383,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 56437,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/WerWolv/ImHex",
+ "users": 1,
+ "what": "Advises a minimal CMake build with only the builtin, fonts and ui plugins, and requires AI disclosure footers on agent-written GitHub interactions."
+}

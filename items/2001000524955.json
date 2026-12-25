@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Open-source maintainers and contributors using AI agents for issues, PRs and commits.",
+ "hardware": "AGENTS.md · Go · 3.1 KB",
+ "id": "2001000524955",
+ "install": "",
+ "language": "Go",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No invented reproduction steps, logs, test results or changes; at most one AI co-author trailer; fully automated contributions may lead to account restrictions.",
+ "name": "OpenListTeam/OpenList",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 3146,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 26364,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/OpenListTeam/OpenList",
+ "users": 1,
+ "what": "Requires template-based issues and pull requests, Conventional Commits with scoped titles, honest testing claims, and limits on AI co-author trailers."
+}

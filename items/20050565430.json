@@ -1,0 +1,28 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors and agents on pnpm's Rust and TypeScript monorepo",
+ "hardware": "AGENTS.md · Rust · 27.6 KB",
+ "id": "20050565430",
+ "install": "pnpm run lint",
+ "language": "Rust",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No bare issue numbers or @mentions in commits, no bypassing hooks, no ignoring test failures, no switching a worktree's branch.",
+ "name": "pnpm/pnpm",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 28245,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 37356,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/pnpm/pnpm",
+ "users": 1,
+ "what": "Requires Conventional Commits with installed git hooks, changesets for published changes, one branch per worktree, and targeted tests with every failure investigated."
+}

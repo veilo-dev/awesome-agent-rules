@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "TypeScript teams building Chrome or Edge AI browser-automation extensions with WXT.",
+ "hardware": "AGENTS.md · TypeScript · 13.9 KB",
+ "id": "200910418754",
+ "install": "pnpm type-check",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No element lookup through Puppeteer, CDP over WebSocket, external entry points, model inside the control layer, unapproved dependencies, logged credentials or edits to generated output.",
+ "name": "nanobrowser/nanobrowser",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 14208,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 14653,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/nanobrowser/nanobrowser",
+ "users": 1,
+ "what": "Maps the extension's folders and import boundaries, fixing browser-control layer invariants such as fail-closed element refs and user approval for consequential actions."
+}

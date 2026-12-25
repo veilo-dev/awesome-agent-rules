@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "TypeScript browser translation extension contributors targeting Chrome, Edge and Firefox.",
+ "hardware": "AGENTS.md · TypeScript · 0.9 KB",
+ "id": "200734569425",
+ "install": "pnpm verify:dev -- --compile",
+ "language": "TypeScript",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No unrelated rewrites, unapproved dependency upgrades or version bumps, parallel state or messaging systems, swallowed exceptions or weakened assertions.",
+ "name": "FluentRead/FluentRead",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 942,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 11689,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/FluentRead/FluentRead",
+ "users": 1,
+ "what": "Requires reusing existing config, messaging, translation broker, provider registry and Shadow UI mounting, with prefixed content-script names and full cleanup on unload."
+}

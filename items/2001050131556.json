@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Python ML projects supporting multiple hardware backends that want small, scoped pull requests.",
+ "hardware": "AGENTS.md · Python · 7.7 KB",
+ "id": "2001050131556",
+ "install": "uv run python -m unittest discover -s . -p \"*_test.py\"",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No unrelated refactors or formatting sweeps, no changes to non-target hardware paths, no bare except, no debug printing, and no unflagged unfinished features.",
+ "name": "ACE-Music/ACE-Step-1.5",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 7908,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 16568,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/ACE-Music/ACE-Step-1.5",
+ "users": 1,
+ "what": "Sets module size limits of 150 lines optimal and 200 maximum, single-responsibility splitting, stable facade imports, and unittest coverage for every behavior change."
+}

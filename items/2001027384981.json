@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Python monorepo contributors managing multiple independently released packages with release-please",
+ "hardware": "AGENTS.md · Python · 12.2 KB",
+ "id": "2001027384981",
+ "install": "",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No unsafe evaluation or deserialization of user input, cross-package private access, unjustified dependencies, tag-pinned GitHub Actions, or unrequested admin-override merges.",
+ "name": "langchain-ai/deepagents",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 12536,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 32223,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/langchain-ai/deepagents",
+ "users": 1,
+ "what": "Requires scoped Conventional Commit titles, one releasable package per bump-worthy PR, stable public APIs, warning-free tests and verified CI before merging release PRs."
+}

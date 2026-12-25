@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors and agents fixing issues or reviewing PRs in the bitsandbytes Python/CUDA library.",
+ "hardware": "CLAUDE.md · Python · 3.3 KB",
+ "id": "200373674258",
+ "install": "",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No fix or feature work in the main checkout, no duplicate PRs, no full test suite runs, and no substituting ruff alone for pre-commit.",
+ "name": "bitsandbytes-foundation/bitsandbytes",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 3421,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 8581,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/bitsandbytes-foundation/bitsandbytes",
+ "users": 1,
+ "what": "Requires git worktrees for branch work, an existing-PR check before starting issues, full pre-commit linting before pull requests, and set guides for reviews."
+}

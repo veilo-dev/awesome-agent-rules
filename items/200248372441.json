@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to Filament's Laravel PHP packages and its experimental React ports.",
+ "hardware": "AGENTS.md · PHP · 11.3 KB",
+ "id": "200248372441",
+ "install": "composer test",
+ "language": "PHP",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No abbreviated variable names, final or readonly classes, or Tailwind classes in Blade views; no new tests for non-behaviour changes; don't start every demo at once.",
+ "name": "filamentphp/filament",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 11543,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 32776,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/filamentphp/filament",
+ "users": 1,
+ "what": "Maps Filament's Classic Livewire packages and experimental Inertia React implementations, and sets PHP naming, fluent API, JavaScript cleanup, CSS hook, testing and docs rules."
+}

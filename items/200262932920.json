@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to a TypeScript pnpm monorepo for a React URL-state library",
+ "hardware": "AGENTS.md · TypeScript · 4.7 KB",
+ "id": "200262932920",
+ "install": "pnpm run test --filter nuqs",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Do not invoke package test scripts directly; leave no new unresolved TODOs or stray console logs.",
+ "name": "47ng/nuqs",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 4839,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 10932,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/47ng/nuqs",
+ "users": 1,
+ "what": "Requires pnpm with root Turbo test filtering, the pinned Node version, and a passing full build, unit, type and end-to-end suite before tasks count as done."
+}

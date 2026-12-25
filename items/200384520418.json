@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to MAA's C++ core, C# WPF GUI, localizations and docs.",
+ "hardware": "AGENTS.md · C++ · 14.4 KB",
+ "id": "200384520418",
+ "install": "",
+ "language": "C++",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No bare dotnet build into the Debug output folder, no hand-added CHANGELOG entries, no u8 string prefix, no extra XAML Styler config, no Release-only testing.",
+ "name": "MaaAssistantArknights/MaaAssistantArknights",
+ "platforms": [
+  "Windows"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 14696,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 25249,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/MaaAssistantArknights/MaaAssistantArknights",
+ "users": 1,
+ "what": "Sets MaaCore C++ conventions, WPF view-model, configuration and XAML binding rules, localization key sorting, five-language doc syncing, and packaging workflow constraints."
+}

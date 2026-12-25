@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Go contributors and coding agents working on usql drivers and code generation",
+ "hardware": "AGENTS.md · Go · 10.0 KB",
+ "id": "20083678416",
+ "install": "",
+ "language": "Go",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No commits or pushes without maintainer approval, hand-edits to generated files, local connection string parsing, new metadata readers, multi-driver build tags, or custom database containers.",
+ "name": "xo/usql",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 10245,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 10214,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/xo/usql",
+ "users": 1,
+ "what": "Sets usql's boundaries: generated files come from gen.go, URL parsing lives in dburl, metadata in dbmeta, and drivers must build with and without tags."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to the Echo v5 Go web framework.",
+ "hardware": "CLAUDE.md · Go · 3.1 KB",
+ "id": "20031504491",
+ "install": "make check",
+ "language": "Go",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "",
+ "name": "labstack/echo",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 3132,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 32928,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/labstack/echo",
+ "users": 1,
+ "what": "Requires Makefile-based linting, vetting and race-detector tests for Echo v5, and maps its router, context, binding and middleware files."
+}

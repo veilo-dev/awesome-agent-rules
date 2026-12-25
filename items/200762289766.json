@@ -1,0 +1,26 @@
+{
+ "cat": "build_test",
+ "for_who": "React/TypeScript component library maintainers with strict testing conventions",
+ "hardware": "AGENTS.md · TypeScript · 10.5 KB",
+ "id": "200762289766",
+ "install": "pnpm typescript",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No native timer, animation-frame or layout-effect calls, no needless type casts, no extra demo styling, and no running the review skill unasked.",
+ "name": "mui/base-ui",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 10785,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 11721,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/mui/base-ui",
+ "users": 1,
+ "what": "Requires lint, type, style, format and Vitest browser checks, meaningful tests that fail when behavior breaks, and specific internal hooks in a React component library."
+}

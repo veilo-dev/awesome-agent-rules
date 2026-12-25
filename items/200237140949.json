@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Maintainers of public Next.js APIs that must stay backward compatible",
+ "hardware": "CLAUDE.md · JavaScript · 6.2 KB",
+ "id": "200237140949",
+ "install": "npm test",
+ "language": "JavaScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No breaking response fields, types, URLs or statuses without a new version; no paid services or own database; no secrets in code; no direct CLI PR merges.",
+ "name": "BrasilAPI/BrasilAPI",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 6312,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 11767,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/BrasilAPI/BrasilAPI",
+ "users": 1,
+ "what": "Maps Next.js API handlers, services, tests and OpenAPI docs, and requires backward-compatible responses, free public data sources and a scripted merge flow for external PRs."
+}

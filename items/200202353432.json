@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "Swift AppKit developers on latency-sensitive macOS apps with Keychain-stored licenses",
+ "hardware": "AGENTS.md · Swift · 5.3 KB",
+ "id": "200202353432",
+ "install": "ai/test.sh",
+ "language": "Swift",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No SwiftUI, Interface Builder, polling or direct Xcode development; keep Developer ID, TeamID and bundle ID stable; no legacy Keychain APIs or biometric gating.",
+ "name": "lwouis/alt-tab-macos",
+ "platforms": [
+  "macOS"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 5444,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 16689,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/lwouis/alt-tab-macos",
+ "users": 1,
+ "what": "Sets pure-Swift AppKit conventions, main-thread IPC and latency rules, comment standards, unit-test steps, and code-signing identity invariants protecting stored license keys."
+}

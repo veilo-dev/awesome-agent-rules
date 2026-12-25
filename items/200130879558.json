@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors to Gitpod's polyglot, Kubernetes-oriented codebase making focused, component-level changes.",
+ "hardware": "AGENTS.md · TypeScript · 1.0 KB",
+ "id": "200130879558",
+ "install": "",
+ "language": "TypeScript",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "Do not discard unrelated worktree changes, or read and update the whole memory bank for every task.",
+ "name": "gitpod-io/gitpod",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 1040,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 13807,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/gitpod-io/gitpod",
+ "users": 1,
+ "what": "Requires reading component docs before edits, keeping two CI build workflows in step, running targeted tests and pre-commit checks on changed files."
+}

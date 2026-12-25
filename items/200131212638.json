@@ -1,0 +1,26 @@
+{
+ "cat": "workflow",
+ "for_who": "Go and Bazel contributors changing the gVisor sandbox kernel or runsc runtime",
+ "hardware": "AGENTS.md · Go · 25.2 KB",
+ "id": "200131212638",
+ "install": "make lint",
+ "language": "Go",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No agent-added Signed-off-by lines, no pushing for review before human sign-off, no implicit insecure fallbacks, no relying on Linux source for syscall behavior.",
+ "name": "gvisor/gvisor",
+ "platforms": [
+  "Linux"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 25766,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 20400,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/gvisor/gvisor",
+ "users": 1,
+ "what": "Requires compatibility tags, syscall tests, lint, benchmarks for performance-sensitive changes and multi-agent adversarial review before handing back gVisor changes."
+}

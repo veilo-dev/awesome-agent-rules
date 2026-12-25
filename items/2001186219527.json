@@ -1,0 +1,26 @@
+{
+ "cat": "build_test",
+ "for_who": "NestJS and React TypeScript monorepo contributors working under strict CI gates",
+ "hardware": "CLAUDE.md · TypeScript · 28.4 KB",
+ "id": "2001186219527",
+ "install": "npm run lint",
+ "language": "TypeScript",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No lowering quality gates, adding any or eslint-disable, components calling APIs directly, hand-mirrored schemas, English placeholders in other locales, or tool-attribution commit trailers.",
+ "name": "liketrek/TREK",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 29073,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 16566,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/liketrek/TREK",
+ "users": 1,
+ "what": "Requires shrink-only CI ratchets for lint, types and size, plus server module boundaries, default-deny auth, offline-first client layering and shared Zod contracts."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "commitlint contributors preparing commits and pull requests for a squash merge queue.",
+ "hardware": "AGENTS.md · TypeScript · 1.1 KB",
+ "id": "20051575745",
+ "install": "",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Do not let title, commit and checkbox types diverge; only the failing-test commit in test-driven work keeps the test type.",
+ "name": "conventional-changelog/commitlint",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 1160,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 18879,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/conventional-changelog/commitlint",
+ "users": 1,
+ "what": "Requires one commit type, chosen by user-visible effect, matching across commits, pull request title and checkboxes, with contributing rules read before committing."
+}

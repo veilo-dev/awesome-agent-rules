@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors using AI tools on the Vapor Swift web framework.",
+ "hardware": "AGENTS.md · Swift · 3.1 KB",
+ "id": "20049910095",
+ "install": "",
+ "language": "Swift",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No agent work on good-first-issue tickets, no automated security reports, no unreviewed bot-generated issues, and no fully automated pull requests.",
+ "name": "vapor/vapor",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 3127,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 26223,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/vapor/vapor",
+ "users": 1,
+ "what": "Forbids agents from handling beginner-tagged issues or filing security reports, and requires a human to author, understand and submit every AI-assisted pull request."
+}

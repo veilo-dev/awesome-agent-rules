@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "TypeScript Obsidian plugin developers integrating multiple AI providers",
+ "hardware": "AGENTS.md · TypeScript · 6.1 KB",
+ "id": "2001110782890",
+ "install": "bun run typecheck && bun run lint && bun run test && bun run build && bun run check:performance",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No production console logging, cross-layer imports of concrete providers, duplicate state flags, or unapproved complexity for speculative edge cases.",
+ "name": "YishenTu/claudian",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 6233,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 16374,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/YishenTu/claudian",
+ "users": 1,
+ "what": "Maps layer boundaries between composition root, app, features, core and providers, with single-owner state rules and a Bun typecheck, lint, test, build and performance gate."
+}

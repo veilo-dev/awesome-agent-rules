@@ -1,0 +1,28 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors and coding agents working on a Python vector database and RAG library.",
+ "hardware": "CLAUDE.md · Python · 10.4 KB",
+ "id": "200998732712",
+ "install": "ruff check --fix",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No direct edits to docs/CHANGELOG.md in pull requests; no fallbacks, compatibility shims, or duplicate implementations.",
+ "name": "StarTrail-org/LEANN",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 10680,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 13881,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/StarTrail-org/LEANN",
+ "users": 1,
+ "what": "Requires per-change changelog fragments instead of editing the main changelog, conventional commits, self-contained dev notes, and Ruff plus pre-commit checks."
+}

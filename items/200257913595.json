@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Python and React codebase with per-area coding standards.",
+ "hardware": "AGENTS.md · TypeScript · 0.5 KB",
+ "id": "200257913595",
+ "install": "",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Do not add Material UI; app and end-to-end coding standards are binding and must be followed.",
+ "name": "voxel51/fiftyone",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 550,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 11437,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/voxel51/fiftyone",
+ "users": 1,
+ "what": "Maps the Python core and React app, directs agents to per-area coding standards, requires VOODO for new UI, and notes CI enforces end-to-end event rules."
+}

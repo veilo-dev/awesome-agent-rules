@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to a Bun/Turborepo TypeScript monorepo forked from an upstream project.",
+ "hardware": "AGENTS.md · TypeScript · 19.6 KB",
+ "id": "200946087422",
+ "install": "bun turbo typecheck",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No tests from the repo root, hand edits to generated SDK code, empty catch blocks, or edits to the main checkout from worktrees; minimise mocks and shared-file changes.",
+ "name": "Kilo-Org/kilocode",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 20108,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 28396,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/Kilo-Org/kilocode",
+ "users": 1,
+ "what": "Requires package-level tests, typecheck, lint and CI guard scripts, and marks Kilo-specific edits in shared upstream OpenCode files."
+}

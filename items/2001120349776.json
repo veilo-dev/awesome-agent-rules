@@ -1,0 +1,25 @@
+{
+ "cat": "workflow",
+ "for_who": "Maintainers of Python-validated agent skill collections with benchmark and research pipelines",
+ "hardware": "CLAUDE.md + AGENTS.md · Python · 12.9 KB",
+ "id": "2001120349776",
+ "install": "python3 researcher/scripts/validate_repo.py --strict",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No branches, commits, PRs, pushes or merges without approval; no hand-editing run state; no paid API calls without cost gates.",
+ "name": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 13222,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 18572,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+ "users": 2,
+ "what": "Requires validator scripts before claiming skill changes complete, script-driven research state transitions, human review for mechanism promotion, and explicit approval for commits, pushes and merges."
+}

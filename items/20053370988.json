@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors and agents changing Lighthouse's JSDoc-typed JavaScript audits, gatherers or reports.",
+ "hardware": "AGENTS.md · JavaScript · 3.1 KB",
+ "id": "20053370988",
+ "install": "yarn type-check",
+ "language": "JavaScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No hand-editing generated locale or sample result files. PR titles stay within 80 characters, with lowercase type and scope and no trailing period.",
+ "name": "GoogleChrome/lighthouse",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 3182,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 31431,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/GoogleChrome/lighthouse",
+ "users": 1,
+ "what": "Requires unit, smoke, type-check and lint runs, regenerating sample JSON and i18n strings after output changes, and Conventional Commit PR titles."
+}

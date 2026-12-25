@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "TypeScript Yarn/Turbo monorepo contributors using Next.js, tRPC and Prisma",
+ "hardware": "AGENTS.md · TypeScript · 9.0 KB",
+ "id": "200350360184",
+ "install": "yarn type-check:ci --force",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No `as any`, committed secrets, exposed credential keys, edits to generated files, barrel imports, force pushes to shared branches, or oversized PRs.",
+ "name": "calcom/cal.diy",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 9225,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 51074,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/calcom/cal.diy",
+ "users": 1,
+ "what": "Sets Cal.diy monorepo boundaries: business logic in services, direct imports, Prisma select queries, small draft PRs, and type checks before pushing."
+}

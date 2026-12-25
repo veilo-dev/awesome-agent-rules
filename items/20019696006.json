@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "JavaScript game engine contributors working on performance-critical WebGL2/WebGPU library code",
+ "hardware": "AGENTS.md · JavaScript · 17.8 KB",
+ "id": "20019696006",
+ "install": "npm run lint",
+ "language": "JavaScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No upward layer imports, editing build output, module-scope side effects, removing public APIs without deprecation, direct graphics API calls in high-level code, or suppressing lint warnings.",
+ "name": "playcanvas/engine",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 18277,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 17576,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/playcanvas/engine",
+ "users": 1,
+ "what": "Maps the core, platform, scene and framework import hierarchy, and requires side-effect-free modules, a deprecation process, WebGL2/WebGPU parity and allocation-free hot paths."
+}

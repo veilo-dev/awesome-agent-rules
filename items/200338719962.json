@@ -1,0 +1,30 @@
+{
+ "cat": "architecture",
+ "for_who": "Kotlin Multiplatform developers working on a desktop, Android and iOS music player",
+ "hardware": "AGENTS.md · Kotlin · 43.0 KB",
+ "id": "200338719962",
+ "install": "./gradlew :composeApp:check",
+ "language": "Kotlin",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No direct HTTP client construction or GitHub API calls, no Ktor CIO engine, no new periodic Jam traffic, no building the Xcode project instead of the workspace.",
+ "name": "team-spotube/spotube",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows",
+  "iOS",
+  "Android"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 44076,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 51512,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/team-spotube/spotube",
+ "users": 1,
+ "what": "Maps a Kotlin Multiplatform app's modules, entrypoints and audio, sync and library subsystems, and requires shared networking clients plus Gradle wrapper test commands."
+}

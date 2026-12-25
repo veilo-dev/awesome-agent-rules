@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "TypeScript monorepo contributors working under CI-enforced architecture boundaries",
+ "hardware": "AGENTS.md · TypeScript · 1.1 KB",
+ "id": "2007530570",
+ "install": "npm run arch:check",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No new model edges or baseline exceptions just to pass checks; intended dependencies need model updates and a PR explanation.",
+ "name": "appium/appium",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 1176,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 22380,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/appium/appium",
+ "users": 1,
+ "what": "Requires package code to respect component boundaries modelled in LikeC4 files, checked in CI, with violations fixed in code rather than silenced."
+}

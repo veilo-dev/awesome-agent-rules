@@ -1,0 +1,27 @@
+{
+ "cat": "build_test",
+ "for_who": "C++/CMake contributors reimplementing PS5 system libraries for native Linux or Windows programs",
+ "hardware": "AGENTS.md · C++ · 4.5 KB",
+ "id": "2001322250666",
+ "install": "python3 tools/check_conventions.py",
+ "language": "C++",
+ "license": "GPL-2.0",
+ "license_kind": "copyleft",
+ "limits": "No code comments beyond narrow exceptions, no faked success returns, no title-specific special cases, no copied third-party sources, no stray added files.",
+ "name": "boykopovar/AnyPS5",
+ "platforms": [
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 4617,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 64025,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/boykopovar/AnyPS5",
+ "users": 1,
+ "what": "Requires convention and PR-overlap checks, import audits on Linux and Windows, Vulkan validation comparisons for graphics changes, and explicit failures for unimplemented exports."
+}

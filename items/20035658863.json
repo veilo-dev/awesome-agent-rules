@@ -1,0 +1,27 @@
+{
+ "cat": "architecture",
+ "for_who": "Developers extending a vanilla JavaScript, SCSS and Vite admin dashboard template",
+ "hardware": "CLAUDE.md + AGENTS.md · HTML · 24.3 KB",
+ "id": "20035658863",
+ "install": "npm run lint",
+ "language": "HTML",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No jQuery, Bootstrap or SPA frameworks; no manual Vite entry lists, hard-coded root paths, full ECharts imports, color literals in components, or edits to generated directories.",
+ "name": "ColorlibHQ/gentelella",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 24856,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 21604,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/ColorlibHQ/gentelella",
+ "users": 2,
+ "what": "Maps a Vite-built vanilla JS admin template: single entry script, build-time shell injection, auto-discovered pages, lazy-loaded modules, and navigation and theming conventions."
+}

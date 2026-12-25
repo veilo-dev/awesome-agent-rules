@@ -1,0 +1,28 @@
+{
+ "cat": "safety",
+ "for_who": "C++ embedded LoRa firmware contributors using PlatformIO, especially with connected hardware.",
+ "hardware": "CLAUDE.md + AGENTS.md · C++ · 31.2 KB",
+ "id": "200237647258",
+ "install": "./bin/run-tests.sh",
+ "language": "C++",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No generated-file edits, new docs, AI co-author credits or commit trailers; no factory resets, erases, reboots or history rewrites without operator approval.",
+ "name": "meshtastic/firmware",
+ "platforms": [
+  "macOS",
+  "Linux"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 31953,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 8769,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/meshtastic/firmware",
+ "users": 2,
+ "what": "Forbids editing generated protobuf code, in-repo documentation, raw millis() comparisons and unapproved destructive device operations; requires trunk formatting and native test runs."
+}

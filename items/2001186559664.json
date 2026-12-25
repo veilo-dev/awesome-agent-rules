@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors to a TypeScript AI research agent built on the Pi runtime.",
+ "hardware": "AGENTS.md · TypeScript · 7.1 KB",
+ "id": "2001186559664",
+ "install": "node scripts/check-pi-rpc.mjs",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No adjacent non-research features, generic output filenames, subagent prompts duplicated in AGENTS.md, sensitive content in telemetry, silently skipped tasks or overstated verification.",
+ "name": "Companion-Inc/feynman",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 7253,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 10270,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/Companion-Inc/feynman",
+ "users": 1,
+ "what": "Sets research artifact directories, slug-based file naming, provenance sidecars, verification labelling, subagent handoffs, feature scope limits and docs parity for a Pi-based research agent."
+}

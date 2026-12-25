@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to Meshery's Go server, CLI and Next.js UI using schema-first APIs.",
+ "hardware": "AGENTS.md · Go · 22.2 KB",
+ "id": "200157554479",
+ "install": "",
+ "language": "Go",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No unsanitized ORM ordering strings, hand-edited lock files, committed secrets, hand-rolled schema types, or edits to governance files; security and migration changes need human review.",
+ "name": "meshery/meshery",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 22741,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 12658,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/meshery/meshery",
+ "users": 1,
+ "what": "Requires HTTP API changes to start in meshery/schemas, sets casing per layer, and sends functional pull requests through the no-mistakes merge gate."
+}

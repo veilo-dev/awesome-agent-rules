@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "C# .NET Framework 4.7.2 WinForms developers working on Windows driver tooling.",
+ "hardware": "AGENTS.md · C# · 4.9 KB",
+ "id": "20061176492",
+ "install": "",
+ "language": "C#",
+ "license": "GPL-2.0",
+ "license_kind": "copyleft",
+ "limits": "Do not build with dotnet build, hand-edit designer files, or hardcode UI strings.",
+ "name": "lostindark/DriverStoreExplorer",
+ "platforms": [
+  "Windows"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 5035,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 12447,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/lostindark/DriverStoreExplorer",
+ "users": 1,
+ "what": "Maps the driver store interface and its three implementations, sets MSBuild and MSTest commands, and requires resource-file localization and untouched designer files."
+}

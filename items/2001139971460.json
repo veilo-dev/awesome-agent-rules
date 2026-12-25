@@ -1,0 +1,28 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to a Rust CLI proxy that compresses command output for LLMs.",
+ "hardware": "CLAUDE.md · Rust · 9.4 KB",
+ "id": "2001139971460",
+ "install": "cargo fmt --all && cargo clippy --all-targets && cargo test --all",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No unwrap in production, no async in the CLI, no Clippy warnings, no unchecked commits, no skipping or reordering plan steps without asking.",
+ "name": "rtk-ai/rtk",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 9664,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 91027,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/rtk-ai/rtk",
+ "users": 1,
+ "what": "Requires formatting, Clippy and tests to pass before commits, with separate handling for the proxy workspace and startup checks for filter changes."
+}

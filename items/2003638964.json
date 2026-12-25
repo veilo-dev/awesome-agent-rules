@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors and reviewers using AI agents on ansible-core Python pull requests.",
+ "hardware": "AGENTS.md · Python · 7.0 KB",
+ "id": "2003638964",
+ "install": "",
+ "language": "Python",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No code or dependencies that break GPLv3/BSD-2-Clause licensing rules; reviews should not repeat issues that automated sanity tests already catch.",
+ "name": "ansible/ansible",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 7212,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 72001,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/ansible/ansible",
+ "users": 1,
+ "what": "Requires ordered PR review steps, changelog fragments and tests, license-compatible dependencies, and AI-assistance disclosure, with guidance for diagnosing CI failures."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors using coding agents on the Falcon Python WSGI/ASGI web framework",
+ "hardware": "AGENTS.md · Python · 6.0 KB",
+ "id": "2007040500",
+ "install": "tox -e ruff,pep8,pep8-docstrings",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No agent-opened pull requests, issues, comments or checklist ticks; no invented issue numbers or author handles; no bulk rewrite of percent formatting.",
+ "name": "falconry/falcon",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 6102,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 9824,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/falconry/falcon",
+ "users": 1,
+ "what": "Requires tox gates with 100% branch coverage, Ruff, mypy and docs checks, plus WSGI/ASGI parity and news fragments for functionality changes."
+}

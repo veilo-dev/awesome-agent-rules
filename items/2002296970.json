@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors and coding agents changing the WebdriverIO TypeScript monorepo.",
+ "hardware": "AGENTS.md · TypeScript · 11.2 KB",
+ "id": "2002296970",
+ "install": "pnpm run test:changed",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No hand-edits to build output or generated files, no switching package manager, no hiding flaky tests with retries or weaker assertions, no committing generated docs.",
+ "name": "webdriverio/webdriverio",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 11474,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 9910,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/webdriverio/webdriverio",
+ "users": 1,
+ "what": "Maps each kind of change to a minimum test command, assigns package ownership in a pnpm monorepo, and forbids hand-editing generated files."
+}

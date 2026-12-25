@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "C++20 desktop app contributors working in a strictly layered CMake codebase",
+ "hardware": "CLAUDE.md · C++ · 8.3 KB",
+ "id": "20052882701",
+ "install": "python3 tools/check_layers.py",
+ "language": "C++",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No upward dependencies or new cycles, no drive-by refactors, no weakened assertions, no touching the old GUI tree, no unapproved core class growth or AI attribution.",
+ "name": "prusa3d/PrusaSlicer",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 8495,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 9602,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/prusa3d/PrusaSlicer",
+ "users": 1,
+ "what": "Maps C++ layers (App, Biz, Domain) and library placement, forbids upward dependencies and cycles, and requires plan approval, Catch2 tests and a layer check."
+}

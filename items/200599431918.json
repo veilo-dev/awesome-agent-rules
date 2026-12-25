@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors and AI agents working on Oxc's Rust JavaScript/TypeScript toolchain.",
+ "hardware": "AGENTS.md · Rust · 8.8 KB",
+ "id": "200599431918",
+ "install": "just test",
+ "language": "Rust",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Avoid editing generated directories, adding unrequested benchmarks, standalone unit tests or new test infrastructure, and writing redundant comments. Unreviewed AI submissions are closed.",
+ "name": "oxc-project/oxc",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 8976,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 24014,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/oxc-project/oxc",
+ "users": 1,
+ "what": "Requires just-based formatting and test commands, crate-specific test locations, per-PR verification in stacks, and disclosure of AI use in issues and PRs."
+}

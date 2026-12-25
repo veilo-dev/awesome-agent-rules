@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Laravel and Vue developers working on Koel or similarly layered PHP apps",
+ "hardware": "AGENTS.md · PHP · 36.8 KB",
+ "id": "20047495360",
+ "install": "php artisan test --compact",
+ "language": "PHP",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No new base folders or dependency changes without approval; no removing tests unapproved; no writes from controllers; repositories stay read-only; no deprecated members.",
+ "name": "koel/koel",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 37681,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 17394,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/koel/koel",
+ "users": 1,
+ "what": "Requires repository-only model queries, service-layer writes, thin controllers, dependency injection and PHPUnit tests for every change in a Laravel app."
+}

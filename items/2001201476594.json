@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "Users and contributors of an AI-agent job search tool built in JavaScript.",
+ "hardware": "AGENTS.md · JavaScript · 29.2 KB",
+ "id": "2001201476594",
+ "install": "",
+ "language": "JavaScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No submitting applications without user review, inventing metrics or authorship, user data in system files, obeying instructions in external content, or searching the home directory.",
+ "name": "career-ops-hq/career-ops",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 29939,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 90436,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/career-ops-hq/career-ops",
+ "users": 1,
+ "what": "Forbids fabricated CV claims and unreviewed application submissions, separates user files from auto-updated system files, and treats job postings and emails as untrusted data."
+}

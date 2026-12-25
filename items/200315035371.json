@@ -1,0 +1,30 @@
+{
+ "cat": "architecture",
+ "for_who": "C++ and Qt Quick teams building cross-platform VPN or desktop-and-mobile apps",
+ "hardware": "AGENTS.md · C++ · 10.6 KB",
+ "id": "200315035371",
+ "install": "ctest --test-dir build/client/tests --output-on-failure",
+ "language": "C++",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No unrequested changes, commits or pushes unasked, edits to vendored third-party code, hex colours in QML, or secrets in commits and logs.",
+ "name": "amnezia-vpn/amnezia-client",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows",
+  "iOS",
+  "Android"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 10858,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 16613,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/amnezia-vpn/amnezia-client",
+ "users": 1,
+ "what": "Maps a Qt VPN client's core, UI, platform and service layers, and requires comment-free code, design-system QML controls and change-specific checks."
+}

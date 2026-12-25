@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors and coding agents working on the frp Go codebase.",
+ "hardware": "AGENTS.md · Go · 1.8 KB",
+ "id": "20048378947",
+ "install": "make alltest",
+ "language": "Go",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "",
+ "name": "fatedier/frp",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 1827,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 111278,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/fatedier/frp",
+ "users": 1,
+ "what": "Lists Make targets for building frps and frpc, unit, end-to-end and benchmark testing, formatting and linting, and points to benchmarking and release runbooks."
+}

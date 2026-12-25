@@ -1,0 +1,27 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to Nuke, a Swift image-loading library for Apple platforms.",
+ "hardware": "AGENTS.md · Swift · 6.5 KB",
+ "id": "20032012751",
+ "install": "make lint",
+ "language": "Swift",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No regenerated llms files in pull requests, no performance loss for cleanliness, no AI attribution lines in commits, and irreversible release steps need approval.",
+ "name": "kean/Nuke",
+ "platforms": [
+  "macOS",
+  "iOS"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 6645,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 8704,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/kean/Nuke",
+ "users": 1,
+ "what": "Sets Swift test commands and CI script rules, requires compiled documentation samples, keeps removed APIs as unavailable stubs, and gates releases behind confirmations."
+}

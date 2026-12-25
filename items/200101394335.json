@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "React and TypeScript teams building admin apps on Ant Design Pro",
+ "hardware": "CLAUDE.md · TypeScript · 5.9 KB",
+ "id": "200101394335",
+ "install": "npm run lint",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No hand edits to generated services, no ESLint or Prettier, no yarn or pnpm, no guessing antd APIs; commit before the irreversible simplify script.",
+ "name": "ant-design/ant-design-pro",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 6083,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 39041,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/ant-design/ant-design-pro",
+ "users": 1,
+ "what": "Maps Umi Max config, convention files, auth, state and styling layers; requires Biome and antd lint to pass and bans editing generated services."
+}

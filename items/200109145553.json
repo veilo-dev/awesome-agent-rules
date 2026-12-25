@@ -1,0 +1,28 @@
+{
+ "cat": "architecture",
+ "for_who": "Upstream contributors to Podman's Go codebase using AI coding assistants",
+ "hardware": "AGENTS.md · Go · 8.9 KB",
+ "id": "200109145553",
+ "install": "make validatepr",
+ "language": "Go",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No direct edits to vendored code, no coding-agent attribution in commits or PR descriptions, and security issues must not be reported publicly.",
+ "name": "podman-container-tools/podman",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 9132,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 33604,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/podman-container-tools/podman",
+ "users": 1,
+ "what": "Maps Podman's CLI, libpod and domain layers with local and remote paths, and requires validation, signed commits and untouched vendored code."
+}

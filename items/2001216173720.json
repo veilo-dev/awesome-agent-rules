@@ -1,0 +1,27 @@
+{
+ "cat": "architecture",
+ "for_who": "Maintainers of HTML-to-PDF template skills with Python tooling and packaged releases.",
+ "hardware": "AGENTS.md · HTML · 32.6 KB",
+ "id": "2001216173720",
+ "install": "python3 scripts/tests/test_build.py",
+ "language": "HTML",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No hand edits to generated files or chart SVGs, no second render call site, no em dashes; user-facing changes need confirmation; de-identify private demo data.",
+ "name": "tw93/Kami",
+ "platforms": [
+  "macOS",
+  "Web"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 33365,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 12891,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/tw93/Kami",
+ "users": 1,
+ "what": "Maps a document-template skill repo: distributable skill, site and tooling boundaries, single sources for registries and rendering, generated mirrors, and drift-check gates."
+}

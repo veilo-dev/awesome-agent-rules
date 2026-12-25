@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "C++ and Python contributors adding vector indexes or SIMD code to Faiss",
+ "hardware": "AGENTS.md · C++ · 8.5 KB",
+ "id": "20081227005",
+ "install": "make -C build test",
+ "language": "C++",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No private members, new inline header files, internal-only dependencies, unconditional x86 SIMD flags, negated throw-if-not conditions or redundant tests.",
+ "name": "facebookresearch/faiss",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 8739,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 42174,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/facebookresearch/faiss",
+ "users": 1,
+ "what": "Sets Faiss design decisions on Index classes, error macros, CMake source registration, subclass-first cast ordering, Python-first testing and evidence needed for new index types."
+}

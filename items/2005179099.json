@@ -1,0 +1,25 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to the go-redis multi-module Go client library",
+ "hardware": "CLAUDE.md + AGENTS.md · Go · 11.9 KB",
+ "id": "2005179099",
+ "install": "make fmt",
+ "language": "Go",
+ "license": "BSD-2-Clause",
+ "license_kind": "permissive",
+ "limits": "Hooks must not panic, close the client or mutate connection state; no AI-attribution lines in commits or PRs; no direct logging.",
+ "name": "redis/go-redis",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 12236,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 22306,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/redis/go-redis",
+ "users": 2,
+ "what": "Maps client types, connection pool, protocol and maintenance-notification subsystems, and sets hook contracts, spec-reading, error-wrapping and Conventional Commit rules."
+}

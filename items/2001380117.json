@@ -1,0 +1,30 @@
+{
+ "cat": "architecture",
+ "for_who": "Flutter and Go VPN client developers reviewing changes across mobile and desktop",
+ "hardware": "AGENTS.md · Dart · 7.1 KB",
+ "id": "2001380117",
+ "install": "",
+ "language": "Dart",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No hand-editing generated FFI bindings, no network or config fetches during iOS tunnel start, no blocking Android's main thread, no raw upstream errors across the Go boundary.",
+ "name": "getlantern/lantern",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows",
+  "iOS",
+  "Android"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 7232,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 17314,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/getlantern/lantern",
+ "users": 1,
+ "what": "Maps Lantern's Flutter, Go core and native layers, lists recurring bug classes to check in reviews, and names cross-layer contracts such as FFI bindings and platform channels."
+}

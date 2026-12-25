@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "TypeScript and pnpm monorepo teams running spec-driven, evidence-gated agent development",
+ "hardware": "AGENTS.md · TypeScript · 39.0 KB",
+ "id": "200826170402",
+ "install": "pnpm verify",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No editing generated or lock outputs, new Markdown files, code comments, useEffect or timers, other package managers or frameworks, or silently weakening spec rules.",
+ "name": "elizaOS/eliza",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 39886,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 20009,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/elizaOS/eliza",
+ "users": 1,
+ "what": "Requires spec-first work on a fixed TypeScript stack, pull requests against develop with full verification and before-and-after evidence, and forbids editing generated files."
+}

@@ -1,0 +1,28 @@
+{
+ "cat": "architecture",
+ "for_who": "Tauri 2, React 19 and Rust desktop teams with cargo workspaces",
+ "hardware": "AGENTS.md · TypeScript · 23.7 KB",
+ "id": "2001238992253",
+ "install": "bun run lint && bun run typecheck && bun run test",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No agent attribution in commits, no hand edits to copied theme files, no invoke from components, no new top-level dependencies without discussion, PRs target dev.",
+ "name": "tryatlas/atlas",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 24318,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 9050,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/tryatlas/atlas",
+ "users": 1,
+ "what": "Maps silent-failure invariants in a Tauri app: IPC contract tests, an engine crate quarantine, design-system ratchet, store boundaries, plus tiered commit and PR gates."
+}

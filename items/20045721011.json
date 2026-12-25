@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Java contributors to SkyWalking's observability backend, especially its modular OAP server",
+ "hardware": "CLAUDE.md · Java · 26.8 KB",
+ "id": "20045721011",
+ "install": "",
+ "language": "Java",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No post-JDK 11 features, star imports, author tags or Chinese in source; no editing released SWIPs; test changes or deletions need human approval.",
+ "name": "apache/skywalking",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 27468,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 25049,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/apache/skywalking",
+ "users": 1,
+ "what": "Maps SkyWalking's OAP server modules and provider system, and sets module dependency declarations, JDK 11 compatibility, checkstyle rules, and frozen design-proposal docs."
+}

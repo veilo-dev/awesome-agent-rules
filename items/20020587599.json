@@ -1,0 +1,28 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors and coding agents changing Apache Flink's Java codebase, especially Table/SQL.",
+ "hardware": "AGENTS.md · Java · 32.4 KB",
+ "id": "20020587599",
+ "install": "./mvnw spotless:check",
+ "language": "Java",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No Java 17 syntax outside its test module, no new ArchUnit violations, no per-record logging, no new Calcite-operator path for SQL functions.",
+ "name": "apache/flink",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 33149,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 26542,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/apache/flink",
+ "users": 1,
+ "what": "Maps Flink modules and planner, runtime and API boundaries, with step-by-step change patterns and required tests for SQL functions, configuration options, connectors and serializers."
+}

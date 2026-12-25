@@ -1,0 +1,28 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors changing portable POSIX shell tools that must run across several shells",
+ "hardware": "AGENTS.md · Shell · 22.5 KB",
+ "id": "200612230",
+ "install": "npm test",
+ "language": "Shell",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Never test against a live nvm installation; changing existing tests needs maintainer approval; avoid Bash-only features in core code; leave the caller's shell unchanged.",
+ "name": "nvm-sh/nvm",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 23050,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 96619,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/nvm-sh/nvm",
+ "users": 1,
+ "what": "Requires isolated test environments, unit tests for every changed function, cross-shell urchin runs, shellcheck and docs checks for nvm's POSIX shell code."
+}

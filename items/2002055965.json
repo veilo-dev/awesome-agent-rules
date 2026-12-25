@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to Swagger UI's React and Redux plugin-based JavaScript codebase",
+ "hardware": "CLAUDE.md · JavaScript · 31.8 KB",
+ "id": "2002055965",
+ "install": "npm run test:unit",
+ "language": "JavaScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No new plain JavaScript files, no cross-plugin imports, no dynamically built Tailwind class names, no drive-by SCSS migration, zero lint warnings on staged files.",
+ "name": "swagger-api/swagger-ui",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 32539,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 29120,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/swagger-api/swagger-ui",
+ "users": 1,
+ "what": "Maps Swagger UI's plugin layout, forbids cross-plugin imports, requires TypeScript for new files, and lists lint, Jest, Playwright and artifact test commands."
+}

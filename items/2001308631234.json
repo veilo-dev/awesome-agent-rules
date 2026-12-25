@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "TypeScript ESM pnpm monorepo contributors working with agent-driven pull requests",
+ "hardware": "AGENTS.md · TypeScript · 5.6 KB",
+ "id": "2001308631234",
+ "install": "pnpm build",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No engine imports in core, no hand-edited versions or changelogs, no timer sleeps in tests, no most code comments, no agent PR approvals.",
+ "name": "e2e-inc/e2e",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 5721,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 15362,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/e2e-inc/e2e",
+ "users": 1,
+ "what": "Forbids core packages importing engine packages, and sets contract, test-quality, changeset and merge rules for an agentic testing framework."
+}

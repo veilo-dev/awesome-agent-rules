@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors and coding agents changing the Ruby on Rails framework monorepo",
+ "hardware": "AGENTS.md · Ruby · 7.1 KB",
+ "id": "2008514",
+ "install": "",
+ "language": "Ruby",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Avoid manual set-and-restore of config in tests, RSpec-style spec directories, doc comments on private methods, RDoc markup, and changelog entries for refactors or minor fixes.",
+ "name": "rails/rails",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 7261,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 59190,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/rails/rails",
+ "users": 1,
+ "what": "Requires per-component Minitest runs, per-adapter Active Record tests, RuboCop, CHANGELOG entries for feature changes, and new behavior gated by versioned configuration defaults."
+}

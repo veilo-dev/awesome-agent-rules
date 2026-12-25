@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "Kotlin Android music app forks, especially AI-assisted contributors who cannot code.",
+ "hardware": "AGENTS.md · Kotlin · 5.1 KB",
+ "id": "2001270126592",
+ "install": "./gradlew :app:compileArm64FossDebugKotlin",
+ "language": "Kotlin",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No removing credits, paywalls, ads or secrets; no unexplained version, signing, CI or schema changes; no commits, pushes or pull requests without approval.",
+ "name": "realidkroo/Mochy-Music",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 5260,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 10544,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/realidkroo/Mochy-Music",
+ "users": 1,
+ "what": "Forbids paywalls, ads and removing fork credits, protects signing, app ID, CI, translations and database schema, and requires a Kotlin compile check."
+}

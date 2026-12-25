@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Python projects using uv and semantic-release with a prerelease branch.",
+ "hardware": "AGENTS.md · Python · 5.1 KB",
+ "id": "200749126547",
+ "install": "make lint",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No direct commits or force pushes to main or pre/beta; no hand edits to changelog, version or lockfile; no committed secrets; no rewriting tests to pass.",
+ "name": "ScrapeGraphAI/Scrapegraph-ai",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 5217,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 33226,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/ScrapeGraphAI/Scrapegraph-ai",
+ "users": 1,
+ "what": "Requires branching from and targeting pre/beta with Conventional Commits, running lint and tests before pushing, and leaving release-managed files untouched."
+}

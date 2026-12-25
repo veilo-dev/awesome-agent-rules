@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "TypeScript npm workspace teams wanting agents to pass checks before finishing",
+ "hardware": "AGENTS.md · TypeScript · 1.8 KB",
+ "id": "200134417832",
+ "install": "npm run lint",
+ "language": "TypeScript",
+ "license": "MPL-2.0",
+ "license_kind": "copyleft",
+ "limits": "No deploy commands; no emojis, obvious comments or trailing periods on list items in documentation.",
+ "name": "rolling-scopes/rsschool-app",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 1891,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 10384,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/rolling-scopes/rsschool-app",
+ "users": 1,
+ "what": "Requires lint, test, compile and format runs after any file change, forbids deploy commands, and sets a plain-English documentation style."
+}

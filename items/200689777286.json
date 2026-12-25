@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Python FastAPI, Postgres memory server with optional multi-tenancy",
+ "hardware": "CLAUDE.md · Python · 54.1 KB",
+ "id": "200689777286",
+ "install": "uv run ruff check src/",
+ "language": "Python",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No private references in this public repo; no DB sessions held across external calls; no writes through read-only sessions; only maintainers open pull requests.",
+ "name": "plastic-labs/honcho",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 55348,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 8597,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/plastic-labs/honcho",
+ "users": 1,
+ "what": "Maps Honcho's API and background pipeline, and sets rules for database sessions, tenant isolation, lock ordering to avoid deadlocks, and keeping private references out."
+}

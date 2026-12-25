@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "C++17 contributors to gRPC core using Bazel and AI coding agents",
+ "hardware": "AGENTS.md · C++ · 3.1 KB",
+ "id": "20027729880",
+ "install": "",
+ "language": "C++",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No C++20 types, protobuf dependency in the :grpc target, unrequested BUILD files under src/, std::cerr or gpr_log logging, or unused named parameters.",
+ "name": "grpc/grpc",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 3176,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 45552,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/grpc/grpc",
+ "users": 1,
+ "what": "Maps gRPC's Bazel rule macros, BUILD file and test locations, dependency limits, and C++17 type and logging conventions."
+}

@@ -1,0 +1,28 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to Go debugger internals, including ptrace, DWARF and eBPF backends",
+ "hardware": "CLAUDE.md · Go · 12.5 KB",
+ "id": "20019994257",
+ "install": "make test",
+ "language": "Go",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No code without a failing test first; no skipping or disabling tests; no platform-specific code in generic files; don't modify process state directly.",
+ "name": "go-delve/delve",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 12850,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 24995,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/go-delve/delve",
+ "users": 1,
+ "what": "Maps Delve's service, process and backend layers, keeps platform code in OS/arch files, and requires test-first development with subsystem-prefixed commits."
+}

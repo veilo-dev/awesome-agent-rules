@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Go and Vue 3 container log viewer",
+ "hardware": "CLAUDE.md · Go · 39.2 KB",
+ "id": "200155297903",
+ "install": "bun run typecheck",
+ "language": "Go",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No locale or docs translation left stale, no scope beyond the agreed list, no non-Tailwind ESLint rules, no dashes or AI-style phrasing in GitHub posts.",
+ "name": "amir20/dozzle",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 40180,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 15207,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/amir20/dozzle",
+ "users": 1,
+ "what": "Maps Go backend packages and Vue frontend folders, and sets translation, scope, pre-PR verification and design-system rules for Dozzle."
+}

@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "Swift command-line tool contributors on macOS using SwiftPM and strict style conventions.",
+ "hardware": "AGENTS.md · Swift · 8.9 KB",
+ "id": "20040092232",
+ "install": "Scripts/test",
+ "language": "Swift",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No unnecessary renaming, reformatting or refactoring; private frameworks only when public APIs fall short; agents skip tests, format and lint unless asked.",
+ "name": "mas-cli/mas",
+ "platforms": [
+  "macOS"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 9066,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 12453,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/mas-cli/mas",
+ "users": 1,
+ "what": "Maps the Swift source folders, command structure and private framework use, and sets code-preference, refactoring, zsh scripting, formatting and test-path rules."
+}

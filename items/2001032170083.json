@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Python 3.12+ contributors adding agents, environments or benchmark adapters with uv.",
+ "hardware": "AGENTS.md · Python · 16.9 KB",
+ "id": "2001032170083",
+ "install": "uv run pytest tests/unit/",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No tests of CLI help or console output; avoid runtime asserts; prefer TaskGroup over gather; paginate large Supabase queries; append, don't insert, in docs lists.",
+ "name": "harbor-framework/harbor",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 17286,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 8376,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/harbor-framework/harbor",
+ "users": 1,
+ "what": "Requires Ruff fix, Ruff format and ty checks after code changes, defaults verification to unit tests, and maps agent, environment and adapter directories."
+}

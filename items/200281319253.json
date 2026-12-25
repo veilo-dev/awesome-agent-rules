@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Vue 3 and TypeScript component library contributors using a pnpm monorepo",
+ "hardware": "AGENTS.md · TypeScript · 3.6 KB",
+ "id": "200281319253",
+ "install": "pnpm lint && pnpm typecheck && pnpm test",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No unrequested commits, pushes or pull requests; no reverting others' work; avoid hand-editing generated output, needless dependencies and unrelated refactors.",
+ "name": "element-plus/element-plus",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 3674,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 27910,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/element-plus/element-plus",
+ "users": 1,
+ "what": "Requires formatting, lint, typecheck and Vitest tests to pass before commits, and maps the pnpm monorepo's component, theme, docs and tooling directories."
+}

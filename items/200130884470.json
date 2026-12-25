@@ -1,0 +1,26 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors and coding agents working on Solid's TypeScript reactive UI monorepo.",
+ "hardware": "AGENTS.md · TypeScript · 16.5 KB",
+ "id": "200130884470",
+ "install": "pnpm test",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No commits or pushes without explicit request, no edits when merely asked questions, no silent public API changes or shortcuts, no narrating code comments.",
+ "name": "solidjs/solid",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 16859,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 37275,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/solidjs/solid",
+ "users": 1,
+ "what": "Requires changesets for package source changes, explicit maintainer flagging of public API changes, rule-id citations, and blockquoted, attributed agent replies on GitHub."
+}

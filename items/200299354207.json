@@ -1,0 +1,31 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors and agents changing a Rust and Flutter cross-platform remote desktop app",
+ "hardware": "AGENTS.md · Rust · 20.8 KB",
+ "id": "200299354207",
+ "install": "cargo test --workspace",
+ "language": "Rust",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No bridge code generation, nested Tokio runtimes, locks held across await, unrelated refactors, edits to the translation template, or unnecessary unwraps and dependencies.",
+ "name": "rustdesk/rustdesk",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows",
+  "Web",
+  "iOS",
+  "Android"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 21258,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 137374,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/rustdesk/rustdesk",
+ "users": 1,
+ "what": "Maps Rust, Flutter and web layers, and sets rules for minimal diffs, older-peer compatibility, async Tokio code, Android JNI exports, localization and regression tests."
+}

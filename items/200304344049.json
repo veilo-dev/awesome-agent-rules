@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors and coding agents working on SvelteKit's pnpm JavaScript monorepo with JSDoc types.",
+ "hardware": "AGENTS.md · JavaScript · 4.1 KB",
+ "id": "200304344049",
+ "install": "pnpm -F @sveltejs/kit test:unit",
+ "language": "JavaScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Don't cancel lint or type checks early; avoid default exports and trailing commas.",
+ "name": "sveltejs/kit",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 4191,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 20959,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/sveltejs/kit",
+ "users": 1,
+ "what": "Requires formatting, lint, type check, unit tests, generated types and a changeset before pull requests in the SvelteKit monorepo."
+}

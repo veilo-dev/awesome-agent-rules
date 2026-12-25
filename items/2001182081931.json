@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "TypeScript pnpm monorepo contributors building a code-analysis plugin with a React dashboard",
+ "hardware": "CLAUDE.md · TypeScript · 8.7 KB",
+ "id": "2001182081931",
+ "install": "pnpm lint",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Dashboard must not import core's main entry; no native Devin manifest; do not duplicate MCP tools as skills; marketplace manifest takes no version field.",
+ "name": "KnowifyLab/Understand-Anything",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 8871,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 97525,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/KnowifyLab/Understand-Anything",
+ "users": 1,
+ "what": "Maps a pnpm monorepo's plugin packages, limits dashboard imports to browser-safe core subpaths, and requires synced version bumps across eight manifests when pushing."
+}

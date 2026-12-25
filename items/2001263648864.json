@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Maintainers and agents working on TypeScript CLI tooling and agent loop patterns.",
+ "hardware": "AGENTS.md · TypeScript · 1.8 KB",
+ "id": "2001263648864",
+ "install": "",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No auto-merging primitives docs, audit source or showcase assets without human review; fixes go through reviewed pull requests; unattended code experiments use git worktrees.",
+ "name": "cobusgreyling/loop-engineering",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 1815,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 11958,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/cobusgreyling/loop-engineering",
+ "users": 1,
+ "what": "Requires loop CLI tests, loop-audit build and scoring, and a demo script as quality gates, plus human review before merging sensitive changes."
+}

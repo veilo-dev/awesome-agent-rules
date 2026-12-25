@@ -1,0 +1,28 @@
+{
+ "cat": "build_test",
+ "for_who": "C++ contributors to the Hermes JavaScript engine, especially VM runtime work",
+ "hardware": "AGENTS.md · C++ · 13.8 KB",
+ "id": "200154201259",
+ "install": "cmake --build cmake-build-asan --target check-hermes",
+ "language": "C++",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No changing directory from the project root, no blind regeneration of test expectations, test262 only on request, no installing or replacing the missing issue tool.",
+ "name": "meta/hermes",
+ "platforms": [
+  "macOS",
+  "iOS",
+  "Android"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 14125,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 11497,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/meta/hermes",
+ "users": 1,
+ "what": "Requires AddressSanitizer Debug builds by default, gives CMake and lit test commands, maps engine directories, and sets C++ style and GC-handle rules."
+}

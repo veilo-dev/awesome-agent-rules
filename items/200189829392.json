@@ -1,0 +1,26 @@
+{
+ "cat": "build_test",
+ "for_who": "TypeScript Nx monorepo contributors using AI agents, especially on Windows.",
+ "hardware": "AGENTS.md · TypeScript · 2.4 KB",
+ "id": "200189829392",
+ "install": "",
+ "language": "TypeScript",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "Advises against calling underlying tools directly, assuming Nx configuration details, or trusting the built-in search alone for critical Windows searches.",
+ "name": "ever-co/gauzy",
+ "platforms": [
+  "Windows"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 2453,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 8977,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/ever-co/gauzy",
+ "users": 1,
+ "what": "Requires running build, lint and test tasks through Nx, using Nx MCP tools for workspace questions, and verifying critical Windows code searches with findstr."
+}

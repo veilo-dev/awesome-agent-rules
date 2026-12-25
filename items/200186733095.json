@@ -1,0 +1,26 @@
+{
+ "cat": "safety",
+ "for_who": "Kotlin Android VPN or proxy app contributors using Compose and Gradle",
+ "hardware": "AGENTS.md · Kotlin · 12.0 KB",
+ "id": "200186733095",
+ "install": "",
+ "language": "Kotlin",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No logging of credentials or keys, no out-of-scope refactors, no editing generated native libraries, no blanket git staging, no file-wide deprecation suppression.",
+ "name": "2dust/v2rayNG",
+ "platforms": [
+  "Android"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 12295,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 68395,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/2dust/v2rayNG",
+ "users": 1,
+ "what": "Sets Android rules for task scope, local instruction files, persisted-data compatibility, secret-free logging, version-gated APIs, and change-specific Gradle validation."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Rust projects with few maintainers accepting AI-assisted contributions.",
+ "hardware": "AGENTS.md · Rust · 2.2 KB",
+ "id": "200205326947",
+ "install": "cargo test --workspace",
+ "language": "Rust",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No unrequested refactors, dependencies or config options; no nightly Rust; agents must not open PRs autonomously or write their descriptions.",
+ "name": "espanso/espanso",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 2254,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 15006,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/espanso/espanso",
+ "users": 1,
+ "what": "Requires a maintainer-approved issue, one change per PR under 500 lines, passing cargo format, lint and test checks, and human-written PR descriptions."
+}

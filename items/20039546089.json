@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors to a TypeScript state persistence library with data on users' devices",
+ "hardware": "AGENTS.md · TypeScript · 0.9 KB",
+ "id": "20039546089",
+ "install": "",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No breaking stored data, no overriding the seven-day package release age, no tag pushes or publish approvals unless a maintainer asks.",
+ "name": "endograph/redux-persist",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 942,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 12949,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/endograph/redux-persist",
+ "users": 1,
+ "what": "Requires running CI checks before pull requests, naming dependency changes, protecting stored data formats, and maintainer approval for tags and publishing."
+}

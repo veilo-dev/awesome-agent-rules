@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to Docker Compose honeypot platforms built with Shell, Ansible and Elastic Stack",
+ "hardware": "CLAUDE.md · Shell · 5.9 KB",
+ "id": "20027275442",
+ "install": "./docker/_tests/run.sh",
+ "language": "Shell",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "Keep the root compose file synced with the standard edition; smoke tests need prebuilt images; pipeline test events are real and remain stored.",
+ "name": "telekom-security/tpotce",
+ "platforms": [
+  "Linux"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 6030,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 9901,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/telekom-security/tpotce",
+ "users": 1,
+ "what": "Maps the T-Pot honeypot platform's orchestrator container, compose editions, log data flow and installer, with image build commands and per-service smoke tests."
+}

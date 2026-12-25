@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to a Python multi-provider LLM structured-output library using uv and Pydantic.",
+ "hardware": "CLAUDE.md · Python · 13.0 KB",
+ "id": "200653589102",
+ "install": "uv run ty check",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No mocking in tests; behaviour-changing pull requests must not skip the Unreleased changelog entry.",
+ "name": "567-labs/instructor",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 13329,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 14210,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/567-labs/instructor",
+ "users": 1,
+ "what": "Requires ruff, ty and pytest checks before commits, unmocked real-API tests, conventional commits, changelog entries, and a set sequence for adding LLM providers."
+}

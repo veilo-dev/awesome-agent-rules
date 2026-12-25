@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors to the Leptos Rust framework, especially those using AI assistance.",
+ "hardware": "AGENTS.md · Rust · 2.0 KB",
+ "id": "200519882617",
+ "install": "",
+ "language": "Rust",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Discourages drive-by PRs, unnecessary comments unlike nearby code, reproductions built on internal APIs, and custom router test harnesses.",
+ "name": "leptos-rs/leptos",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 2038,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 21660,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/leptos-rs/leptos",
+ "users": 1,
+ "what": "Prefers well-reproduced issues over drive-by PRs, asks contributions to match surrounding code style, and directs integration tests to examples/regression."
+}

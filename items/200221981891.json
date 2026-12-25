@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors and coding agents working in Playwright's TypeScript monorepo",
+ "hardware": "AGENTS.md · TypeScript · 12.1 KB",
+ "id": "200221981891",
+ "install": "npm run build",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No client/server cross-imports, unrequested pushes, commit amending, agent attribution, or unrequested JavaScript-only APIs. Don't add write operations to existing tests.",
+ "name": "microsoft/playwright",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 12430,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 103329,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/microsoft/playwright",
+ "users": 1,
+ "what": "Sets build, pre-PR lint and per-browser test commands, rules for writing new tests, client/server import boundaries, and commit, push and attribution restrictions."
+}

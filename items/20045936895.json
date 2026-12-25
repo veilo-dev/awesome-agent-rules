@@ -1,0 +1,27 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors to a public TypeScript/React monorepo with yarn and CI-gated merges",
+ "hardware": "CLAUDE.md + AGENTS.md · TypeScript · 10.7 KB",
+ "id": "20045936895",
+ "install": "yarn lint && yarn typecheck-client",
+ "language": "TypeScript",
+ "license": "GPL-2.0",
+ "license_kind": "copyleft",
+ "limits": "No internal URLs in public text, no unasked .env edits or saved login traffic, no unjustified type suppression, no narrating comments, keep curly quotes.",
+ "name": "Automattic/wp-calypso",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 10929,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 12670,
+ "subs": 1,
+ "threads": 5,
+ "url": "https://github.com/Automattic/wp-calypso",
+ "users": 2,
+ "what": "Requires change verification and rerunning affected PR test steps, sets CI failure and merge checks, and forbids internal links in public text."
+}

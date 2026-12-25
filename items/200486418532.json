@@ -1,0 +1,26 @@
+{
+ "cat": "safety",
+ "for_who": "PowerShell and WPF contributors building Windows system utilities that change system settings.",
+ "hardware": "AGENTS.md · PowerShell · 17.8 KB",
+ "id": "200486418532",
+ "install": "",
+ "language": "PowerShell",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No editing or committing generated winutil.ps1 or auto-generated docs; no npm, pnpm, yarn or npx on the host; no modifying original ISOs; no stored secrets.",
+ "name": "ChrisTitusTech/winutil",
+ "platforms": [
+  "Windows"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 18220,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 68980,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/ChrisTitusTech/winutil",
+ "users": 1,
+ "what": "Forbids editing or committing the compiled script, bars host-side npm tooling for docs, and requires compile, Pester and analyzer checks for WinUtil changes."
+}

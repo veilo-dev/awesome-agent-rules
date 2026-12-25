@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a TypeScript Next.js monorepo proxying many LLM providers.",
+ "hardware": "AGENTS.md · TypeScript · 25.9 KB",
+ "id": "2001157102282",
+ "install": "npm run lint && npm run typecheck:core",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No committed secrets, direct commits to the main branch, hook bypassing without approval, dynamic code evaluation, raw SQL in routes, or AI attribution in commits.",
+ "name": "cheaper-inference/OmniRoute",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 26535,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 96050,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/cheaper-inference/OmniRoute",
+ "users": 1,
+ "what": "Maps the AI router's request pipeline and directories, and sets test, typecheck, coverage-ratchet, file-placement, database-access and error-sanitizing rules."
+}

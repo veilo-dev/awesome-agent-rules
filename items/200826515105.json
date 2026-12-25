@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to TypeScript and Bun monorepos building terminal coding agents",
+ "hardware": "AGENTS.md · TypeScript · 0.9 KB",
+ "id": "200826515105",
+ "install": "",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No force pushes to main; dependency injection is preferred over mocking modules.",
+ "name": "CodebuffAI/freebuff",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 961,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 15100,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/CodebuffAI/freebuff",
+ "users": 1,
+ "what": "Maps a Bun TypeScript monorepo's CLI, SDK, agents and runtime packages, and sets rules for dependency injection, tmux CLI testing and protecting main."
+}

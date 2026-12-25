@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Kata Containers contributors using AI agents on Rust and Go runtime code",
+ "hardware": "AGENTS.md · Rust · 23.0 KB",
+ "id": "200113404957",
+ "install": "make -C src/agent check",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No GitHub posting, no writing commit, PR or issue prose for the user, no rewriting outside history or unasked irreversible actions; no new Go runtime features.",
+ "name": "kata-containers/kata-containers",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 23547,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 9396,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/kata-containers/kata-containers",
+ "users": 1,
+ "what": "Requires per-component check and test runs, static checks and per-commit builds, with bug fixes mirrored across Go and Rust runtimes and new features only in Rust."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a pnpm and Turborepo TypeScript monorepo with Next.js apps.",
+ "hardware": "AGENTS.md · TypeScript · 6.5 KB",
+ "id": "200214587193",
+ "install": "pnpm typecheck",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No hand edits to generated files, no internal or confidential details in public content, no hardcoded colors, no rising lint warning counts.",
+ "name": "supabase/supabase",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 6666,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 116290,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/supabase/supabase",
+ "users": 1,
+ "what": "Maps the Supabase monorepo's apps and packages, lists CI checks and generated files not to hand-edit, and sets UI, export and public-content conventions."
+}

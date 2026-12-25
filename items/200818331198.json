@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors and coding agents working on Python agent libraries in a uv workspace.",
+ "hardware": "AGENTS.md · Python · 21.1 KB",
+ "id": "200818331198",
+ "install": "",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No repository-wide typecheck, test or coverage runs locally; no Claude co-author trailers; no unneeded casts, Any types or subprocess tests; no unreproduced scope widening.",
+ "name": "pydantic/pydantic-ai",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 21577,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 21907,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/pydantic/pydantic-ai",
+ "users": 1,
+ "what": "Requires gathering issue context and maintainer alignment before coding, narrowly scoped backward-compatible fixes, full type safety and coverage, and a set PR title format."
+}

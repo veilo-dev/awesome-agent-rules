@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "Contributors to a desktop app who handle UI changes and pull requests.",
+ "hardware": "AGENTS.md · Swift · 1.4 KB",
+ "id": "200870189331",
+ "install": "",
+ "language": "Swift",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No secrets, private chats, people's data, internal addresses or machine-specific details in the repo. Leaks go privately to maintainers. UI behaviour changes only when the task asks.",
+ "name": "simular-ai/Agent-S",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 1468,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 13319,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/simular-ai/Agent-S",
+ "users": 1,
+ "what": "Requires screening commits and pull request material for sensitive data, and verifying desktop UI regression fixes against both old and fixed behaviour."
+}

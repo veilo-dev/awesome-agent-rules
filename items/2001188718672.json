@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a TypeScript Next.js web client for the pi agent",
+ "hardware": "AGENTS.md · TypeScript · 16.7 KB",
+ "id": "2001188718672",
+ "install": "npm test",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No Next production build during development, no webpack fallback, no web-only extension API additions beyond one stated exception, and no demo syncing.",
+ "name": "agegr/pi-web",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 17085,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 8865,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/agegr/pi-web",
+ "users": 1,
+ "what": "Maps each feature area to its files and required design notes, keeps extensions behaving as in the pi CLI, and freezes the demo folder."
+}

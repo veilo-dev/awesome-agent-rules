@@ -1,0 +1,28 @@
+{
+ "cat": "workflow",
+ "for_who": "Python and frontend desktop app maintainers who need strict, evidence-based release gating",
+ "hardware": "CLAUDE.md + AGENTS.md · Python · 4.8 KB",
+ "id": "2001015815983",
+ "install": "",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No retagging or direct release edits; no publishing or paid calls without authorization; never upload secrets, raw telemetry or user media publicly.",
+ "name": "zhouxiaoka/autoclip",
+ "platforms": [
+  "macOS",
+  "Windows"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 4927,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 24980,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/zhouxiaoka/autoclip",
+ "users": 2,
+ "what": "Requires a quality gate script, installed-package acceptance on Windows and macOS, pre-release before promotion, and adherence to the design document for UI decisions."
+}

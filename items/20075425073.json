@@ -1,0 +1,25 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors to RxDB, a TypeScript local-first database, editing code or docs.",
+ "hardware": "CLAUDE.md + AGENTS.md · TypeScript · 65.6 KB",
+ "id": "20075425073",
+ "install": "npm run lint && npm run check-types",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No TypeScript enums or plain Error throws, no usage-only checks in production code, no reimplementing buggy dependencies, no LLM-directed text, no CDN for docs.",
+ "name": "pubkey/rxdb",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 67222,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 23470,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/pubkey/rxdb",
+ "users": 2,
+ "what": "Sets RxDB changelog, breaking-change pull request titles, error-code and dev-mode check conventions, plus detailed documentation writing, linking and example-schema rules."
+}

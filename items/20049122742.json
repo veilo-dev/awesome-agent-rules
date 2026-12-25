@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors and agents maintaining a multi-module Java 8 Maven SDK for WeChat.",
+ "hardware": "AGENTS.md · Java · 9.0 KB",
+ "id": "20049122742",
+ "install": "mvn test",
+ "language": "Java",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No committed credentials or build output, no Java 9+ features, no unapproved pushes, PR creation, merges or history rewrites, no hard resets or forced checkouts.",
+ "name": "binarywang/WxJava",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 9188,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 33242,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/binarywang/WxJava",
+ "users": 1,
+ "what": "Requires Java 8 compatibility, module-scoped Maven tests, regression tests for fixes, consistency across HTTP client implementations, and Simplified Chinese pull request reviews."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Cookiecutter Django template using Python, uv and Jinja2.",
+ "hardware": "AGENTS.md · Python · 4.2 KB",
+ "id": "20012115269",
+ "install": "uv run pytest -n auto tests",
+ "language": "Python",
+ "license": "BSD-3-Clause",
+ "license_kind": "permissive",
+ "limits": "",
+ "name": "cookiecutter/cookiecutter-django",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 4346,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 13649,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/cookiecutter/cookiecutter-django",
+ "users": 1,
+ "what": "Maps the Django template's generation flow, hooks and tests, sets uv, pytest and ruff commands, and lists steps for adding a template option."
+}

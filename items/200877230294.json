@@ -1,0 +1,28 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a TypeScript React, Express, tRPC, Prisma and Tauri app",
+ "hardware": "CLAUDE.md · TypeScript · 4.8 KB",
+ "id": "200877230294",
+ "install": "bun run build:web",
+ "language": "TypeScript",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "",
+ "name": "blinkospace/blinko",
+ "platforms": [
+  "Web",
+  "iOS",
+  "Android"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 4894,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 11323,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/blinkospace/blinko",
+ "users": 1,
+ "what": "Maps the Blinko monorepo's frontend, server, Prisma and shared directories, lists Bun commands, and sets patterns for tRPC routes, MobX stores and AI providers."
+}

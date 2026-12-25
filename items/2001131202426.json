@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a TypeScript, React and StyleX design system using pnpm.",
+ "hardware": "AGENTS.md · TypeScript · 17.8 KB",
+ "id": "2001131202426",
+ "install": "",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No internal Meta context in commits, no barrel imports within packages, no unapproved data attributes, no script-positioned anchored layers, no per-item catalog manifests.",
+ "name": "meta/astryx",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 18179,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 37194,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/meta/astryx",
+ "users": 1,
+ "what": "Requires checking governing spec records before edits, limits new Effects and data attributes, bans barrel imports inside packages, and gates pull requests on preflight checks."
+}

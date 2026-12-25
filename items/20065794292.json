@@ -1,0 +1,28 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a TypeScript CSS-in-JS library spanning web, RSC and React Native",
+ "hardware": "AGENTS.md · TypeScript · 37.7 KB",
+ "id": "20065794292",
+ "install": "pnpm check:type-resolution",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No effect hooks in library code, type-checker bypasses, DOM imports in the native entry, git stash, unapproved new-branch pushes, merge commits, or manual changelog edits.",
+ "name": "styled-components/styled-components",
+ "platforms": [
+  "Web",
+  "iOS",
+  "Android"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 38574,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 41007,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/styled-components/styled-components",
+ "users": 1,
+ "what": "Sets rules for server-component, React Native and web render paths, CSS parser security, hook and effect bans, strict typing, and test-first development."
+}

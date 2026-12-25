@@ -1,0 +1,28 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to a Python model-serving project with a Next.js web UI",
+ "hardware": "AGENTS.md · Python · 7.9 KB",
+ "id": "200653496050",
+ "install": "pytest -vv path/to/test_file.py",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Avoid editing vendored third-party code or generated model docs, broad refactors during localized fixes, and reverting users' existing changes unasked.",
+ "name": "xorbitsai/inference",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 8075,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 9749,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/xorbitsai/inference",
+ "users": 1,
+ "what": "Requires pre-commit checks, focused pytest runs, CI platform coverage for changed tests, regenerated model docs, and translation updates for changed English documentation."
+}

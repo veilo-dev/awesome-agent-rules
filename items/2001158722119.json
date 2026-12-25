@@ -1,0 +1,25 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors and coding agents working on the agent-skills Markdown skill repository.",
+ "hardware": "CLAUDE.md + AGENTS.md · JavaScript · 9.6 KB",
+ "id": "2001158722119",
+ "install": "",
+ "language": "JavaScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Avoid near-duplicate skills; personas must not invoke other personas; no router persona; do not restate contribution or anatomy guidance, link to it.",
+ "name": "addyosmani/agent-skills",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 9839,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 126584,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/addyosmani/agent-skills",
+ "users": 2,
+ "what": "Requires skill pre-flight checks, a fixed SKILL.md structure, overlap searches of open PRs before submitting, and small focused pull requests."
+}

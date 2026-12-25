@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "NestJS, React and Temporal pnpm monorepo contributors working on a production system.",
+ "hardware": "CLAUDE.md · TypeScript · 8.6 KB",
+ "id": "200664013991",
+ "install": "",
+ "language": "TypeScript",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No raw SQL, non-pnpm managers, npm UI components, edits to merged workflows, throwing in payment webhook paths, returning credential-bearing rows, or publishing advisories without explicit approval.",
+ "name": "gitroomhq/postiz-app",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 8769,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 44441,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/gitroomhq/postiz-app",
+ "users": 1,
+ "what": "Requires layered backend code from controller to repository, provider-generic logic, versioned Temporal workflows, Prisma-only queries and numbered QA steps in every pull request."
+}

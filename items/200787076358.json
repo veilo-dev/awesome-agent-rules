@@ -1,0 +1,25 @@
+{
+ "cat": "build_test",
+ "for_who": "TypeScript monorepo contributors changing a web scraping API and its workers",
+ "hardware": "CLAUDE.md + AGENTS.md · TypeScript · 3.1 KB",
+ "id": "200787076358",
+ "install": "pnpm harness pnpm exec vitest run ...",
+ "language": "TypeScript",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "Do not start the server manually for tests or bypass failing unused-code checks, including pre-existing ones; fix them before committing.",
+ "name": "firecrawl/firecrawl",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 3164,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 223651,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/firecrawl/firecrawl",
+ "users": 2,
+ "what": "Requires happy-path and failure E2E tests for API changes, run through a pnpm harness, with environment gating and CI verification via pull request."
+}
