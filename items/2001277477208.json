@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Agents working in repositories that keep a generated OpenWiki documentation index",
+ "hardware": "AGENTS.md · TypeScript · 1.5 KB",
+ "id": "2001277477208",
+ "install": "",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No preloading or searching wikis at task start; no hand edits to generated OpenWiki pages unless explicitly asked.",
+ "name": "langchain-ai/openwiki",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 1529,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 18462,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/langchain-ai/openwiki",
+ "users": 1,
+ "what": "Sets when agents should consult the generated openwiki/ index, treats source and tests as authoritative, and discourages hand-editing generated wiki pages."
+}

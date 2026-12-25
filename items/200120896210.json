@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors and coding agents working on Argo CD's Go backend and React UI",
+ "hardware": "AGENTS.md · Go · 12.9 KB",
+ "id": "200120896210",
+ "install": "make lint-local",
+ "language": "Go",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No hand-editing generated files, PRs without approved issues, duplicate or drive-by PRs; pushing, merging, force pushes and real-cluster changes need user approval.",
+ "name": "argoproj/argo-cd",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 13243,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 24917,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/argoproj/argo-cd",
+ "users": 1,
+ "what": "Requires code generation instead of hand edits, build, lint and test targets before commits, tests with every change, and defined component boundaries and upgrade compatibility."
+}

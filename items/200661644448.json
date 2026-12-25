@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Maintainers of a multi-framework TypeScript docs library in a pnpm monorepo",
+ "hardware": "AGENTS.md · TypeScript · 13.8 KB",
+ "id": "200661644448",
+ "install": "pnpm format",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No accidental public exports, framework imports in shared packages, hand edits to translations, porting features to the frozen Radix package, or local release versioning.",
+ "name": "fuma-nama/fumadocs",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 14100,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 13885,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/fuma-nama/fumadocs",
+ "users": 1,
+ "what": "Maps Fumadocs package boundaries: public export control, RSC-independent shared code, framework-agnostic imports, plugin API direction, plus docs, changeset and check rules."
+}

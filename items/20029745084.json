@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "PHP/Laravel developers working on Leantime's partly migrated, domain-driven codebase.",
+ "hardware": "CLAUDE.md · PHP · 60.0 KB",
+ "id": "20029745084",
+ "install": "",
+ "language": "PHP",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "Don't add new canvas work to the legacy Canvas domain; canvas lookups must not fall back to the session's current project; prefer HTMX over jQuery AJAX.",
+ "name": "Leantime/leantime",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 61481,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 12256,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/Leantime/leantime",
+ "users": 1,
+ "what": "Maps Leantime's Core and Domain layers, routing, events and services, steering new work to HTMX, Blade and get/post controllers, with fail-closed canvas authorization."
+}

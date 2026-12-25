@@ -1,0 +1,28 @@
+{
+ "cat": "architecture",
+ "for_who": "Rust desktop media app teams using agents with strict layering and clean-room rules",
+ "hardware": "AGENTS.md · Rust · 14.5 KB",
+ "id": "2001398091865",
+ "install": "cargo xtask ci",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No force pushes, merges or releases without operator approval; no reading copyleft source; no weakening or skipping tests; no secrets; no bypassing commit hooks.",
+ "name": "storytold/filmcraft",
+ "platforms": [
+  "macOS",
+  "Windows",
+  "Web"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 14832,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 20286,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/storytold/filmcraft",
+ "users": 1,
+ "what": "Maps a layered Rust video editor's crates, confines unsafe code to the platform crate, sends codecs to shared libraries, and sets per-crate lint and test checks."
+}

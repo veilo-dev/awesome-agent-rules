@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to a TypeScript React component library monorepo using pnpm and Nx",
+ "hardware": "AGENTS.md · TypeScript · 1.6 KB",
+ "id": "20071939872",
+ "install": "pnpm test",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No console.log calls; dependency resolution is strict.",
+ "name": "palantir/blueprint",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 1629,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 22312,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/palantir/blueprint",
+ "users": 1,
+ "what": "Lists pnpm and Nx commands for compiling, testing, linting and formatting the monorepo, and requires React Testing Library for new tests."
+}

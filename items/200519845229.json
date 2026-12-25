@@ -1,0 +1,27 @@
+{
+ "cat": "build_test",
+ "for_who": "Kotlin Compose Multiplatform app teams verifying UI on Android, TV and desktop",
+ "hardware": "AGENTS.md · Kotlin · 3.5 KB",
+ "id": "200519845229",
+ "install": "",
+ "language": "Kotlin",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No hand-written HTTP client, no fully qualified names in code, no committed verification screenshots or recordings, no development-history narration in comments or docs.",
+ "name": "open-ani/animeko",
+ "platforms": [
+  "macOS",
+  "Android"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 3545,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 22805,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/open-ani/animeko",
+ "users": 1,
+ "what": "Sets UI test practices with headless Compose tests, naming limits for backtick tests, rules for keeping screenshot evidence out of git, and generated API clients."
+}

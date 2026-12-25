@@ -1,0 +1,29 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Rust core with Tauri, React and WASM extensions",
+ "hardware": "CLAUDE.md + AGENTS.md · Rust · 26.8 KB",
+ "id": "200410749029",
+ "install": "cargo test --workspace",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No manual Wire implementations, println, casts to any or redefined backend types; ask before cleaning the Cargo build; never assume source stores are rebuildable.",
+ "name": "spacedriveapp/spacedrive",
+ "platforms": [
+  "macOS",
+  "Web",
+  "iOS"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 27392,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 39942,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/spacedriveapp/spacedrive",
+ "users": 2,
+ "what": "Maps a Rust daemon-client layout with action and query modules, operation registration macros, source-store data boundaries and generated TypeScript types."
+}

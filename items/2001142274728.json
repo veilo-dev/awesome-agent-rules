@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Node.js developers extending a browser automation server with routes, MCP tools or plugins",
+ "hardware": "AGENTS.md · JavaScript · 24.0 KB",
+ "id": "2001142274728",
+ "install": "npm test",
+ "language": "JavaScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No environment reads outside lib/config.js, no subprocess code beside route handlers, no growing the HTTP-only tool backlog, no credentials in the reporter client.",
+ "name": "jo-inc/camofox-browser",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 24578,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 12816,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/jo-inc/camofox-browser",
+ "users": 1,
+ "what": "Requires route changes to update OpenAPI docs and matching MCP tools, and isolates environment reads and subprocess spawning from route handlers."
+}

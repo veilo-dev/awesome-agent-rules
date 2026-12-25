@@ -1,0 +1,23 @@
+{
+ "cat": "architecture",
+ "for_who": "Maintainers of multi-plugin Claude Code or Cowork skill and command marketplaces.",
+ "hardware": "CLAUDE.md · 7.9 KB",
+ "id": "2001170266927",
+ "install": "python3 -m unittest discover -s tests",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No hard references to other plugins' commands; no promotional tone in further-reading links; no independent per-plugin versioning; skill names must match directory names.",
+ "name": "phuryn/pm-skills",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 8079,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 28945,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/phuryn/pm-skills",
+ "users": 1,
+ "what": "Maps a nine-plugin marketplace, forbids cross-plugin command references, and requires validator and unittest runs, synced versions and changelog entries after changes."
+}

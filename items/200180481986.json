@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "Security scanners, code analyzers and AI assistants reviewing Apache APISIX.",
+ "hardware": "AGENTS.md · Lua · 1.6 KB",
+ "id": "200180481986",
+ "install": "",
+ "language": "Lua",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "",
+ "name": "apache/apisix",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 1614,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 17472,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/apache/apisix",
+ "users": 1,
+ "what": "Directs agents doing security analysis to consult the project's threat model to decide whether findings are in scope before reporting them."
+}

@@ -1,0 +1,25 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Python UI design skill with an npm CLI installer",
+ "hardware": "CLAUDE.md + AGENTS.md · Python · 11.1 KB",
+ "id": "2001106996539",
+ "install": "npm run check:assets",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No direct pushes to main; use a branch and pull request. Edit data and scripts in the source directory, then sync mirrors. No symlinks.",
+ "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 11328,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 169338,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+ "users": 2,
+ "what": "Maps the source-of-truth data, scripts and templates, requires syncing them into mirrored copies checked by CI, and forbids direct pushes to main."
+}

@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to Python-based Claude Code skill suites for SEO and AI-search audits",
+ "hardware": "CLAUDE.md · Python · 5.9 KB",
+ "id": "2001160693255",
+ "install": "python3 -m pytest tests/",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Never write audit deliverables into the repo, hardcode white-label brand strings, or ignore robots.txt; crawls are capped on pages, timeouts, delay and concurrency.",
+ "name": "zubair-trabzada/geo-seo-claude",
+ "platforms": [
+  "Windows"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 5996,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 12460,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/zubair-trabzada/geo-seo-claude",
+ "users": 1,
+ "what": "Maps the orchestrator, subagent, sub-skill and script layers of a GEO-SEO toolkit, requiring JSON output from scripts and documentation updates alongside code."
+}

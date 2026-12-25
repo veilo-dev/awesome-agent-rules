@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "C++ inference engine contributors balancing runtime speed and binary size.",
+ "hardware": "AGENTS.md · C++ · 5.1 KB",
+ "id": "200181436799",
+ "install": "",
+ "language": "C++",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No touching private or internal paths, temporary directories, RTTI or exception reliance, or unagreed behavior changes beyond the request.",
+ "name": "alibaba/MNN",
+ "platforms": [
+  "iOS"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 5198,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 16843,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/alibaba/MNN",
+ "users": 1,
+ "what": "Maps where inference, operator and LLM changes belong, preserves public APIs, forbids C++ namespace-scope dynamic initialization, and requires verifying every fix."
+}

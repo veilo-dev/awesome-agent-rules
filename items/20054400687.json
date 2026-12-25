@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to k6, a Go load testing tool scripted in JavaScript.",
+ "hardware": "AGENTS.md · Go · 6.3 KB",
+ "id": "20054400687",
+ "install": "make check",
+ "language": "Go",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No force pushes, hard resets, rebases, direct pushes to master or overriding the commit author.",
+ "name": "grafana/k6",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 6484,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 32616,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/grafana/k6",
+ "users": 1,
+ "what": "Sets Make and Go commands for building, race-enabled testing, linting and code generation, maps k6's Go packages, and forbids history-rewriting Git operations."
+}

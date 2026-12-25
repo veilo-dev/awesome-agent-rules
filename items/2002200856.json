@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "C++ firmware developers adding features, G-code commands or boards to Marlin.",
+ "hardware": "AGENTS.md · C++ · 33.5 KB",
+ "id": "2002200856",
+ "install": "",
+ "language": "C++",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No hardcoded pins, blocking the main loop, or assuming 32-bit behaviour; keep experimental features out of the main configuration header; change shared HAL code cautiously.",
+ "name": "MarlinFirmware/Marlin",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 34329,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 17714,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/MarlinFirmware/Marlin",
+ "users": 1,
+ "what": "Maps Marlin's HAL, G-code pipeline, core modules and feature directories, with extension steps and embedded constraints for 8-bit and 32-bit targets."
+}

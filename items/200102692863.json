@@ -1,0 +1,28 @@
+{
+ "cat": "build_test",
+ "for_who": "Python and C++ contributors to ONNX using coding agents for pull requests.",
+ "hardware": "CLAUDE.md · Python · 8.2 KB",
+ "id": "200102692863",
+ "install": "",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No editing generated files, relative imports or invented PR labels. Dependencies need maintainer approval. Serious vulnerabilities are reported privately. Only human authors tick the PR checklist.",
+ "name": "onnx/onnx",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 8356,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 21874,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/onnx/onnx",
+ "users": 1,
+ "what": "Requires clean lint before tasks finish, DCO sign-offs, regenerating operator docs and proto files from sources, and backward-compatible, vendor-neutral spec changes."
+}

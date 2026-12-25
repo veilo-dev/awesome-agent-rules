@@ -1,0 +1,26 @@
+{
+ "cat": "workflow",
+ "for_who": "TypeScript dashboard teams on Vercel Edge and Tauri using agent-driven PRs.",
+ "hardware": "AGENTS.md · TypeScript · 18.9 KB",
+ "id": "2001130564872",
+ "install": "npm run test:related",
+ "language": "TypeScript",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No hand-editing generated code, no unauthorized merges or deploys, no screenshot branches or hook bypasses, no running scripts from unreviewed third-party PRs.",
+ "name": "koala73/worldmonitor",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 19395,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 96135,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/koala73/worldmonitor",
+ "users": 1,
+ "what": "Requires verified, ready pull requests with CI and review monitoring, UI screenshots, per-area check commands and enforced import boundaries."
+}

@@ -1,0 +1,27 @@
+{
+ "cat": "build_test",
+ "for_who": "Maintainers of a Python slide generator with web, desktop and hosted releases",
+ "hardware": "AGENTS.md · Python · 3.8 KB",
+ "id": "2001106663535",
+ "install": "npm run build:online",
+ "language": "Python",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No hosted-site-only features on main, no syncing main without explicit request, no re-resolving dependencies to dodge mirror errors, no sponsor branding after removal.",
+ "name": "Anionex/banana-slides",
+ "platforms": [
+  "Windows",
+  "Web"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 3844,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 16267,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/Anionex/banana-slides",
+ "users": 1,
+ "what": "Requires real-write and download checks in Docker E2E, pinned CI runners for Playwright, and keeps site-only features on a separate production branch."
+}

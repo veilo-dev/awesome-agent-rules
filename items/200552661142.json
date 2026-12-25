@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to Python monorepos with independently versioned uv packages and public APIs.",
+ "hardware": "AGENTS.md · Python · 20.6 KB",
+ "id": "200552661142",
+ "install": "uv run --group lint mypy .",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No breaking public APIs, direct pip, poetry or conda use, network calls in unit tests, unsafe evaluation or deserialization of user input, or unpinned GitHub Actions.",
+ "name": "langchain-ai/langchain",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 21087,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 151143,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/langchain-ai/langchain",
+ "users": 1,
+ "what": "Requires per-package uv setup, make test and lint gates, mypy type checks, network-free unit tests, stable public APIs and scoped Conventional Commit titles."
+}

@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "C++ Qt 6 and MLT developers contributing to the Shotcut video editor",
+ "hardware": "AGENTS.md · C++ · 5.4 KB",
+ "id": "2004118776",
+ "install": "cmake --build build/cc-debug",
+ "language": "C++",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No mixing old and new signal/slot styles in one block; do not convert old macros piecemeal; stop with remediation advice when dependency checks fail.",
+ "name": "mltframework/shotcut",
+ "platforms": [
+  "Windows"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 5528,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 16042,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/mltframework/shotcut",
+ "users": 1,
+ "what": "Maps singletons, data flow, docks and models, sets naming and signal/slot conventions, and documents CMake build, CTest and JavaScript test commands."
+}

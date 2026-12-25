@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Go and Vue 3 contributors extending a monitoring service's alerting or configuration",
+ "hardware": "AGENTS.md · Go · 4.6 KB",
+ "id": "200206214867",
+ "install": "make test",
+ "language": "Go",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No hand edits to generated web/static files, no provide/inject in Vue, and agent-made commits or PRs must disclose the agent and model.",
+ "name": "TwiN/gatus",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 4733,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 13209,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/TwiN/gatus",
+ "users": 1,
+ "what": "Maps Go packages and Vue frontend, lists steps for adding alerting providers and config sections, and sets ordering rules for config validation and API route security."
+}

@@ -1,0 +1,26 @@
+{
+ "cat": "build_test",
+ "for_who": "Rust and React/TypeScript monorepos that generate shared types with ts-rs.",
+ "hardware": "AGENTS.md · Rust · 4.0 KB",
+ "id": "2001002125012",
+ "install": "pnpm run check && pnpm run lint && cargo test --workspace",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Do not hand-edit generated files in shared/, including the TypeScript types; change the Rust generators instead. Never commit secrets.",
+ "name": "BloopAI/vibe-kanban",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 4081,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 29080,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/BloopAI/vibe-kanban",
+ "users": 1,
+ "what": "Requires formatting before task completion, sets type check, lint and Rust test commands, maps crates and frontend packages, and forbids hand-editing generated shared types."
+}

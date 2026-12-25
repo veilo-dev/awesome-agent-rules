@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Solo maintainers running Claude Code cloud sessions who want writes under their own name.",
+ "hardware": "CLAUDE.md · JavaScript · 1.5 KB",
+ "id": "2001188180267",
+ "install": "",
+ "language": "JavaScript",
+ "license": "CC0-1.0",
+ "license_kind": "permissive",
+ "limits": "No AI or agent credit anywhere, including Slack; cloud sessions must not directly open pull requests or close items; hooks must not be bypassed.",
+ "name": "mnfst/awesome-free-llm-apis",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 1574,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 15785,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/mnfst/awesome-free-llm-apis",
+ "users": 1,
+ "what": "Forbids AI attribution in commits, pull requests and comments, and routes cloud-session pull request creation and item closing through a GitHub workflow."
+}

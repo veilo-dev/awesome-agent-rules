@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "Contributors and agents working on public repos while holding employer-internal context.",
+ "hardware": "AGENTS.md · Go · 1.3 KB",
+ "id": "20023664475",
+ "install": "",
+ "language": "Go",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No internal names, operational metrics, logs, incident details, internal URLs or tools, personal data or secrets; rewrite real scenarios generically and flag suspicious content.",
+ "name": "Shopify/toxiproxy",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 1345,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 12620,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/Shopify/toxiproxy",
+ "users": 1,
+ "what": "Forbids putting internal identifiers, production data, internal links or sensitive data into commits, pull requests, issues, comments or test fixtures of this public repository."
+}

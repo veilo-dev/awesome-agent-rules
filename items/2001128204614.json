@@ -1,0 +1,26 @@
+{
+ "cat": "workflow",
+ "for_who": "Rust contributors and agents working on a terminal coding agent with hosted services.",
+ "hardware": "AGENTS.md · Rust · 7.3 KB",
+ "id": "2001128204614",
+ "install": "cargo build --profile selfdev",
+ "language": "Rust",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No unauthorized force pushes, PR merges or faked commit identity; no wrapping UI chrome; no synthetic benchmarks in real session storage; rollouts must not interrupt in-flight turns.",
+ "name": "1jehuang/jcode",
+ "platforms": [
+  "Windows"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 7461,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 23996,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/1jehuang/jcode",
+ "users": 1,
+ "what": "Requires small pushed commits under the user's Git identity, deploying and verifying every hosted change, live model discovery for providers, and isolated runtime testing."
+}

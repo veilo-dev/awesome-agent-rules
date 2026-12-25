@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Go and React self-hosted app teams supporting several database drivers",
+ "hardware": "AGENTS.md · Go · 14.1 KB",
+ "id": "200436297812",
+ "install": "cd web && pnpm lint && pnpm test",
+ "language": "Go",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No hand-editing generated proto output or creating catch-all utility packages; ask before heavy dependencies, auth/token changes, or Docker and release workflow changes.",
+ "name": "usememos/memos",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 14488,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 65280,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/usememos/memos",
+ "users": 1,
+ "what": "Maps Go package layers with depguard-enforced downward imports, and routes each kind of change to its verification commands, database migrations and proto regeneration."
+}

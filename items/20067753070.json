@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to a TypeScript and Rust pnpm monorepo publishing CLI and runtime packages.",
+ "hardware": "AGENTS.md · TypeScript · 9.1 KB",
+ "id": "20067753070",
+ "install": "pnpm type-check",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No internal packages in public dependencies, no focused or disabled tests, no console.log in CLI, no editing examples for testing, no skipping CI hooks.",
+ "name": "vercel/vercel",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 9359,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 16805,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/vercel/vercel",
+ "users": 1,
+ "what": "Requires a changeset on every pull request, lint and type checks, storm-based CLI test procedures, and bundling internal packages only as devDependencies of public ones."
+}

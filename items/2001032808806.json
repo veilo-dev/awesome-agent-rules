@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Python contributors to Strix, and agents running its security scans.",
+ "hardware": "AGENTS.md · Python · 7.2 KB",
+ "id": "2001032808806",
+ "install": "make check-all && uv run pytest",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Scan only targets the user is authorised to test; run CLI scans headless; billing top-ups need explicit approval.",
+ "name": "usestrix/strix",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 7328,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 81994,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/usestrix/strix",
+ "users": 1,
+ "what": "Requires Python 3.12+ with uv, one make target for ruff, mypy and bandit, pytest tests, and maps the strix package directories."
+}

@@ -1,0 +1,29 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors and coding agents on a large Rust workspace with GUI and terminal front-ends.",
+ "hardware": "AGENTS.md · Rust · 19.3 KB",
+ "id": "200384219990",
+ "install": "cargo nextest run --no-fail-fast --workspace",
+ "language": "Rust",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No full presubmit unless requested, no public disclosure of unpatched vulnerabilities, avoid wildcard match arms and nested terminal model locks.",
+ "name": "warpdotdev/warp",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows",
+  "Web"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 19760,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 66422,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/warpdotdev/warp",
+ "users": 1,
+ "what": "Sets an ordered validation sequence of targeted nextest, Clippy and formatting, maps GUI and TUI crates, and warns about terminal model lock deadlocks."
+}

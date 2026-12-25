@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors writing Rattle contracts, proofs or AnTT definitions.",
+ "hardware": "AGENTS.md · Rust · 0.6 KB",
+ "id": "2001500835946",
+ "install": "",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Do not treat Rattle or AnTT as Rust, Lean or Agda; check for a built compiler before starting the hours-long source build.",
+ "name": "anthropics/rattle",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 642,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 32780,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/anthropics/rattle",
+ "users": 1,
+ "what": "Requires reading the matching skill guide before writing Rattle or AnTT code, and checking for an existing compiler build before building from source."
+}

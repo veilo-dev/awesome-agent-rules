@@ -1,0 +1,25 @@
+{
+ "cat": "safety",
+ "for_who": "Contributors to Rust, Python and ESP32 WiFi-sensing code using Claude Code or Codex.",
+ "hardware": "CLAUDE.md + AGENTS.md · Rust · 17.4 KB",
+ "id": "200997737944",
+ "install": "cargo test --workspace --no-default-features",
+ "language": "Rust",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No committed credentials, personal or sensing data; no permission bypasses or discarding user changes; no workstation publishing; simulators do not count as hardware proof.",
+ "name": "ruvnet/RuView",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 17841,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 110328,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/ruvnet/RuView",
+ "users": 2,
+ "what": "Forbids committing secrets or sensing data and bypassing sandboxes, requires evidence labels on accuracy claims, and sets per-area validation gates for Rust, Python, harnesses and firmware."
+}

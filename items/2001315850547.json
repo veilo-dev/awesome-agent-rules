@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Rust developers working on robot daemons, streaming and on-device updates",
+ "hardware": "AGENTS.md · Rust · 2.7 KB",
+ "id": "2001315850547",
+ "install": "",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Don't work around version differences or refuse on version skew. Don't write persistent state outside /var/lib/robot. Don't treat media.stream as the preferred video path.",
+ "name": "pollen-robotics/microduck",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 2804,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 14639,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/pollen-robotics/microduck",
+ "users": 1,
+ "what": "Sets design rules for a robot codebase: one owning doc per mechanism, WebRTC as default camera path, persistent state in /var/lib/robot, and versioned API changes."
+}

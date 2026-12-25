@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to Apache TVM's C++ and Python compiler stack using coding agents",
+ "hardware": "AGENTS.md · Python · 3.3 KB",
+ "id": "20070746484",
+ "install": "cmake --build build --parallel",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No editable pip installs of TVM or tvm-ffi; avoid unrelated cleanups; lint only changed files on pull requests.",
+ "name": "apache/tvm",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 3346,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 13978,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/apache/tvm",
+ "users": 1,
+ "what": "Sets CMake build steps, PYTHONPATH-based development setup, targeted pytest and C++ test runs, and pre-commit linting limited to changed files."
+}

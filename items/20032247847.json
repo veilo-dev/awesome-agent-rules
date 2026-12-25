@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to the platform-based RxJS rewrite in TypeScript.",
+ "hardware": "AGENTS.md · TypeScript · 3.6 KB",
+ "id": "20032247847",
+ "install": "",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No polyfill over a conforming native Observable, no string-named RxJS methods, no unapproved global Symbol keys, no reviving removed RxJS 7 internals.",
+ "name": "ReactiveX/rxjs",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 3735,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 31758,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/ReactiveX/rxjs",
+ "users": 1,
+ "what": "Sets boundaries for RxJS Next: build on the native Observable, extend it only through exported Symbols, and keep RxJS 7 compatibility in a separate layer."
+}

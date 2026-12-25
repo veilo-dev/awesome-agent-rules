@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "Contributors and agents working on the TinaCMS TypeScript pnpm monorepo",
+ "hardware": "AGENTS.md · TypeScript · 10.6 KB",
+ "id": "200198488459",
+ "install": "pnpm test",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No public reporting or detail of vulnerabilities; no commit or push upon finding one; no npm or yarn except the size harness; no invented labels.",
+ "name": "tinacms/tinacms",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 10807,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 13915,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/tinacms/tinacms",
+ "users": 1,
+ "what": "Forbids publicly disclosing vulnerabilities in issues, commits or tests, and sets pnpm-only tooling, workspace version protocol, PR template and issue labelling rules."
+}

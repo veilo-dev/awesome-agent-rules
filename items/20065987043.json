@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Java and Kotlin contributors to a multi-module Gradle ORM library.",
+ "hardware": "AGENTS.md · Java · 3.0 KB",
+ "id": "20065987043",
+ "install": "./gradlew :mybatis-plus-core:test",
+ "language": "Java",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No pushing, opening or merging pull requests, rewriting history or destructive Git operations without explicit user authorisation; preserve the user's existing changes.",
+ "name": "baomidou/mybatis-plus",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 3102,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 17483,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/baomidou/mybatis-plus",
+ "users": 1,
+ "what": "Requires module-scoped Gradle tests, Spotless formatting, bytecode verification when compile targets change, and compatibility and SQL checks for Mapper, Wrapper and interceptor changes."
+}

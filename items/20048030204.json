@@ -1,0 +1,26 @@
+{
+ "cat": "workflow",
+ "for_who": "Agents and contributors working on the deck.gl TypeScript visualization monorepo.",
+ "hardware": "AGENTS.md · TypeScript · 9.6 KB",
+ "id": "20048030204",
+ "install": "yarn lint",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No unrequested issues, PRs or comments; no invented issue numbers, PR footers or co-author lines; no caches as fixes; avoid unnecessary dependencies.",
+ "name": "visgl/deck.gl",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 9877,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 14918,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/visgl/deck.gl",
+ "users": 1,
+ "what": "Requires assigned issues before first-time contributors write fixes, short templated PR descriptions, and lint, build and test gates before commit or merge."
+}

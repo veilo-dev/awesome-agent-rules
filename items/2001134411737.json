@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "TypeScript pnpm monorepo contributors publishing versioned npm packages with a docs site",
+ "hardware": "AGENTS.md · TypeScript · 6.0 KB",
+ "id": "2001134411737",
+ "install": "pnpm type-check",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No emojis in code or UI, no Markdown tables in web app docs, no hardcoded port flags, and portless must not be a project dependency.",
+ "name": "vercel-labs/json-render",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 6140,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 20203,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/vercel-labs/json-render",
+ "users": 1,
+ "what": "Requires type checks after each turn, documentation updates for user-facing changes, npm version checks before adding dependencies, and a manual single-PR release with synced package versions."
+}

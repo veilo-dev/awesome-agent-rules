@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors adding or changing service cards in a Vue 3 static dashboard",
+ "hardware": "AGENTS.md · Vue · 8.7 KB",
+ "id": "200137308006",
+ "install": "pnpm lint && pnpm test",
+ "language": "Vue",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No unsanitized v-html for API content; avoid native fetch in cards without justification; do not build headers from proxy config; preserve existing mock data.",
+ "name": "homer-dashboard/homer",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 8876,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 11802,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/homer-dashboard/homer",
+ "users": 1,
+ "what": "Maps Homer's Vue structure and requires service cards to build on Generic.vue and the service mixin, sanitize API HTML, and follow dummy-data mock conventions."
+}

@@ -1,0 +1,29 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to Flet's Python SDK, Dart package, Flutter client and extensions",
+ "hardware": "AGENTS.md · Python · 13.5 KB",
+ "id": "200473670467",
+ "install": "task test",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Unless asked: no tag pushes, version bumps, release notes, Flutter version changes or full integration runs. No pip install; don't hand-edit generated files.",
+ "name": "flet-dev/flet",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows",
+  "Web"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 13821,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 17649,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/flet-dev/flet",
+ "users": 1,
+ "what": "Requires uv and fvm, sets Python, Dart and integration test commands and test-writing rules, and maps how Python controls pair with Dart widgets."
+}

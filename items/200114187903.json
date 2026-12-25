@@ -1,0 +1,27 @@
+{
+ "cat": "build_test",
+ "for_who": "C++ contributors to FoundationDB's distributed database, using CMake, Ninja and simulation testing",
+ "hardware": "AGENTS.md · C++ · 11.8 KB",
+ "id": "200114187903",
+ "install": "ninja fdbclient_test",
+ "language": "C++",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No changes to persisted serialized fields without version gating; no co_await in catch handlers; don't swallow cancellation errors; confirm before backport PRs; don't edit generated output.",
+ "name": "apple/foundationdb",
+ "platforms": [
+  "macOS",
+  "Linux"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 12089,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 16975,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/apple/foundationdb",
+ "users": 1,
+ "what": "Sets narrow unit-test targets, simulation test registration, trace logging limits, coroutine pitfalls, serialization compatibility checks and branch naming for FoundationDB."
+}

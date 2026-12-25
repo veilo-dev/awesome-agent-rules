@@ -1,0 +1,28 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors and agents working on the mise Rust CLI codebase.",
+ "hardware": "AGENTS.md · Rust · 36.0 KB",
+ "id": "200586920414",
+ "install": "mise run lint",
+ "language": "Rust",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No vendored registry or plugin edits, Clippy allow attributes, hand-edited generated schemas or docs, semver assumptions about tool versions, or unapproved destructive commands.",
+ "name": "jdx/mise",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 36873,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 37366,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/jdx/mise",
+ "users": 1,
+ "what": "Maps the Rust library/binary split, backends and generated files, forbids vendored registry edits and Clippy suppressions, and sets versioning, deprecation and registry rules."
+}

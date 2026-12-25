@@ -1,0 +1,30 @@
+{
+ "cat": "architecture",
+ "for_who": "Flutter/Dart developers working on an HTTP(S) traffic capture proxy app",
+ "hardware": "AGENTS.md · Dart · 4.1 KB",
+ "id": "200649662864",
+ "install": "flutter test",
+ "language": "Dart",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Avoid deep handler branching for traffic features, source-only defaults where persisted config exists, breaking wildcard URL matching, and touching build outputs outside packaging tasks.",
+ "name": "wanghongenpin/proxypin",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows",
+  "iOS",
+  "Android"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 4173,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 14719,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/wanghongenpin/proxypin",
+ "users": 1,
+ "what": "Maps the Flutter proxy core, interceptor chain, persistence files and native boundaries, requiring shared proxy logic to stay separate from desktop and mobile UI code."
+}

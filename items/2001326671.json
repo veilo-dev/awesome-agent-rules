@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "Kotlin Android teams with multi-module, white-label, privacy-sensitive apps",
+ "hardware": "AGENTS.md · Kotlin · 8.0 KB",
+ "id": "2001326671",
+ "install": "./gradlew test lint detekt spotlessCheck",
+ "language": "Kotlin",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No depending on internal modules outside app wiring, logging personal data or credentials, telemetry or tracking, unrequested permissions or OAuth changes, hardcoded secrets, or unrelated cleanup.",
+ "name": "thunderbird/thunderbird-android",
+ "platforms": [
+  "Android"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 8179,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 14454,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/thunderbird/thunderbird-android",
+ "users": 1,
+ "what": "Requires modules to depend only on other modules' api layers, mandates Compose, Koin and MVI, forbids logging personal data, and gates changes on Gradle checks."
+}

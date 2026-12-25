@@ -1,0 +1,26 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to the LVGL C graphics library targeting MCUs through Linux boards",
+ "hardware": "AGENTS.md · C · 19.3 KB",
+ "id": "20060667730",
+ "install": "./tests/main.py --build-options OPTIONS_TEST_SYSHEAP test",
+ "language": "C",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No weakening tests or swapping reference images to pass, no float or double, no global allocated state, no public reporting of security issues, one topic per PR.",
+ "name": "lvgl/lvgl",
+ "platforms": [
+  "Linux"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 19787,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 25470,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/lvgl/lvgl",
+ "users": 1,
+ "what": "Requires module tests during work, a final full test run plus minimal and no-checks builds, regenerated files, argument checks and formatting for LVGL changes."
+}

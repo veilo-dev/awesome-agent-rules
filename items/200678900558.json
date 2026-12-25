@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Cloudflare Workers, Hono and Vue 3 temporary email service",
+ "hardware": "AGENTS.md · TypeScript · 6.3 KB",
+ "id": "200678900558",
+ "install": "pnpm lint",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No committed secrets. No local error catching just to suppress or rewrap request JSON parse failures. Changelogs, commit messages and PR text follow set formats and languages.",
+ "name": "dreamhunter2333/cloudflare_temp_email",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 6435,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 12293,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/dreamhunter2333/cloudflare_temp_email",
+ "users": 1,
+ "what": "Maps a Cloudflare Workers email service's directories, auth headers and mail pipeline, with per-folder pnpm commands, Playwright tests and changelog and docs sync duties."
+}

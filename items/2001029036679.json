@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors adding Claude Code subagent definitions to a Markdown collection.",
+ "hardware": "CLAUDE.md · Shell · 2.4 KB",
+ "id": "2001029036679",
+ "install": "",
+ "language": "Shell",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "",
+ "name": "VoltAgent/awesome-claude-code-subagents",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 2488,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 27494,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+ "users": 1,
+ "what": "Maps ten subagent category folders, defines the agent file frontmatter and tool permissions by role, and lists files to update when adding an agent."
+}

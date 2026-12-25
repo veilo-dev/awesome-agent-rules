@@ -1,0 +1,28 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to an Electron, React and TypeScript desktop dictation app with native helpers",
+ "hardware": "CLAUDE.md · JavaScript · 335.9 KB",
+ "id": "2001004647857",
+ "install": "",
+ "language": "JavaScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Do not regenerate the npm lockfile with a different Node major version than the pinned one.",
+ "name": "OpenWhispr/openwhispr",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 343968,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 14084,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/OpenWhispr/openwhispr",
+ "users": 1,
+ "what": "Maps the Electron process split, native listeners, paste pipeline and SQLite account scoping, and pins Node 24 for lockfile changes."
+}

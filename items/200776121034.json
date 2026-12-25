@@ -1,0 +1,30 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors to a multi-component repo with backend, Flutter, desktop, web and firmware.",
+ "hardware": "CLAUDE.md + AGENTS.md · Python · 4.0 KB",
+ "id": "200776121034",
+ "install": "",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No squash merges or direct pushes to main, no PR branches from the personal fork, and no stopping or replacing production macOS apps.",
+ "name": "BasedHardware/omi",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows",
+  "Web"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 4130,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 14237,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/BasedHardware/omi",
+ "users": 2,
+ "what": "Requires task worktrees, merge-commit pull requests to the main repository and preflight checks, and routes agents to per-component guides."
+}

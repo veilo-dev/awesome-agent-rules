@@ -1,0 +1,27 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to NativeScript core, a TypeScript Nx monorepo targeting iOS and Android.",
+ "hardware": "AGENTS.md · TypeScript · 5.5 KB",
+ "id": "20031492490",
+ "install": "npx nx run core:test",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Keep platform implementations in step, add JSDoc only to public API, use conventional commit titles, and close swept issues only with maintainer approval.",
+ "name": "NativeScript/NativeScript",
+ "platforms": [
+  "iOS",
+  "Android"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 5610,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 25725,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/NativeScript/NativeScript",
+ "users": 1,
+ "what": "Maps the Nx workspace packages and test apps, and requires parity between iOS and Android core files, with declaration files updated on public API changes."
+}

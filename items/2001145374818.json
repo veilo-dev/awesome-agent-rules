@@ -1,0 +1,26 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors using AI agents on a Swift macOS menu bar app",
+ "hardware": "AGENTS.md · Swift · 9.8 KB",
+ "id": "2001145374818",
+ "install": "sh scripts/lint.sh --strict",
+ "language": "Swift",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No resetting or stashing others' edits, no disabling checks, no AI co-author credit, no invented test results, no public security issues, no unapproved new features.",
+ "name": "thaw-app/Thaw",
+ "platforms": [
+  "macOS"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 9984,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 13397,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/thaw-app/Thaw",
+ "users": 1,
+ "what": "Requires signed-off commits, Conventional Commit PR titles against development, lint and test checks, and approval before running builds that change the live menu bar."
+}

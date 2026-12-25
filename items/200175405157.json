@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Go contributors to a cross-shell prompt engine where rendering speed matters",
+ "hardware": "AGENTS.md · Go · 4.3 KB",
+ "id": "200175405157",
+ "install": "go test ./...",
+ "language": "Go",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No unapproved dependencies, new else branches, uncached per-render I/O, rewriting main, auto-fixing struct field alignment, or committing or pushing unasked.",
+ "name": "JanDeDobbeleer/oh-my-posh",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 4379,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 23910,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/JanDeDobbeleer/oh-my-posh",
+ "users": 1,
+ "what": "Requires OS, shell and file calls to go through a mockable Environment interface, maps Go source directories, and sets test, lint and commit rules."
+}

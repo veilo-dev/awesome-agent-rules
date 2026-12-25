@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors and coding agents working on a TypeScript turn-based game engine library",
+ "hardware": "AGENTS.md · TypeScript · 6.8 KB",
+ "id": "200111614342",
+ "install": "pnpm test && pnpm run lint",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No npm or yarn, no commits to main, no pnpm settings in package.json, no imports from dist in source, no committing tarballs.",
+ "name": "boardgameio/boardgame.io",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 6978,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 12517,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/boardgameio/boardgame.io",
+ "users": 1,
+ "what": "Maps the engine's source folders, public subpackage entry points and rollup outputs, and requires pnpm with passing test and lint runs before pull requests."
+}

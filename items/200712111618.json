@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors to Marker, a Python document-to-markdown library using GPU models.",
+ "hardware": "AGENTS.md · Python · 2.9 KB",
+ "id": "200712111618",
+ "install": "uv run pytest -m cpu",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No version bumps or changelog edits unless a maintainer asks; no committing model weights, API keys or unlicensed documents; no reformatting unrelated files.",
+ "name": "datalab-to/marker",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 3001,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 41334,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/datalab-to/marker",
+ "users": 1,
+ "what": "Requires Conventional Commit PR titles, one change per PR, CPU tests, ruff on changed files only, and docs updates when CLI, API or output formats change."
+}

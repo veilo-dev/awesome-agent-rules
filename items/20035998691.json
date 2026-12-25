@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "Contributors to Electron packaging and auto-update tooling in TypeScript with pnpm and Vitest.",
+ "hardware": "CLAUDE.md · TypeScript · 4.8 KB",
+ "id": "20035998691",
+ "install": "pnpm ci:validate",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No ambient credential lookup, no non-null assertions or unchecked casts in shipped runtime packages, no process.env mutation in tests, no forced dependency flags, no logged secrets.",
+ "name": "electron-userland/electron-builder",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 4899,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 14741,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/electron-userland/electron-builder",
+ "users": 1,
+ "what": "Requires explicit configuration for credentials and signing keys, realpath checks on writes, warnings for breaking changes, and tests for every new guard or branch."
+}

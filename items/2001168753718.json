@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "TypeScript TanStack apps on Cloudflare Workers with Drizzle-style data layers and agent plugins",
+ "hardware": "AGENTS.md · TypeScript · 9.2 KB",
+ "id": "2001168753718",
+ "install": "node .agents/skills/design-pass/scripts/check.mjs",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No Wrangler or cf deploys for Every App mode, no client-supplied identity, no mocked ORM chains, no test-only exports, no secrets in docs or logs.",
+ "name": "every-app/open-seo",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 9405,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 31352,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/every-app/open-seo",
+ "users": 1,
+ "what": "Sets server function, service and repository layering, dual SQLite and Postgres compatibility, Vitest testing rules, Every App deploy restrictions and plugin version bumps."
+}

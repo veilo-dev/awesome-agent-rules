@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors changing Bazel's Java server, C++ client or Starlark files.",
+ "hardware": "AGENTS.md · Java · 2.3 KB",
+ "id": "20020773773",
+ "install": "bazel build //src:bazel-dev",
+ "language": "Java",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "",
+ "name": "bazelbuild/bazel",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 2357,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 26237,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/bazelbuild/bazel",
+ "users": 1,
+ "what": "Documents Bazel self-build targets, an isolated output base for trying dev binaries, reverse-dependency queries to find tests, and Java and Starlark style tools."
+}

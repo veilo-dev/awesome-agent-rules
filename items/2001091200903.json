@@ -1,0 +1,30 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors and app developers using Valdi's TypeScript, C++ and Bazel cross-platform stack.",
+ "hardware": "AGENTS.md · C++ · 37.6 KB",
+ "id": "2001091200903",
+ "install": "bazel test //...",
+ "language": "C++",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No React hooks or functional components; never print credential files or secrets; don't edit generated code; web dependencies must not be filegroups.",
+ "name": "Snapchat/Valdi",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Web",
+  "iOS",
+  "Android"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 38474,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 16395,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/Snapchat/Valdi",
+ "users": 1,
+ "what": "Maps the Valdi compiler, runtime and module directories, forbids React APIs in components, and sets where runtime flags belong and how to handle credentials."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Fastify, Drizzle, PostgreSQL and Vue 3 wiki codebase",
+ "hardware": "CLAUDE.md · TypeScript · 27.8 KB",
+ "id": "20065848095",
+ "install": "npm run typecheck",
+ "language": "TypeScript",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No new global permissions without maintainer approval, no gh CLI, no ESLint or Prettier, no hand-editing build output, no legacy fallbacks after migrations.",
+ "name": "requarks/wiki",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 28487,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 29534,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/requarks/wiki",
+ "users": 1,
+ "what": "Maps three separate workspaces and sets rules for database migrations, permission enforcement, code style and how far to verify changes in Wiki.js 3.x."
+}

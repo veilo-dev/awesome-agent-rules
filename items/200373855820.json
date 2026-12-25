@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Vue 3 and TypeScript component library using pnpm",
+ "hardware": "AGENTS.md · TypeScript · 5.0 KB",
+ "id": "200373855820",
+ "install": "pnpm run lint",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No unrequested public API or behavior changes, no manual formatting fixes, and no AI-tool branding or co-author trailers in pull requests.",
+ "name": "tusen-ai/naive-ui",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 5159,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 18650,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/tusen-ai/naive-ui",
+ "users": 1,
+ "what": "Maps the component library's directories and per-component layout, sets theming and naming conventions, and requires Angular-style commits and focused Vitest tests."
+}

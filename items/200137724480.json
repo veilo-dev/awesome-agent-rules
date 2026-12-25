@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors to a Haskell server, Go CLI and frontend console monorepo.",
+ "hardware": "AGENTS.md · TypeScript · 2.1 KB",
+ "id": "200137724480",
+ "install": "cabal build all --enable-tests --enable-benchmarks",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No rebase merging, no relying on local pre-commit hooks, no dumping WIP commit messages into squashes; keep the PR template structure intact.",
+ "name": "hasura/graphql-engine",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 2173,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 32126,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/hasura/graphql-engine",
+ "users": 1,
+ "what": "Requires wrapped commit messages, the repository PR template, passing checks before pull requests, a Haskell build gate and dependency table updates."
+}

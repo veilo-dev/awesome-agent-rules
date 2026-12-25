@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "BrowserOS contributors working on Chromium patches, browser builds, agents or docs.",
+ "hardware": "CLAUDE.md · Rust · 4.2 KB",
+ "id": "200985839104",
+ "install": "",
+ "language": "Rust",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "Don't run patch setup on verified pairs, change global bpatch config, or continue past failed checks; preserve uncommitted, untracked and unpushed work.",
+ "name": "browseros-ai/BrowserOS",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 4305,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 14804,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/browseros-ai/BrowserOS",
+ "users": 1,
+ "what": "Requires verifying that the paired Chromium patch clone is on the matching branch before editing patches or building, and stopping if verification fails."
+}

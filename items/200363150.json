@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors and coding agents changing the redis-py Python client library",
+ "hardware": "AGENTS.md · Python · 14.8 KB",
+ "id": "200363150",
+ "install": "invoke linters",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No weakening or skipping tests, unrelated edits, agent attribution lines, or unsanctioned pushes or PRs. Ask before changing dependencies, CI or public API.",
+ "name": "redis/redis-py",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 15114,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 13683,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/redis/redis-py",
+ "users": 1,
+ "what": "Maps redis-py's mirrored sync and async stacks, command and parser layers, and requires parity, API compatibility, linting and tests for changes."
+}

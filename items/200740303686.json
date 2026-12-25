@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "SGLang contributors changing Python serving code, tests, kernels or model evaluations.",
+ "hardware": "AGENTS.md · Python · 3.0 KB",
+ "id": "200740303686",
+ "install": "",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No dataclasses, defensive attribute checks, hardware-specific logic or fake module stubs in base CPU tests, or mock-only assertions, source scans or process spawning in CPU CI.",
+ "name": "sgl-project/sglang",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 3033,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 40172,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/sgl-project/sglang",
+ "users": 1,
+ "what": "Requires pre-commit on changed files, defaults to adding no new unit tests, and sets Python rules on msgspec structs and batch-object mutation."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Python contributors to a voice AI agent framework with provider plugins.",
+ "hardware": "AGENTS.md · Python · 9.1 KB",
+ "id": "200707441527",
+ "install": "uv run pytest --unit --audio_eot",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No version file or plugin version-floor edits outside release PRs; no minor or major bumps without human confirmation; unit tests avoid network calls and real waits.",
+ "name": "livekit/agents",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 9315,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 16020,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/livekit/agents",
+ "users": 1,
+ "what": "Requires uv-based ruff and strict mypy checks, one pytest category marker per test module, hermetic fast unit tests, and version changes only in release PRs."
+}

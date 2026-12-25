@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Python agent-framework contributors working with TDD, strict typing and human review checkpoints",
+ "hardware": "AGENTS.md · Python · 5.1 KB",
+ "id": "200758197374",
+ "install": "uv run python scripts/lint.py --mypy --ruff",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Don't add tests or code without confirmation; no mocks in SDK tests; never renumber, reuse or remove lint rule ID records.",
+ "name": "emcie-co/parlant",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 5265,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 18423,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/emcie-co/parlant",
+ "users": 1,
+ "what": "Requires plan approval and tests-first development, strict MyPy, Hexagonal Architecture boundaries, changelog entries, and permanently stable lint rule IDs."
+}

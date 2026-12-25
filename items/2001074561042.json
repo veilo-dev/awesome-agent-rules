@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors and coding agents developing Beads, a Go CLI backed by Dolt",
+ "hardware": "AGENTS.md · Go · 13.5 KB",
+ "id": "2001074561042",
+ "install": "make test",
+ "language": "Go",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No direct pushes to main, agent-run go test, raw go build or install, test issues in production databases, emoji icons in CLI output, or interactive bd edit.",
+ "name": "gastownhall/beads",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 13859,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 29828,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/gastownhall/beads",
+ "users": 1,
+ "what": "Requires Bazel test and lint lanes, proof that named tests actually ran, PR preflight checks, and a strict storage driver boundary for the Beads issue tracker."
+}

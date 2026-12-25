@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors and agents working on the React Native Paper TypeScript library.",
+ "hardware": "AGENTS.md · TypeScript · 1.0 KB",
+ "id": "20071323749",
+ "install": "",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "",
+ "name": "callstack/react-native-paper",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 977,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 14512,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/callstack/react-native-paper",
+ "users": 1,
+ "what": "Directs agents to read the project's contributing guide, CI workflow, PR template and file-type-specific review rules before changing or reviewing code."
+}

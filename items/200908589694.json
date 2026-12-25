@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Rust/Tauri and Next.js developers working on desktop audio and transcription apps.",
+ "hardware": "AGENTS.md · Rust · 6.4 KB",
+ "id": "200908589694",
+ "install": "pnpm run tauri:build",
+ "language": "Rust",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No commits, pushes, issues, PRs or comments without permission; no new behavior in legacy backend; no sharing private recordings or credentials; never invent test results.",
+ "name": "Zackriya-Solutions/meetily",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 6600,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 33682,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/Zackriya-Solutions/meetily",
+ "users": 1,
+ "what": "Maps the Tauri/Next.js meeting app's source areas, guards audio pipeline behavior and command contracts, and requires explicit authorization before commits or pull requests."
+}

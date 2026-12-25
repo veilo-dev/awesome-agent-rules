@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "TypeScript pnpm monorepo contributors building sandboxed agent apps on Cloudflare Workers",
+ "hardware": "AGENTS.md · TypeScript · 13.8 KB",
+ "id": "2001211925923",
+ "install": "pnpm lint",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No npm, hand-edited generated Wrangler configs, logging of secrets, prompts or bodies, RPC stubs directly in React state, or gatekeepers declaring themselves ambient.",
+ "name": "cloudflare/cloudflare-os",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 14156,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 12201,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/cloudflare/cloudflare-os",
+ "users": 1,
+ "what": "Maps the monorepo's packages and per-package guides, holds the backend kernel to stricter review, and sets rules for Cap'n Web RPC, gatekeepers, Worker configs and checks."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors using coding agents on the Next.js TypeScript and Rust monorepo",
+ "hardware": "AGENTS.md · JavaScript · 33.1 KB",
+ "id": "20070107786",
+ "install": "pnpm lint && pnpm types",
+ "language": "JavaScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No secrets or Vercel-internal details in public content, no `as any` casts, no agent-written fork PR descriptions, no unreviewed PR adoption.",
+ "name": "vercel/next.js",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 33882,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 144012,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/vercel/next.js",
+ "users": 1,
+ "what": "Sets pnpm build, watch, lint and mode-specific test commands for the Next.js monorepo, plus rules for writing tests, pull requests and handling secrets."
+}

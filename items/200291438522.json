@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "SiYuan contributors and coding agents working on its TypeScript frontend and Go kernel",
+ "hardware": "AGENTS.md · TypeScript · 14.9 KB",
+ "id": "200291438522",
+ "install": "pnpm run lint",
+ "language": "TypeScript",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No shared node_modules across checkouts, direct localStorage use, :has() selectors, typing bypasses in API contracts, or unauthorized merge commits. Preserve uncommitted work and published history.",
+ "name": "siyuan-note/siyuan",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 15254,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 47822,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/siyuan-note/siyuan",
+ "users": 1,
+ "what": "Sets SiYuan's conventions for typed kernel API contracts, config storage, menu and dock migration, UI styling and localization, plus frontend test gates and dev-branch Git rules."
+}

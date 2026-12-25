@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "Python contributors to a self-hosted web archiver using uv and SQLite.",
+ "hardware": "AGENTS.md · Python · 4.2 KB",
+ "id": "20090356372",
+ "install": "uv run pytest archivebox/tests -x",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No mocks or skipped tests, no system python or pip, no unapproved migrations to dev, no SQLite on network filesystems, no local publishing of releases.",
+ "name": "ArchiveBox/ArchiveBox",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 4309,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 29252,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/ArchiveBox/ArchiveBox",
+ "users": 1,
+ "what": "Forbids mocks, weakened tests and unapproved database schema changes, and sets SQLite concurrency rules that keep long work in a single orchestrator per collection."
+}

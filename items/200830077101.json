@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Developers working on a Nuxt 3 TypeScript WeChat article exporter.",
+ "hardware": "CLAUDE.md · TypeScript · 3.5 KB",
+ "id": "200830077101",
+ "install": "yarn format",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "",
+ "name": "wechat-article/wechat-article-exporter",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 3572,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 13260,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/wechat-article/wechat-article-exporter",
+ "users": 1,
+ "what": "Maps a client-only Nuxt 3 app with Nitro proxy endpoints, IndexedDB caching and download/export classes, plus Biome formatting and naming conventions."
+}

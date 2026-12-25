@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors to a Python Agent Skills package running across multiple coding-agent hosts",
+ "hardware": "AGENTS.md · Python · 19.5 KB",
+ "id": "2001140843380",
+ "install": "uv run pytest",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No committed secrets or .env files, no CHANGELOG edits or version bumps in feature PRs, no eager imports in lib/__init__.py, no unexplained coverage-floor reductions.",
+ "name": "mvanhorn/last30days-skill",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 19923,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 87275,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/mvanhorn/last30days-skill",
+ "users": 1,
+ "what": "Requires changelog fragments instead of CHANGELOG edits, version bumps only in release PRs, pytest with a coverage floor, and synced README translations."
+}

@@ -1,0 +1,29 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors and coding agents working on the Cypress TypeScript monorepo with Yarn 1.",
+ "hardware": "CLAUDE.md + AGENTS.md · TypeScript · 37.4 KB",
+ "id": "20031629751",
+ "install": "yarn type-check",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No npm or pnpm, Prettier, type assertions, focused tests, or setting git identity. Don't skip tests or exclude browsers just to pass.",
+ "name": "cypress-io/cypress",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 38279,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 51107,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/cypress-io/cypress",
+ "users": 2,
+ "what": "Maps the Cypress monorepo's packages and per-runtime API floors, and sets TypeScript style, pull request, and agent worktree rules."
+}

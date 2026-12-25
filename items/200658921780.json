@@ -1,0 +1,26 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to React, Next.js and Tailwind animated component registries using pnpm",
+ "hardware": "AGENTS.md · MDX · 8.0 KB",
+ "id": "200658921780",
+ "install": "pnpm check",
+ "language": "MDX",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Don't hand-edit generated registry files, import framer-motion, use browser globals or randomness during render, or mix unrelated fixes into a pull request.",
+ "name": "magicuidesign/magicui",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 8234,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 24481,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/magicuidesign/magicui",
+ "users": 1,
+ "what": "Requires regenerated registry output, passing checks, browser verification of demos, and sets component rules for reduced motion, cleanup, accessibility and prop APIs."
+}

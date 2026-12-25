@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Triton and Gluon compiler contributors working on MLIR passes and GPU lowerings",
+ "hardware": "AGENTS.md · MLIR · 3.9 KB",
+ "id": "20023496542",
+ "install": "pytest file.py::test_name",
+ "language": "MLIR",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No hidden lane- or warp-varying scalars, no side effects in C++ asserts, no cross-operation inspection in lowerings; avoid unrequested new test files.",
+ "name": "triton-lang/triton",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 4016,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 20814,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/triton-lang/triton",
+ "users": 1,
+ "what": "Sets Triton compiler rules on block-uniform programming, descriptor memory footprints, single-operation lowerings, side-effect-free C++ asserts, and pytest and lit testing."
+}

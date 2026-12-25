@@ -1,0 +1,27 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors and AI agents working on Vitest's TypeScript pnpm monorepo.",
+ "hardware": "AGENTS.md · TypeScript · 18.7 KB",
+ "id": "200434708679",
+ "install": "pnpm build && pnpm typecheck && pnpm lint:fix",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No unapproved AI posts, mocking in tests, hand-edited generated files, needless type casts, console.log in package source, or bypassing the one-PR limit.",
+ "name": "vitest-dev/vitest",
+ "platforms": [
+  "macOS",
+  "Windows"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 19115,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 17677,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/vitest-dev/vitest",
+ "users": 1,
+ "what": "Requires rebuilding dist before tests, pnpm lint and typecheck gates, no mocking in tests, committed generated files, and human approval before any AI posting."
+}

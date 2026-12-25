@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Python contributors building real-time voice and multimodal agents on the Pipecat framework.",
+ "hardware": "AGENTS.md · Python · 28.1 KB",
+ "id": "200736272311",
+ "install": "uv run pytest",
+ "language": "Python",
+ "license": "BSD-2-Clause",
+ "license_kind": "permissive",
+ "limits": "No slow work in frame processing, raw asyncio task creation, direct warnings calls for deprecations, tests touching private state, or changing released RTVI wire formats.",
+ "name": "pipecat-ai/pipecat",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 28738,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 18150,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/pipecat-ai/pipecat",
+ "users": 1,
+ "what": "Maps Pipecat's frame pipeline, workers, bus and services, and sets rules for async tasks, deprecations, public-API-only tests and new service integrations."
+}

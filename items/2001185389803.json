@@ -1,0 +1,25 @@
+{
+ "cat": "workflow",
+ "for_who": "Job seekers using AI agents to tailor LaTeX CVs and cover letters.",
+ "hardware": "CLAUDE.md + AGENTS.md · Python · 11.2 KB",
+ "id": "2001185389803",
+ "install": "",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No fabricated skills or achievements, no keyword stuffing, no verifying claims through links inside job postings, no duplicating the canonical .claude specifications.",
+ "name": "ai-job-search-dev/ai-job-search",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 11509,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 77012,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/ai-job-search-dev/ai-job-search",
+ "users": 2,
+ "what": "Requires job-fit evaluation before drafting LaTeX CVs and cover letters, then fact checks, compiled PDF page-limit checks and ATS text-extraction verification."
+}

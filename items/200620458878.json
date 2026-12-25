@@ -1,0 +1,27 @@
+{
+ "cat": "build_test",
+ "for_who": "Maintainers of a single-file JavaScript Userscript for ChatGPT with multilingual docs.",
+ "hardware": "CLAUDE.md + AGENTS.md · JavaScript · 7.6 KB",
+ "id": "200620458878",
+ "install": "npm test",
+ "language": "JavaScript",
+ "license": "GPL-2.0",
+ "license_kind": "copyleft",
+ "limits": "No unrequested commits, unrelated refactors, new build chains, time estimates, or AI attribution lines in commit messages.",
+ "name": "xcanwin/KeepChatGPT",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 7808,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 14873,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/xcanwin/KeepChatGPT",
+ "users": 2,
+ "what": "Requires Jest tests first for behavior changes, manual regression of ChatGPT runtime hooks in isolated changes, and synced Chinese, English and Spanish documentation."
+}

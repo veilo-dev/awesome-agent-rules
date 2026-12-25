@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "Contributors and coding agents working in the Storybook TypeScript monorepo.",
+ "hardware": "AGENTS.md · TypeScript · 4.4 KB",
+ "id": "20054173593",
+ "install": "pnpm fmt:write",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No dev servers without a sandbox template, no pnpm start, no console logging, no component .test.tsx files, no incidental generated-file commits, no CLAUDE.md.",
+ "name": "storybookjs/storybook",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 4518,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 92089,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/storybookjs/storybook",
+ "users": 1,
+ "what": "Forbids starting long-running dev servers, console logging, and component .test.tsx files; requires explicit import extensions and routing CLI project changes through a shared effects API."
+}

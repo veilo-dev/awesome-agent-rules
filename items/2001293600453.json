@@ -1,0 +1,27 @@
+{
+ "cat": "architecture",
+ "for_who": "FastAPI, Click and React monorepo contributors enforcing layered module boundaries",
+ "hardware": "AGENTS.md · Python · 40.0 KB",
+ "id": "2001293600453",
+ "install": "",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No domain imports of HTTP or CLI layers, no CLI imports of API, no editing built dashboard output, no copying library behaviour, no skipping hooks to land failing tests.",
+ "name": "TencentCloud/Octop",
+ "platforms": [
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 40922,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 13962,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/TencentCloud/Octop",
+ "users": 1,
+ "what": "Maps the Python and React layout, bans specific cross-layer imports, assigns runtime behaviour to sibling library repositories, and sets make all as the ship bar."
+}

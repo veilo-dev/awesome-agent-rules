@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Django and TypeScript collaborative editor monorepo run with Docker.",
+ "hardware": "AGENTS.md · TypeScript · 18.8 KB",
+ "id": "200741012134",
+ "install": "make lint && make frontend-lint && make test",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No committed secrets, backend print statements, hand-edited translation files, identifiers in metric labels, load tests against production, or unapproved third-party GitHub Actions.",
+ "name": "suitenumerique/docs",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 19213,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 17052,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/suitenumerique/docs",
+ "users": 1,
+ "what": "Maps a Django backend, Next.js frontend and Yjs collaboration server monorepo, with test and lint commands, content-storage boundaries and signed gitmoji commit rules."
+}

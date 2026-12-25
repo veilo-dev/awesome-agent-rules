@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors and coding agents working on Superset's Python backend and TypeScript frontend",
+ "hardware": "AGENTS.md · Python · 20.0 KB",
+ "id": "20039464018",
+ "install": "",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No any types or new JavaScript files, avoid direct Ant Design imports and custom CSS, no Enzyme, no external ticket IDs in code.",
+ "name": "apache/superset",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 20480,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 76108,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/apache/superset",
+ "users": 1,
+ "what": "Maps Superset's Flask and React directories, authorization boundaries and ongoing migrations, and requires pre-commit hooks, typed code and conventional pull request titles."
+}

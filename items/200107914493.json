@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Python and SQLite developers changing Datasette's SQL, schema handling or JavaScript UI.",
+ "hardware": "AGENTS.md · Python · 1.9 KB",
+ "id": "200107914493",
+ "install": "scripts/test-old-sqlite.sh",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No native browser alert, confirm or prompt dialogs. Guard newer SQLite features in code, not only in tests.",
+ "name": "simonw/datasette",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 1937,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 11853,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/simonw/datasette",
+ "users": 1,
+ "what": "Requires old-SQLite test runs before pushing SQL or schema changes, code guards for missing SQLite features, and no native browser dialogs in JavaScript."
+}

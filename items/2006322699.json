@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "PHP contributors to a self-hosted feed aggregator supporting SQLite, PostgreSQL and MySQL",
+ "hardware": "AGENTS.md · PHP · 5.9 KB",
+ "id": "2006322699",
+ "install": "make test-all",
+ "language": "PHP",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No unrelated refactors, renames or reformatting; avoid unneeded comments, abstractions and tests; at most 10 open AI-assisted pull requests per contributor.",
+ "name": "FreshRSS/FreshRSS",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 6051,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 16850,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/FreshRSS/FreshRSS",
+ "users": 1,
+ "what": "Maps controllers, models, views, core framework and database-specific DAOs, and requires small single-topic pull requests with minimal tests and no unrelated refactoring."
+}

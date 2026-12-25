@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Go contributors working on a YAML-template vulnerability scanner's engine and protocols.",
+ "hardware": "CLAUDE.md · Go · 4.1 KB",
+ "id": "200252813491",
+ "install": "make test",
+ "language": "Go",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Functional suite is meant for CI only; consult the security context file before writing or reviewing security-sensitive code.",
+ "name": "projectdiscovery/nuclei",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 4224,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 34005,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/projectdiscovery/nuclei",
+ "users": 1,
+ "what": "Maps the Go scanner's core packages, protocol interface and execution flow, and lists make targets for build, race-detecting tests, integration tests and template validation."
+}

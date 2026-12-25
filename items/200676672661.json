@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Python and JS monorepo maintaining an agent runtime.",
+ "hardware": "AGENTS.md · Python · 3.9 KB",
+ "id": "200676672661",
+ "install": "make lint",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No convenience aliases or overloads, no agent features in maintenance-only packages, no incidental removal of public behavior, no double-backtick code formatting.",
+ "name": "langchain-ai/langgraph",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 3987,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 46738,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/langchain-ai/langgraph",
+ "users": 1,
+ "what": "Maps monorepo libraries and their dependencies, limits new public API surface, keeps agent packages maintenance-only, and requires format, lint and test before pull requests."
+}

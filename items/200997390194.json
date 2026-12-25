@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Python and Rust agent-project contributors working in parallel worktrees with strict releases.",
+ "hardware": "AGENTS.md · Python · 3.8 KB",
+ "id": "200997390194",
+ "install": "",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No hand-edited changelog in ordinary PRs, no deleting Cargo caches or others' artifacts, no claiming unrun CI passed, no silent environment-key fallback.",
+ "name": "BitterSecurity/Decepticon",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 3892,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 23448,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/BitterSecurity/Decepticon",
+ "users": 1,
+ "what": "Requires a fresh worktree per task, local verification with recorded results, script-generated changelog entries, and release, CI-aggregation and credential-binding rules."
+}

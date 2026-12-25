@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors to a Python-based library of Claude Code skills and plugins",
+ "hardware": "CLAUDE.md · Python · 121.4 KB",
+ "id": "2001079084637",
+ "install": "",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No direct pushes to main; no feature PRs into main; no ML or LLM calls in skill scripts; no build system or test framework.",
+ "name": "alirezarezvani/claude-skills",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 124263,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 31603,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/alirezarezvani/claude-skills",
+ "users": 1,
+ "what": "Requires pull requests to target dev rather than main, conventional commits, and standard-library Python scripts without ML or LLM calls; maps the skill-package layout."
+}

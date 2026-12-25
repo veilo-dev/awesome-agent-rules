@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to a TypeScript bun monorepo that renders HTML into video",
+ "hardware": "CLAUDE.md · TypeScript · 11.7 KB",
+ "id": "2001177402105",
+ "install": "bun run build && bun run test",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No pnpm lockfiles; no installing all skills from inside the checkout; no wall-clock time, unseeded randomness or render-time network fetches; avoid any and type assertions.",
+ "name": "heygen-com/hyperframes",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 11972,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 113258,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/heygen-com/hyperframes",
+ "users": 1,
+ "what": "Requires bun builds before package tests, oxlint and oxfmt on changed files, composition lint and browser checks, and synchronized updates across skill catalog listings."
+}

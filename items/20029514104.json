@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors and agents working in the Decap CMS JavaScript pnpm monorepo.",
+ "hardware": "AGENTS.md · JavaScript · 6.1 KB",
+ "id": "20029514104",
+ "install": "pnpm run test:ci",
+ "language": "JavaScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No npm or yarn; no literal versions replacing catalog or workspace references; no unrequested version bumps, changelog edits, tags or publishing; never publish via Lerna or npm.",
+ "name": "decaporg/decap-cms",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 6295,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 19515,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/decaporg/decap-cms",
+ "users": 1,
+ "what": "Requires pnpm, sets type-check, Jest, lint and Cypress gates, mandates Conventional Commits and the dependency catalog, and reserves releases for maintainers."
+}

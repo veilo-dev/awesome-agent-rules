@@ -1,0 +1,26 @@
+{
+ "cat": "safety",
+ "for_who": "Bun and Next.js monorepo teams shipping customer-facing published sites from public repos.",
+ "hardware": "AGENTS.md · TypeScript · 8.0 KB",
+ "id": "20018280236",
+ "install": "bun run lint && bun run typecheck && bun run unit",
+ "language": "TypeScript",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No outside-repository details or customer names, no customer screenshots, no unbounded cache on GitBook-generated permanent redirects, no heavy API lookups in middleware.",
+ "name": "GitbookIO/gitbook",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 8186,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 29159,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/GitbookIO/gitbook",
+ "users": 1,
+ "what": "Forbids leaking non-public information, gates customer-visible live-site changes on a communications decision, and requires two-runtime checks before Next.js or OpenNext bumps."
+}

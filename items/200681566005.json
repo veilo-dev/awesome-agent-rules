@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "Contributors to a Rust core with Python, JavaScript and Go bindings",
+ "hardware": "AGENTS.md · Rust · 3.8 KB",
+ "id": "200681566005",
+ "install": "just sync-kb --check",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No editing generated files or release snapshots; no unrequested version bumps, changelog edits, model updates or test samples; no drive-by refactors or generated review replies.",
+ "name": "google/magika",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 3880,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 18947,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/google/magika",
+ "users": 1,
+ "what": "Forbids hand-editing generated content type tables and frozen snapshots, requires knowledge base resync after source changes, and limits which pull requests are reviewed."
+}

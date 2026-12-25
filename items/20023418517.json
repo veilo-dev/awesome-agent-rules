@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors using AI agents on Apache Hadoop's Java and native code",
+ "hardware": "AGENTS.md · Java · 1.4 KB",
+ "id": "20023418517",
+ "install": "",
+ "language": "Java",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No Maven or tests on the host without asking; no security investigation or reporting before reading the threat model; out-of-scope findings are rejected.",
+ "name": "apache/hadoop",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 1395,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 15744,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/apache/hadoop",
+ "users": 1,
+ "what": "Requires asking before host Maven runs, prefers Docker for native builds, warns about hidden test failures, and mandates reading SECURITY.md before security work."
+}

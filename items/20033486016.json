@@ -1,0 +1,27 @@
+{
+ "cat": "architecture",
+ "for_who": "Swift contributors to an image loading and caching library for Apple platforms",
+ "hardware": "AGENTS.md · Swift · 3.9 KB",
+ "id": "20033486016",
+ "install": "bundle exec fastlane tests",
+ "language": "Swift",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "",
+ "name": "onevcat/Kingfisher",
+ "platforms": [
+  "macOS",
+  "iOS"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 4022,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 24432,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/onevcat/Kingfisher",
+ "users": 1,
+ "what": "Maps Kingfisher's source modules and core image loading flow, and sets Fastlane commands for building, testing and linting across Apple platforms."
+}

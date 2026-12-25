@@ -1,0 +1,28 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Rust, Tauri 2 and TypeScript desktop IDE",
+ "hardware": "AGENTS.md · TypeScript · 14.9 KB",
+ "id": "2001428347546",
+ "install": "pnpm typecheck",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No editing generated bindings, cross-crate internals access, imports between frontend features, hex colours in components, broad process-name kills, or shared Cargo output directories.",
+ "name": "l0ng-ai/openidea",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 15268,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 16985,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/l0ng-ai/openidea",
+ "users": 1,
+ "what": "Maps Rust crate, Tauri glue and frontend feature boundaries for a desktop IDE, with IPC command conventions, CI checks and required pull request evidence."
+}

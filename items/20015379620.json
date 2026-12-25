@@ -1,0 +1,28 @@
+{
+ "cat": "workflow",
+ "for_who": "C++/Qt emulator contributors using AI agents under strict human-review rules",
+ "hardware": "AGENTS.md · C++ · 6.8 KB",
+ "id": "20015379620",
+ "install": "ninja -C build",
+ "language": "C++",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No automated GitHub posting, AI-written maintainer communication or full code generation; new contributors submit no LLM content; never commit BIOS files, game images or keys.",
+ "name": "PCSX2/pcsx2",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 6919,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 16314,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/PCSX2/pcsx2",
+ "users": 1,
+ "what": "Forbids agents posting on GitHub or writing PR and commit text, restricts LLM code by contributor experience, and maps the emulator's directories and CMake builds."
+}

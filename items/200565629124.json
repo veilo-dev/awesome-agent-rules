@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "AI agents and external contributors to the Go-based OSV-Scanner project",
+ "hardware": "AGENTS.md · Go · 6.7 KB",
+ "id": "200565629124",
+ "install": "make test",
+ "language": "Go",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No pull requests without assignment or on others' issues, no merging or bypassing checks, no unrelated refactoring or renaming; dependency parsing changes belong in osv-scalibr.",
+ "name": "google/osv-scanner",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 6854,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 11874,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/google/osv-scanner",
+ "users": 1,
+ "what": "Requires an assigned issue before any pull request, Conventional Commits, single-change PRs, passing lint and test scripts, and sparse code comments."
+}

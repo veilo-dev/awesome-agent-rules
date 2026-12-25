@@ -1,0 +1,27 @@
+{
+ "cat": "workflow",
+ "for_who": "Chinese-language value-investing research workflows run with Claude Code or Codex",
+ "hardware": "CLAUDE.md + AGENTS.md · HTML · 9.6 KB",
+ "id": "2001203777920",
+ "install": "python3 scripts/sync-codex-skills.py --check",
+ "language": "HTML",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No subjective claims or guessed data; no hand-editing generated Codex skills; leave existing reports unchanged unless asked; do not push intermediate files.",
+ "name": "xbtlin/ai-berkshire",
+ "platforms": [
+  "Windows"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 9871,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 17551,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/xbtlin/ai-berkshire",
+ "users": 2,
+ "what": "Requires date checks, two-source data verification, fixed report naming, regenerated Codex skills, and a refreshed report index before pushing investment research."
+}

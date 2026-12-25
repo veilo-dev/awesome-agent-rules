@@ -1,0 +1,25 @@
+{
+ "cat": "architecture",
+ "for_who": "Java 25 Gradle contributors working on a pluggable workflow orchestration server",
+ "hardware": "CLAUDE.md + AGENTS.md · Java · 12.1 KB",
+ "id": "200728981719",
+ "install": "",
+ "language": "Java",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No auto-bumping pinned dependencies, committing secrets, linking specific Java distributions, emojis in code, or unmarked unverified doc examples.",
+ "name": "conductor-oss/conductor",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 12421,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 32609,
+ "subs": 1,
+ "threads": 5,
+ "url": "https://github.com/conductor-oss/conductor",
+ "users": 2,
+ "what": "Maps Conductor's modules, keeping DAO interfaces in core and implementations in persistence modules, and sets rules for pinned dependencies and source-verified docs."
+}

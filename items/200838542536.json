@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Bun and TurboRepo TypeScript monorepo teams using Postgres, Electric SQL and Electron",
+ "hardware": "CLAUDE.md · TypeScript · 15.3 KB",
+ "id": "200838542536",
+ "install": "bun --bun run check",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No npm, yarn or pnpm; no direct container-backed package tests; no handwritten SQL migrations; no unrequested commit amends; don't stop other worktrees' stacks.",
+ "name": "humanlayer/humanlayer",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 15633,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 13080,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/humanlayer/humanlayer",
+ "users": 1,
+ "what": "Requires Bun-based typecheck, quality and test gates, a root script for container-backed tests, and drizzle-kit-generated database migrations across a TurboRepo monorepo."
+}

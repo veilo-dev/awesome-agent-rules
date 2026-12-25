@@ -1,0 +1,25 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to Quarkus core and extensions in a large Java Maven codebase",
+ "hardware": "CLAUDE.md + AGENTS.md · Java · 9.1 KB",
+ "id": "200139914932",
+ "install": "",
+ "language": "Java",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No parallel test runs, skipping format checks, manual import sorting, wildcard imports, author tags, ASM in new code, or unsupervised AI-generated submissions.",
+ "name": "quarkusio/quarkus",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 9324,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 16059,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/quarkusio/quarkus",
+ "users": 2,
+ "what": "Maps Quarkus's multi-module Maven layout and forbids runtime code referencing deployment classes, alongside build, test, logging and configuration conventions."
+}

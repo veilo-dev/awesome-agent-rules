@@ -1,0 +1,27 @@
+{
+ "cat": "architecture",
+ "for_who": "Swift contributors working on a QEMU and Virtualization.framework VM app.",
+ "hardware": "AGENTS.md · Swift · 3.1 KB",
+ "id": "200181042062",
+ "install": "./scripts/build_utm.sh",
+ "language": "Swift",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No hand-editing generated files, extending legacy config readers, touching unrelated files, or adding co-author trailers or session links.",
+ "name": "utmapp/UTM",
+ "platforms": [
+  "macOS",
+  "iOS"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 3172,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 37582,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/utmapp/UTM",
+ "users": 1,
+ "what": "Maps UTM's backend and SwiftUI layers and two VM backends, forbids hand-editing generated files, and requires AI attribution trailers and pre-PR review."
+}

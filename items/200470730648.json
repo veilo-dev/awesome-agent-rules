@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors and reviewers working on Hyprland's C++ code with AI assistants.",
+ "hardware": "AGENTS.md · C++ · 6.1 KB",
+ "id": "200470730648",
+ "install": "",
+ "language": "C++",
+ "license": "BSD-3-Clause",
+ "license_kind": "permissive",
+ "limits": "No AI-driven issue, discussion or PR interaction (narrow PR exception described), no silent config behavior changes, no std namespace imports, no uninitialized primitives.",
+ "name": "hyprwm/Hyprland",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 6206,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 41047,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/hyprwm/Hyprland",
+ "users": 1,
+ "what": "Sets C++ review priorities, clang-format style, naming and smart-pointer rules, test coverage expectations, and strict limits on AI interaction with GitHub issues and PRs."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Maintainers and contributors of curated awesome-style link lists, especially game development resources.",
+ "hardware": "AGENTS.md · Markdown · 4.6 KB",
+ "id": "20021958186",
+ "install": "",
+ "language": "Markdown",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No non-HTTPS links, no general-purpose tools, no unicode license emoji, and no edits to unrelated existing entries beyond required re-sorting.",
+ "name": "ellisonleao/magictools",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 4686,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 18109,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/ellisonleao/magictools",
+ "users": 1,
+ "what": "Requires new README entries to be alphabetised, license-tagged, HTTPS-only and about game development, with linked GitHub repositories holding at least 100 stars."
+}

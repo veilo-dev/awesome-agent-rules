@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "Contributors to Go and TypeScript agent tooling with plugins, hooks and compression runtime",
+ "hardware": "AGENTS.md · Go · 8.7 KB",
+ "id": "2001201173969",
+ "install": "python tests/verify_repo.py",
+ "language": "Go",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No direct commits to main, blanket git staging, hand-edited mirrors, unbacked numbers, rewriting user prompts, sensitive data in telemetry, or hooks that block sessions.",
+ "name": "JuliusBrussee/caveman",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 8947,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 128559,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/JuliusBrussee/caveman",
+ "users": 1,
+ "what": "Forbids private details in the public repo, invented benchmark numbers and edits to generated mirrors, and maps modules with per-area test commands."
+}

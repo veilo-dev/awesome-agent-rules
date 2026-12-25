@@ -1,0 +1,27 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors to Yoga, the C++ layout engine used by React Native.",
+ "hardware": "AGENTS.md · C++ · 1.2 KB",
+ "id": "20018503721",
+ "install": "",
+ "language": "C++",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Platform-specific changelog tags only when one platform is affected; the Internal tag only for changes with no user-visible effect.",
+ "name": "react/yoga",
+ "platforms": [
+  "iOS",
+  "Android"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 1250,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 18991,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/react/yoga",
+ "users": 1,
+ "what": "Requires DCO sign-off on commits and a React Native changelog entry, tagged by platform and change type, in pull request descriptions."
+}

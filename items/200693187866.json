@@ -1,0 +1,27 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to a hybrid Rust and Node.js bundler monorepo with NAPI bindings.",
+ "hardware": "AGENTS.md · Rust · 8.5 KB",
+ "id": "200693187866",
+ "install": "just lint",
+ "language": "Rust",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Never hand-edit generated bindings, devtools output or submodules. Keep pull requests as drafts, without requesting reviewers, until the user says they are ready.",
+ "name": "rolldown/rolldown",
+ "platforms": [
+  "Windows",
+  "Web"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 8684,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 14189,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/rolldown/rolldown",
+ "users": 1,
+ "what": "Requires just recipes for building, linting and testing, maps the three-layer Rust/TypeScript architecture, and forbids editing generated bindings or submodules."
+}

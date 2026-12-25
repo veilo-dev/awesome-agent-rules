@@ -1,0 +1,26 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors to a Rust agent framework with CLI and Electron desktop app.",
+ "hardware": "AGENTS.md · Rust · 6.5 KB",
+ "id": "200846698999",
+ "install": "cargo clippy --all-targets -- -D warnings",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No new third-party MCP directory entries, no recreating the desktop OpenAPI client, no overwriting live binaries in place, no skipping formatting or clippy.",
+ "name": "aaif-goose/goose",
+ "platforms": [
+  "macOS"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 6640,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 58168,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/aaif-goose/goose",
+ "users": 1,
+ "what": "Requires a Ready-status issue before upstream pull request work, plus cargo fmt and clippy gates, Rust code conventions and a map of entry points."
+}

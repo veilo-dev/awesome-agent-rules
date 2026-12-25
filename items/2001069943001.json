@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "TypeScript and Bun browser extension projects adding features to AI chat sites.",
+ "hardware": "AGENTS.md · TypeScript · 0.6 KB",
+ "id": "2001069943001",
+ "install": "bun run typecheck",
+ "language": "TypeScript",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No editing generated distribution output or committing secrets; page-derived state must stay scoped to its platform and account.",
+ "name": "voyager-crew/voyager",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 598,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 21063,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/voyager-crew/voyager",
+ "users": 1,
+ "what": "Requires Bun test, typecheck and lint checks, a fuller verification before code pull requests, and preservation of user data and stored formats."
+}

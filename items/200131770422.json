@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "Contributors to a TypeScript Vim/Neovim plugin that must stay backward compatible",
+ "hardware": "AGENTS.md · TypeScript · 2.0 KB",
+ "id": "200131770422",
+ "install": "",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No public API changes without discussion, no removing compatibility code without proof, no Jest, and no deleting code merely because it seems unused.",
+ "name": "neoclide/coc.nvim",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 2089,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 25125,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/neoclide/coc.nvim",
+ "users": 1,
+ "what": "Forbids undiscussed public API changes and unproven removal of compatibility code; requires resource cleanup paths, matching doc updates, and no Jest."
+}

@@ -1,0 +1,26 @@
+{
+ "cat": "build_test",
+ "for_who": "Swift 6 macOS menu bar app developers using SwiftPM and coding agents",
+ "hardware": "AGENTS.md · Swift · 7.8 KB",
+ "id": "2001097695258",
+ "install": "swiftlint --strict",
+ "language": "Swift",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No unrequested live provider probes or Keychain reads, no local release publishing, no unconfirmed new dependencies, no mixing identity data between providers.",
+ "name": "steipete/CodexBar",
+ "platforms": [
+  "macOS"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 7953,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 23887,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/steipete/CodexBar",
+ "users": 1,
+ "what": "Requires SwiftFormat, strict SwiftLint, focused tests and make check before handoff, and bars tests that could trigger macOS Keychain prompts."
+}

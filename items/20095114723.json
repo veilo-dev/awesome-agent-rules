@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "C++ flight software and embedded developers building F Prime components",
+ "hardware": "AGENTS.md · C++ · 8.8 KB",
+ "id": "20095114723",
+ "install": "",
+ "language": "C++",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No editing autocoded files; no exceptions, RTTI, post-initialization allocation or unbounded loops and buffers; AI use must be disclosed in pull requests.",
+ "name": "nasa/fprime",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 8983,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 11960,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/nasa/fprime",
+ "users": 1,
+ "what": "Maps F Prime's directories and component layout, makes FPP models the source of truth, and sets flight-software C++ limits, build and test commands, and agent procedures."
+}

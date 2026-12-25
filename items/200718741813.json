@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "FastAPI and Vite/React developers needing test and type-check gates.",
+ "hardware": "AGENTS.md · Python · 3.3 KB",
+ "id": "200718741813",
+ "install": "cd backend && poetry run pytest",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No new pyright warnings in changed files. Multi-line prompts should preferably use triple-quoted strings rather than concatenated fragments.",
+ "name": "abi/screenshot-to-code",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 3383,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 81929,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/abi/screenshot-to-code",
+ "users": 1,
+ "what": "Requires backend pytest and pyright after every code change, frontend lint for frontend work, and Poetry for all Python commands."
+}

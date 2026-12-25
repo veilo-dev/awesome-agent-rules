@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Python agent, CLI and integration codebases needing strict module boundaries.",
+ "hardware": "AGENTS.md · Python · 6.9 KB",
+ "id": "2001133141258",
+ "install": "",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No editing SKILL.md files or the system prompt except verbatim user-supplied replacements; no keyword intent routing, no hiding failures, no leaking exception details externally.",
+ "name": "Tracer-Cloud/opensre",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 7074,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 18455,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/Tracer-Cloud/opensre",
+ "users": 1,
+ "what": "Forbids agent edits to skill files and the system prompt, bars core and integrations from importing surfaces, and sets module placement, typing, redaction and testing rules."
+}

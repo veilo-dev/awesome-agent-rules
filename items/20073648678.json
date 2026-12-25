@@ -1,0 +1,27 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to Forem's Rails, Preact and Rust codebase behind Fastly caching.",
+ "hardware": "AGENTS.md · Ruby · 14.5 KB",
+ "id": "20073648678",
+ "install": "bundle exec rake forem_native:rust_test",
+ "language": "Ruby",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No per-viewer lookups on cached paths, no data scripts just for feature flags, no fallback toggles in the native gem, no reversible drops of vector columns.",
+ "name": "forem/forem",
+ "platforms": [
+  "macOS",
+  "Linux"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 14804,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 22859,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/forem/forem",
+ "users": 1,
+ "what": "Requires safe edge caching with no per-viewer data, concurrent index migrations, updates to all locales, API spec regeneration and a two-layer Rust extension design."
+}

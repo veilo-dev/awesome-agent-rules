@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "TypeScript LLM evaluation and red-teaming contributors using coding agents with PR workflows",
+ "hardware": "AGENTS.md · TypeScript · 21.9 KB",
+ "id": "200633927609",
+ "install": "",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No direct pushes to the main branch, unapproved force pushes, issue comments, AI attribution, committed secrets, changelog edits, or deleting the cache or database.",
+ "name": "promptfoo/promptfoo",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 22473,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 28807,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/promptfoo/promptfoo",
+ "users": 1,
+ "what": "Requires feature branches with pull requests, green CI watched after merging, real local evaluation runs for behavior changes, and embargo checks before public security fixes."
+}

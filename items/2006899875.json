@@ -1,0 +1,26 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to a Ruby on Rails and TypeScript monorepo using PostgreSQL",
+ "hardware": "AGENTS.md · Ruby · 4.9 KB",
+ "id": "2006899875",
+ "install": "",
+ "language": "Ruby",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No comments restating code or justifying approach; no YARD or JSDoc headers on obvious methods; copy copyright notices by hand only when tools cannot.",
+ "name": "opf/openproject",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 4995,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 18563,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/opf/openproject",
+ "users": 1,
+ "what": "Requires relevant linters, tests and frontend typecheck before commits, points to setup and version files, and limits code comments to non-obvious constraints."
+}

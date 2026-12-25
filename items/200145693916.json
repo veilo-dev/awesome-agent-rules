@@ -1,0 +1,25 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors and coding agents working on a PyTorch computer vision library",
+ "hardware": "CLAUDE.md + AGENTS.md · Python · 9.9 KB",
+ "id": "200145693916",
+ "install": "pixi run typecheck",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No good-first-issue pickups by agents; new public APIs need prior scope agreement; keep scratch data out of diffs; don't request secrets or private paths.",
+ "name": "kornia/kornia",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 10137,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 12571,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/kornia/kornia",
+ "users": 2,
+ "what": "Requires focused Pixi tests, full pre-commit, dtype and device compatibility checks, baseline comparisons for fixes, and disclosure of AI assistance."
+}

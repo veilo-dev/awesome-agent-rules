@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "TypeScript Obsidian sync plug-in contributors handling replication, conflicts and recovery.",
+ "hardware": "AGENTS.md · TypeScript · 5.2 KB",
+ "id": "200416356262",
+ "install": "npm run check && npm run test:unit",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No raw content in Metadata; no recreated commonlib mirror or generated types fallback; verify recovery sources before advising rebuilds or resets; stay in agreed scope.",
+ "name": "vrtmrz/obsidian-livesync",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 5314,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 13287,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/vrtmrz/obsidian-livesync",
+ "users": 1,
+ "what": "Sets module boundaries for Metadata, Chunks, the shared commonlib package and standalone apps, plus data-recovery assessment rules and check and unit-test gates."
+}

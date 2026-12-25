@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "Python WebUI contributors working with external providers and paid APIs",
+ "hardware": "AGENTS.md · Python · 2.1 KB",
+ "id": "200770153867",
+ "install": "",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No skipped or weakened tests, unapproved paid calls, committed secrets or local config, direct pushes to main, history rewrites, or self-initiated merges and releases.",
+ "name": "harry0703/MoneyPrinterTurbo",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 2198,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 150659,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+ "users": 1,
+ "what": "Forbids weakening tests, unapproved paid API calls and committing credentials; requires regression tests, browser checks for UI changes and cost confirmation in paid flows."
+}

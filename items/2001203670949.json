@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "Developers of Python Agent Skills or Claude Code plugins writing Obsidian vaults",
+ "hardware": "AGENTS.md · Python · 4.8 KB",
+ "id": "2001203670949",
+ "install": "make test",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No pushes, tags, issue changes or releases without owner approval; no fabricated citations; raw sources are create-only; destructive repairs and remote data transfer need consent.",
+ "name": "AgriciDaniel/claude-obsidian",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 4871,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 17303,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/AgriciDaniel/claude-obsidian",
+ "users": 1,
+ "what": "Forbids unapproved publishing and direct shared vault writes; requires hash-checked transactions, explicit vault selection, and a full test run after behavior changes."
+}

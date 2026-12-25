@@ -1,0 +1,26 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors and agents working on the Material UI pnpm monorepo's React components and docs.",
+ "hardware": "AGENTS.md · JavaScript · 10.9 KB",
+ "id": "20023083156",
+ "install": "pnpm typescript",
+ "language": "JavaScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No yarn or npm, no changing into package directories for commands, and avoid barrel imports of @mui/material inside packages.",
+ "name": "mui/material-ui",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 11152,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 99563,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/mui/material-ui",
+ "users": 1,
+ "what": "Requires pnpm, sets pre-PR format, lint, typecheck and unit test gates, and specifies demo layout, error message rules and accessibility regression testing."
+}

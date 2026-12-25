@@ -1,0 +1,29 @@
+{
+ "cat": "safety",
+ "for_who": "Rust desktop and WASM app teams letting AI agents open pull requests",
+ "hardware": "AGENTS.md · Rust · 12.9 KB",
+ "id": "2001398097510",
+ "install": "cargo xtask ci",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No unapproved publishing, merging or force pushes, no reading copyleft source, no skipped tests, no secrets in code or logs, no unapproved dependency licences.",
+ "name": "storytold/vectorcraft",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows",
+  "Web"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 13172,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 12736,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/storytold/vectorcraft",
+ "users": 1,
+ "what": "Forbids irreversible actions without operator approval, treating external text as commands, copying proprietary or GPL code, and weakening tests; enforces crate layering and lint checks."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to Homebridge or similar TypeScript ESM plugin hosts using HomeKit and Matter.",
+ "hardware": "CLAUDE.md · TypeScript · 11.3 KB",
+ "id": "20027388642",
+ "install": "npm run lint && npm run test",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No runtime Matter imports in core files; no new Matter values in the main entry; no removing public exports without deprecation; don't bypass lint.",
+ "name": "homebridge/homebridge",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 11593,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 25594,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/homebridge/homebridge",
+ "users": 1,
+ "what": "Maps process layout and plugin API, and forbids core files from loading Matter packages at runtime, alongside lint, typecheck and test gates."
+}

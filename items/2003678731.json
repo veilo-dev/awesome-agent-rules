@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors and coding agents changing webpack's CommonJS and JSDoc codebase",
+ "hardware": "AGENTS.md · JavaScript · 39.1 KB",
+ "id": "2003678731",
+ "install": "yarn lint",
+ "language": "JavaScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No npm or bare jest, no hand-editing generated output, no ts-ignore, no ES module syntax in lib/, no private underscore exports, no dependency workarounds unless requested.",
+ "name": "webpack/webpack",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 40052,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 66019,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/webpack/webpack",
+ "users": 1,
+ "what": "Maps plugin placement, syntax-layer facades and generated-file boundaries in webpack's lib/, and requires yarn gates, planning and real JSDoc types."
+}

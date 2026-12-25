@@ -1,0 +1,27 @@
+{
+ "cat": "safety",
+ "for_who": "Flutter and Dart teams shipping one app to Android, iOS and HarmonyOS",
+ "hardware": "AGENTS.md · Dart · 4.5 KB",
+ "id": "2001432967563",
+ "install": "(cd app && flutter analyze && flutter test)",
+ "language": "Dart",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No external PRs, hand-edited generated files, committed secrets or blanket git staging; no unrequested commits, pushes, tags, releases or force pushes; no over-defensive code.",
+ "name": "ccch1mneyyy/dsh-Go",
+ "platforms": [
+  "iOS",
+  "Android"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 4586,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 74604,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/ccch1mneyyy/dsh-Go",
+ "users": 1,
+ "what": "Forbids external pull requests, hand-editing generated files and logging secrets, and sets per-area test gates plus real-device checks for Android, iOS and HarmonyOS."
+}

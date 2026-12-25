@@ -1,0 +1,27 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Go backend with native CGO libraries and React frontend",
+ "hardware": "AGENTS.md · Go · 17.7 KB",
+ "id": "200730534580",
+ "install": "bash build.sh --test",
+ "language": "Go",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No reintroducing the Python server, enterprise code in shared files, bare string IDs in GORM lookups, manual tests in CI, or compatibility shims.",
+ "name": "infiniflow/ragflow",
+ "platforms": [
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 18077,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 95854,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/infiniflow/ragflow",
+ "users": 1,
+ "what": "Maps a Go-only backend's directories, open-source versus enterprise build-tag stubs, GORM and index pitfalls, and tiered tests run through build.sh."
+}

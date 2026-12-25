@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to the Reflex Python web framework's uv monorepo",
+ "hardware": "AGENTS.md · Python · 14.7 KB",
+ "id": "200557075997",
+ "install": "uv run pyright reflex tests",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No bare python calls, substring assertions, block comments, path filters on required pull request workflows, or breaking changes without a deprecation fallback.",
+ "name": "reflex-dev/reflex",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 15072,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 29126,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/reflex-dev/reflex",
+ "users": 1,
+ "what": "Requires uv-run pytest with 72% coverage, ruff, pyright, regression tests before bugfixes, exact-value assertions, changelog fragments, and gate jobs for merge-blocking CI workflows."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to Knip's TypeScript pnpm monorepo: core, plugins, language server, VS Code extension.",
+ "hardware": "AGENTS.md · TypeScript · 6.8 KB",
+ "id": "200545508308",
+ "install": "pnpm run ci",
+ "language": "TypeScript",
+ "license": "ISC",
+ "license_kind": "permissive",
+ "limits": "Avoid unrequested code comments, any types and casts, redundant abstractions, fixes for contrived cases, and running every test at once by default.",
+ "name": "webpro-nl/knip",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 6964,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 12893,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/webpro-nl/knip",
+ "users": 1,
+ "what": "Requires targeted Bun or Node tests, test-first fixes and a full QA run before pushing, plus reading subsystem guides before changing core areas."
+}

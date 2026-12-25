@@ -1,0 +1,28 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors and coding agents working on iTerm2's Swift and Objective-C macOS app",
+ "hardware": "CLAUDE.md + AGENTS.md · Swift · 15.9 KB",
+ "id": "2001580036",
+ "install": "",
+ "language": "Swift",
+ "license": "GPL-2.0",
+ "license_kind": "copyleft",
+ "limits": "No merge commits, long inline web code, dependency cycles, sleep-based concurrency fixes, unapproved submodule adds or CLAUDE.md edits, or computer control through accessibility APIs.",
+ "name": "gnachman/iTerm2",
+ "platforms": [
+  "macOS",
+  "iOS"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 16263,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 18405,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/gnachman/iTerm2",
+ "users": 2,
+ "what": "Requires nullability-sanitized unit tests, live harness runs after AI chat, attachment or Python runtime changes, warnings treated as errors, and squash-only merges."
+}

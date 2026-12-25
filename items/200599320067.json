@@ -1,0 +1,25 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Python FastAPI and React monorepo building workflow components",
+ "hardware": "CLAUDE.md + AGENTS.md · Python · 14.9 KB",
+ "id": "200599320067",
+ "install": "make lint",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Never rename component classes or use /next documentation links; leave generated model docs unchanged; fix new type diagnostics rather than adding them to the baseline.",
+ "name": "langflow-ai/langflow",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 15266,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 157467,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/langflow-ai/langflow",
+ "users": 2,
+ "what": "Maps the backend, frontend, bundle and lfx packages with their dependency direction and RBAC guards, and forbids renaming component classes."
+}

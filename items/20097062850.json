@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "TypeScript npm monorepo contributors building multi-language code generators with end-to-end fixtures.",
+ "hardware": "CLAUDE.md · TypeScript · 6.0 KB",
+ "id": "20097062850",
+ "install": "npm run test:unit",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Don't hand-edit generated keyword test inputs, bump package versions before release, or duplicate fixture coverage with unit tests.",
+ "name": "glideapps/quicktype",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 6190,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 13925,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/glideapps/quicktype",
+ "users": 1,
+ "what": "Requires JSON or JSON Schema fixture tests for any change to generated code, and sets npm workspace build, Vitest, Biome lint and tag-driven release rules."
+}

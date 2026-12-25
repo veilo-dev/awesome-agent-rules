@@ -1,0 +1,26 @@
+{
+ "cat": "build_test",
+ "for_who": "Maintainers of multi-project JavaScript course repositories with framework-free lessons.",
+ "hardware": "AGENTS.md · JavaScript · 4.3 KB",
+ "id": "200311525798",
+ "install": "npm run build",
+ "language": "JavaScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No editing generated translations, committing credentials, deleting lockfiles to fix installs, adding frameworks to core lessons, or publicly exposing credential-backed dev servers.",
+ "name": "microsoft/Web-Dev-For-Beginners",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 4393,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 97352,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/microsoft/Web-Dev-For-Beginners",
+ "users": 1,
+ "what": "Maps each course project's install, run, build and test commands, and requires lint, link checks and applicable tests before pull requests."
+}

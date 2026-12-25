@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "Security researchers and automated scanners triaging reports against Apache Dubbo.",
+ "hardware": "AGENTS.md · Java · 1.6 KB",
+ "id": "2004710920",
+ "install": "",
+ "language": "Java",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "",
+ "name": "apache/dubbo",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 1677,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 41570,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/apache/dubbo",
+ "users": 1,
+ "what": "Directs vulnerability reporters and security tools to triage findings against the project's threat model using defined disposition labels before reporting."
+}
