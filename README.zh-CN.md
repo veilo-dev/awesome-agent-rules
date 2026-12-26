@@ -10,7 +10,7 @@
 <img src="https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E4%BB%93%E5%BA%93-330-2dd4bf?style=flat-square&amp;labelColor=161b29" alt="收录仓库: 330">
 <img src="https://img.shields.io/badge/%E4%B8%A4%E7%A7%8D%E6%96%87%E4%BB%B6%E9%83%BD%E6%9C%89-25-fbbf24?style=flat-square&amp;labelColor=161b29" alt="两种文件都有: 25">
 <img src="https://img.shields.io/badge/%E6%9D%A5%E6%BA%90%E6%96%87%E4%BB%B6-%E6%AF%8F%E5%91%A8%E5%A4%8D%E6%9F%A5-38bdf8?style=flat-square&amp;labelColor=161b29" alt="来源文件: 每周复查">
-<img src="https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%A3%80%E6%9F%A5-2026--12--25-64748b?style=flat-square&amp;labelColor=161b29" alt="最近检查: 2026-12-25"><br>
+<img src="https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%A3%80%E6%9F%A5-2026--12--26-64748b?style=flat-square&amp;labelColor=161b29" alt="最近检查: 2026-12-26"><br>
 <a href="https://www.veilo.dev/resources/agent-rules"><img src="https://img.shields.io/badge/%E7%BD%91%E7%AB%99-%E5%9C%A8%E7%BA%BF%E7%AD%9B%E9%80%89-a78bfa?style=flat-square&amp;labelColor=161b29" alt="网站: 在线筛选"></a>
 <a href="https://www.veilo.dev/go/x?from=repo_rules_top"><img src="https://img.shields.io/badge/%E5%85%B3%E6%B3%A8-%40yanqingbuilds-0f1419?style=flat-square&amp;labelColor=161b29&amp;logo=x" alt="关注: @yanqingbuilds"></a>
 </p>
@@ -36,9 +36,9 @@ npx skills add veilo-dev/awesome-agent-rules
 - **来源文件：** 每个仓库的 CLAUDE.md 和 AGENTS.md 约每周重读一次
 - **每次检查：** 文件是否还在、内容有没有变化，以及仓库的许可证
 - **自动移除：** 已归档的仓库、长期没有推送的仓库，以及已删除的规则文件
-- **当前数据：** 规则版本与仓库信息截至 2026-12-25
+- **当前数据：** 规则版本与仓库信息截至 2026-12-26
 
-首份星数快照记录于 2026-12-25。之后刷新时，这里会显示星数变化和新收录的仓库。
+首份星数快照记录于 2026-12-26。之后刷新时，这里会显示星数变化和新收录的仓库。
 
 ### ⭐ 星数最高的仓库
 

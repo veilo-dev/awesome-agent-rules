@@ -10,7 +10,7 @@
 <img src="https://img.shields.io/badge/Repositorys-330-2dd4bf?style=flat-square&amp;labelColor=161b29" alt="Repositorys: 330">
 <img src="https://img.shields.io/badge/mit%20beiden%20Dateien-25-fbbf24?style=flat-square&amp;labelColor=161b29" alt="mit beiden Dateien: 25">
 <img src="https://img.shields.io/badge/Quelldateien-w%C3%B6chentlich%20gepr%C3%BCft-38bdf8?style=flat-square&amp;labelColor=161b29" alt="Quelldateien: wöchentlich geprüft">
-<img src="https://img.shields.io/badge/zuletzt%20gepr%C3%BCft-2026--12--25-64748b?style=flat-square&amp;labelColor=161b29" alt="zuletzt geprüft: 2026-12-25"><br>
+<img src="https://img.shields.io/badge/zuletzt%20gepr%C3%BCft-2026--12--26-64748b?style=flat-square&amp;labelColor=161b29" alt="zuletzt geprüft: 2026-12-26"><br>
 <a href="https://www.veilo.dev/resources/agent-rules"><img src="https://img.shields.io/badge/Website-suchen%20und%20filtern-a78bfa?style=flat-square&amp;labelColor=161b29" alt="Website: suchen und filtern"></a>
 <a href="https://www.veilo.dev/go/x?from=repo_rules_top"><img src="https://img.shields.io/badge/folgen-%40yanqingbuilds-0f1419?style=flat-square&amp;labelColor=161b29&amp;logo=x" alt="folgen: @yanqingbuilds"></a>
 </p>
@@ -36,9 +36,9 @@ npx skills add veilo-dev/awesome-agent-rules
 - **Quelldateien:** CLAUDE.md und AGENTS.md jedes Repositorys werden etwa einmal pro Woche neu gelesen
 - **Geprüft wird jedes Mal:** ob die Dateien noch vorhanden sind, ob sich ihr Inhalt geändert hat und welche Lizenz gilt
 - **Automatisch entfernt:** archivierte Repositorys, Repositorys ohne aktuelle Pushes und gelöschte Regeldateien
-- **Aktueller Stand:** Regeln und Repository-Daten vom 2026-12-25
+- **Aktueller Stand:** Regeln und Repository-Daten vom 2026-12-26
 
-Der erste Sterne-Stand wurde am 2026-12-25 erfasst. Veränderungen und Neuzugänge erscheinen hier nach einem späteren Update.
+Der erste Sterne-Stand wurde am 2026-12-26 erfasst. Veränderungen und Neuzugänge erscheinen hier nach einem späteren Update.
 
 ### ⭐ Repositorys mit den meisten Sternen
 
