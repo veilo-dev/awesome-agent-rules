@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to wasm-pack, a Rust tool packaging crates for npm",
+ "hardware": "AGENTS.md · Rust · 1.0 KB",
+ "id": "200121253762",
+ "install": "cargo test --all --locked",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Tool download and install changes must not break supported OS and architecture combinations.",
+ "name": "wasm-bindgen/wasm-pack",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 1008,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 7316,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/wasm-bindgen/wasm-pack",
+ "users": 1,
+ "what": "Requires cargo test, clippy and format checks, plus changelog, docs and test updates for changes, with a map of the source modules."
+}

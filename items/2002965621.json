@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to the Marionette JavaScript framework library itself, not app consumers.",
+ "hardware": "AGENTS.md · JavaScript · 2.8 KB",
+ "id": "2002965621",
+ "install": "npm run build",
+ "language": "JavaScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No publishing, ref pushes or model evaluations without task authorization; tests avoid private members and internal imports; no unjustified aliases or fallbacks.",
+ "name": "marionettejs/marionette",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 2878,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 7054,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/marionettejs/marionette",
+ "users": 1,
+ "what": "Requires proportionate checks, a rebuild before distribution or browser checks, public-import tests, and maps core, mixin, runtime and package source directories."
+}

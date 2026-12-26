@@ -1,0 +1,26 @@
+{
+ "cat": "build_test",
+ "for_who": "Maintainers of a multi-arch Alpine Docker image for network troubleshooting.",
+ "hardware": "CLAUDE.md · Shell · 2.2 KB",
+ "id": "20066426242",
+ "install": "",
+ "language": "Shell",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "New binary-fetched tools must follow the existing pattern with a pinned version and per-architecture checksum. No unit tests exist.",
+ "name": "nicolaka/netshoot",
+ "platforms": [
+  "Linux"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 2258,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 11154,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/nicolaka/netshoot",
+ "users": 1,
+ "what": "Sets Make targets for per-arch builds and a smoke check, describes the two-stage Dockerfile, and requires pinned versions and checksums for fetched binaries."
+}

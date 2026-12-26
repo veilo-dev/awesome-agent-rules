@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Flutter chart library written in Dart.",
+ "hardware": "CLAUDE.md · Dart · 5.1 KB",
+ "id": "200186255460",
+ "install": "",
+ "language": "Dart",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No hand edits to generated API doc tables or api.json; no hardcoded fallback text styles in painters; PR titles must follow Conventional Commits.",
+ "name": "imaNNeo/fl_chart",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 5173,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 7598,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/imaNNeo/fl_chart",
+ "users": 1,
+ "what": "Maps the per-chart file layout and class hierarchy, routes all drawing through CanvasWrapper, requires lerp methods on data models, and sets test and docs checks."
+}

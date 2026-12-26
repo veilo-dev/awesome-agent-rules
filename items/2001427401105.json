@@ -1,0 +1,29 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors to a Swift and Qt launcher forked around a patched upstream engine",
+ "hardware": "CLAUDE.md + AGENTS.md · Swift · 12.6 KB",
+ "id": "2001427401105",
+ "install": "python3 -m unittest discover tools/tests",
+ "language": "Swift",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No pushing to main, no skipping hooks, no engine files at the root, no committing keys or game data, no using upstream's author identity.",
+ "name": "LNPANDY/NX2Apple",
+ "platforms": [
+  "macOS",
+  "Windows",
+  "iOS"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 12899,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 10896,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/LNPANDY/NX2Apple",
+ "users": 2,
+ "what": "Requires git hooks, pull requests for every change, upstream-only engine fixes, a patch export process, and Swift, Python and iOS test gates before review."
+}

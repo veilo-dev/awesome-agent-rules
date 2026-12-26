@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors and cloud agents working on a Python 3.10+ terminal music player",
+ "hardware": "AGENTS.md · Python · 2.1 KB",
+ "id": "20022628919",
+ "install": "uv run pytest -q --tb=short",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "The interactive interface needs a real terminal; no dependency reinstall needed. ty warnings are not failures. Login is QR-code only.",
+ "name": "darknessomi/musicbox",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 2201,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 9877,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/darknessomi/musicbox",
+ "users": 1,
+ "what": "Sets uv-run Ruff, ty, pytest and build checks, and directs headless agents to use CLI subcommands instead of the curses interface."
+}

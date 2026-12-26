@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Vue 2 drag-and-resize component library.",
+ "hardware": "AGENTS.md · JavaScript · 10.7 KB",
+ "id": "20061133599",
+ "install": "yarn lint && yarn test:unit",
+ "language": "JavaScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No Vue 3 APIs, hand-edited build output, breaking public API changes, async/await in tests, or use of one named MCP skill server.",
+ "name": "jbaysolutions/vue-grid-layout",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 11000,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 7394,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/jbaysolutions/vue-grid-layout",
+ "users": 1,
+ "what": "Maps a Vue 2 grid layout library, its private event-bus communication, listener teardown, backward-compatible public API, and lint and Jest gates."
+}

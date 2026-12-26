@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Rust data-format projects with Python and Java bindings needing compatibility discipline",
+ "hardware": "AGENTS.md · Rust · 10.9 KB",
+ "id": "200511691380",
+ "install": "cargo clippy --all --tests --benches -- -D warnings",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No breaking public APIs or stable formats, merging untested code, leftover debug prints, drive-by refactors, or new features in legacy code paths.",
+ "name": "lance-format/lance",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 11117,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 7478,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/lance-format/lance",
+ "users": 1,
+ "what": "Requires tests for every fix and feature, clippy with warnings denied, stable file format compatibility, synced lockfiles, and Conventional Commits PR titles."
+}

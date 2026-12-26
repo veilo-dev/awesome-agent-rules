@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Maintainers of a Markdown agent kit with Node CLI, Python validators, Next.js docs.",
+ "hardware": "CLAUDE.md · TypeScript · 4.3 KB",
+ "id": "2001134109950",
+ "install": "npm run check:agents",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Never hand-edit generated manifests or the dependency graph; keep the pre-tool safety hook narrow rather than turning it into a general linter.",
+ "name": "vudovn/ag-kit",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 4406,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 8259,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/vudovn/ag-kit",
+ "users": 1,
+ "what": "Requires regenerating manifests after managed component edits, sets per-package check, test and web build commands, and syncs release versions across files."
+}

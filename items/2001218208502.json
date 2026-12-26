@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Maintainers of multi-agent skill suites mixing Markdown workflows with JavaScript and Python tooling",
+ "hardware": "AGENTS.md · JavaScript · 5.1 KB",
+ "id": "2001218208502",
+ "install": "python3 scripts/lint-repo.py",
+ "language": "JavaScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No cross-skill references except browser-cdp, no bare python3 calls in skill docs, no decimal step numbers, no new guards without a reproducible failure.",
+ "name": "zenstory-ai/oh-story",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 5219,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 9768,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/zenstory-ai/oh-story",
+ "users": 1,
+ "what": "Sets skill-suite boundaries: no cross-skill file references, word budgets for loaded documents, single-line frontmatter, synced adapter files, guard scripts and decision notes."
+}

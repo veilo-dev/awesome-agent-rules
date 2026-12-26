@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Go terminal app contributors and maintainers working alongside a live session daemon",
+ "hardware": "AGENTS.md · Go · 1.0 KB",
+ "id": "2001051789550",
+ "install": "just check --changed",
+ "language": "Go",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No release tags or GitHub merges; no touching the live daemon via install, deploy or restart unless asked; avoid raw all-core builds and tests.",
+ "name": "Gaurav-Gosain/tuios",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 1001,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 7038,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/Gaurav-Gosain/tuios",
+ "users": 1,
+ "what": "Requires a pre-PR check gate, conventional commits, binary size reporting and fast-forward-only updates to main for a Go terminal window manager."
+}

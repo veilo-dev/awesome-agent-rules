@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Maintainers of Chinese-language agent skill collections, especially storyboard-style skills.",
+ "hardware": "AGENTS.md · JavaScript · 1.4 KB",
+ "id": "2001325096132",
+ "install": "",
+ "language": "JavaScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No third-party skill dependencies, borrowed sibling samples, committed rendered reports, or unprompted proposals to extend failure-gate logging to other skills.",
+ "name": "eternityspring/shuohao-skills",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 1452,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 7978,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/eternityspring/shuohao-skills",
+ "users": 1,
+ "what": "Requires each skill to be self-contained with its own sample data, story settled before storyboarding, and Chinese copy avoiding single-character words."
+}

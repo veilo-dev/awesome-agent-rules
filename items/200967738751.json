@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "TypeScript browser extension contributors whose rule data ships to installed users before code releases.",
+ "hardware": "AGENTS.md · TypeScript · 2.2 KB",
+ "id": "200967738751",
+ "install": "",
+ "language": "TypeScript",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No comments restating code or unrelated comment cleanups; rule CSS cannot load external resources; keep obsolete site rules until replacement code is released.",
+ "name": "mengxi-ream/read-frog",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 2274,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 10778,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/mengxi-ream/read-frog",
+ "users": 1,
+ "what": "Sets comment-writing limits, release safeguards for remotely published site rules, conventional commit PR titles, and changeset entries for user-facing extension changes."
+}

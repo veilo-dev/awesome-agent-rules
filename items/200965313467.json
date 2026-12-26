@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Python contributors to a mobile device control framework with layered packages",
+ "hardware": "AGENTS.md · Python · 9.3 KB",
+ "id": "200965313467",
+ "install": "pytest tests/unit",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No paid smoke tests, cloud resources or LLM calls without approval; never commit or print secrets; no device driver imports, compatibility layers or speculative code.",
+ "name": "droidrun/mobilerun",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 9540,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 10481,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/droidrun/mobilerun",
+ "users": 1,
+ "what": "Maps package layers, forbidding shared core from importing agents or features, and sets rules for code placement, device access and approval before paid operations."
+}

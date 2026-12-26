@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors using AI agents on detekt's Kotlin and Gradle codebase.",
+ "hardware": "AGENTS.md · Kotlin · 7.3 KB",
+ "id": "20071729669",
+ "install": "./gradlew detektMain detektTest detektFunctionalTest detektTestFixtures",
+ "language": "Kotlin",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No unreviewed or spam PRs, bulk AI review replies, same-model self-review, weakened security measures, introduced vulnerabilities, or sensitive data in logs.",
+ "name": "detekt/detekt",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 7440,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 7145,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/detekt/detekt",
+ "users": 1,
+ "what": "Requires green CI, tests for new rules and fixes, AI co-author trailers, disclosure of AI involvement, and human review for AI-assisted pull requests."
+}

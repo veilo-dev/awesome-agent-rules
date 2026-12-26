@@ -1,0 +1,27 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Bash reconnaissance framework orchestrating many external security tools.",
+ "hardware": "CLAUDE.md · Shell · 28.1 KB",
+ "id": "200325671936",
+ "install": "make lint",
+ "language": "Shell",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Do not rename output directories or files. Register secrets before logging them. No BSD userland tools on macOS. Route tool calls through the shared command wrapper.",
+ "name": "six2dez/reconftw",
+ "platforms": [
+  "macOS",
+  "Linux"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 28775,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 8492,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/six2dez/reconftw",
+ "users": 1,
+ "what": "Maps the Bash modules, libraries and sourcing order, and sets conventions for function lifecycle, checkpoints, tool wrapping, secret redaction and a stable output tree."
+}

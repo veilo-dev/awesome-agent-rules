@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Erlang/OTP developers changing Cowboy or similar test-first HTTP server code.",
+ "hardware": "AGENTS.md · Erlang · 4.6 KB",
+ "id": "2001460612",
+ "install": "",
+ "language": "Erlang",
+ "license": "ISC",
+ "license_kind": "permissive",
+ "limits": "No removing existing comments, unnecessary new comments, or unrequested documentation. Abort a bug fix if no failing test can be written.",
+ "name": "ninenines/cowboy",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 4695,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 7529,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/ninenines/cowboy",
+ "users": 1,
+ "what": "Requires building through make, a failing test before any bug fix, boundary-value tests, and integration tests for this Erlang HTTP server."
+}

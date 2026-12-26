@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors using AI agents in an Nx monorepo such as this icon library.",
+ "hardware": "AGENTS.md · HTML · 1.1 KB",
+ "id": "200263452252",
+ "install": "",
+ "language": "HTML",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Prefers Nx over calling underlying tools directly; advises consulting Nx docs rather than assuming configuration behavior.",
+ "name": "microsoft/fluentui-system-icons",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 1089,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 11082,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/microsoft/fluentui-system-icons",
+ "users": 1,
+ "what": "Requires running build, lint and test tasks through Nx, and using Nx MCP tools to inspect workspace structure, project details, configuration docs and errors."
+}

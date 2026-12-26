@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors writing JavaScript accessibility rules and checks in axe-core",
+ "hardware": "AGENTS.md · HTML · 8.3 KB",
+ "id": "20037205440",
+ "install": "pnpm test",
+ "language": "HTML",
+ "license": "MPL-2.0",
+ "license_kind": "copyleft",
+ "limits": "No Corepack, commons imports from core utilities, hardcoded ARIA or HTML lists, committed console logs, or AI translations lacking native-speaking accessibility expert review.",
+ "name": "dequelabs/axe-core",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 8530,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 8072,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/dequelabs/axe-core",
+ "users": 1,
+ "what": "Maps directory import boundaries for axe-core's utils, commons, checks and rules, and requires pnpm formatting, linting, tests and Angular-style commits."
+}

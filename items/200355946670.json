@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Go contributors to vCluster doing end-to-end TDD or editing GitHub Actions.",
+ "hardware": "CLAUDE.md · Go · 0.6 KB",
+ "id": "200355946670",
+ "install": "",
+ "language": "Go",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Avoid inlining shell in CI where shared actions from the organisation's actions repository apply.",
+ "name": "loft-sh/vcluster",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 580,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 11471,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/loft-sh/vcluster",
+ "users": 1,
+ "what": "Requires a referenced end-to-end TDD workflow with per-session isolation, and reusing shared CI actions instead of inline shell in production repositories."
+}

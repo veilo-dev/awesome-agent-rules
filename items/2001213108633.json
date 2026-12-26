@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Maintainers documenting Python model releases with paired English and Chinese pages",
+ "hardware": "AGENTS.md · Python · 4.3 KB",
+ "id": "2001213108633",
+ "install": "",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Do not infer task support from family names, state memory peaks as minimum GPU needs, or present unrun commands as verified.",
+ "name": "OpenSenseNova/SenseNova-U1",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 4366,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 7231,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/OpenSenseNova/SenseNova-U1",
+ "users": 1,
+ "what": "Sets documentation ownership, bilingual English-Chinese sync, evidence standards for performance claims, and pre-proposal checks for official model releases."
+}

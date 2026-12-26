@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a JavaScript 2D graphics library with SVG, Canvas and WebGL renderers.",
+ "hardware": "CLAUDE.md · JavaScript · 8.0 KB",
+ "id": "2005694937",
+ "install": "npm run build && npm run lint",
+ "language": "JavaScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Avoid function-based iterators and needless allocations in per-frame code, avoid anonymous event handlers, and modify renderers with caution.",
+ "name": "jonobr1/two.js",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 8206,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 9174,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/jonobr1/two.js",
+ "users": 1,
+ "what": "Maps Two.js renderers, shapes, effects and utilities, requires handwritten .d.ts files beside sources, and sets build and lint gates before commits."
+}

@@ -1,0 +1,28 @@
+{
+ "cat": "architecture",
+ "for_who": "TypeScript monorepo contributors building self-hosted Hono and React project management apps.",
+ "hardware": "AGENTS.md · TypeScript · 5.4 KB",
+ "id": "200910422636",
+ "install": "pnpm typecheck",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No production data or credentials, leaking private data, broad process killing, or unasked commits, pushes, pull requests or releases. Redis must stay optional.",
+ "name": "usekaneo/kaneo",
+ "platforms": [
+  "Web",
+  "iOS",
+  "Android"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 5548,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 10166,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/usekaneo/kaneo",
+ "users": 1,
+ "what": "Maps the monorepo's API, web, mobile and package boundaries, and sets rules for authorization, realtime events, migrations, OpenAPI updates and self-hosting."
+}

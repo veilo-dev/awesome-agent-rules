@@ -1,0 +1,26 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors to a multi-framework TypeScript UI behavior library",
+ "hardware": "AGENTS.md · TypeScript · 4.9 KB",
+ "id": "2001434724807",
+ "install": "pnpm test:pr",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No runtime dependencies, no `as` prop, no return type annotations, few comments and none in examples; discuss API, component, dependency or principle changes first.",
+ "name": "vercel-labs/ui",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 5035,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 9256,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/vercel-labs/ui",
+ "users": 1,
+ "what": "Requires discussion before public API or dependency changes, lowercase conventional commits, a cleanup skill pass before committing, and framework expert review before merging core or adapter changes."
+}

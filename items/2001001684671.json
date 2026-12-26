@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors to a Tauri, React and Rust GPU photo editor.",
+ "hardware": "AGENTS.md · Rust · 6.6 KB",
+ "id": "2001001684671",
+ "install": "npm run typecheck",
+ "language": "Rust",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No code comments, automated tests, needless dependencies, new lint suppressions or hint text; existing edits must look unchanged and sidecar files stay backward compatible.",
+ "name": "CyberTimon/RapidRAW",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 6774,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 11677,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/CyberTimon/RapidRAW",
+ "users": 1,
+ "what": "Requires minimal diffs, lint and format gates, fresh-context agent review and truthful AI disclosure in PRs, with frontend-backend adjustment keys kept matching."
+}

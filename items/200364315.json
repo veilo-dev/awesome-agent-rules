@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "PHP contributors adding Redis commands to the Predis client library",
+ "hardware": "AGENTS.md · PHP · 1.6 KB",
+ "id": "200364315",
+ "install": "",
+ "language": "PHP",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Prefix only keys, not other arguments; run connected tests only against a disposable Redis instance.",
+ "name": "predis/predis",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 1595,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 7781,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/predis/predis",
+ "users": 1,
+ "what": "Maps the files to update when adding a Redis command: implementation, client interfaces, cluster and replication strategies, tests, and changelog."
+}

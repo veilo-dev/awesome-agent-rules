@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Maintainers of cross-agent skills for game engines and asset generation",
+ "hardware": "AGENTS.md · Python · 2.1 KB",
+ "id": "2001151667698",
+ "install": "",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No skill copies under host-specific folders, no host-specific frontmatter, no versions pinned from memory, no copying companion-repo instructions, no obvious guidance.",
+ "name": "htdt/godogen",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 2123,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 7869,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/htdt/godogen",
+ "users": 1,
+ "what": "Maps the two skill directories and restricts skill placement, frontmatter fields, relative file references, version pinning and duplication of companion-repository docs."
+}

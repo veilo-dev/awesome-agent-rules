@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "CSS userstyle maintainers theming GitHub with Make-based lint and release tasks.",
+ "hardware": "AGENTS.md · CSS · 0.8 KB",
+ "id": "2001219740",
+ "install": "make lint",
+ "language": "CSS",
+ "license": "BSD-2-Clause",
+ "license_kind": "permissive",
+ "limits": "No hashed GitHub class names, no force pushes to pull request branches; new styles must start at the current version.",
+ "name": "StylishThemes/GitHub-Dark",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 773,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 10028,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/StylishThemes/GitHub-Dark",
+ "users": 1,
+ "what": "Requires direct editing of the userstyle source, preferring CSS variable overrides, separate per-domain sections for other sites, and passing lint before commits."
+}

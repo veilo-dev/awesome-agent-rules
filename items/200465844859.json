@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to an Electron, Svelte and TypeScript pnpm monorepo with extensions",
+ "hardware": "AGENTS.md · TypeScript · 4.8 KB",
+ "id": "200465844859",
+ "install": "pnpm typecheck",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No bypassing the preload bridge, no direct Electron access from extensions, no pull requests unless the developer asks, one concern per pull request.",
+ "name": "podman-desktop/podman-desktop",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 4963,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 8295,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/podman-desktop/podman-desktop",
+ "users": 1,
+ "what": "Maps the Electron monorepo's process packages and requires IPC, preload bridge and extension API boundaries, plus unit tests for new features."
+}

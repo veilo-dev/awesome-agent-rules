@@ -1,0 +1,26 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to a Python and Angular/TypeScript web app on Google App Engine.",
+ "hardware": "AGENTS.md · Python · 5.9 KB",
+ "id": "20040687563",
+ "install": "python -m scripts.linters.run_lint_checks",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No Any or unknown types in TypeScript, no file-wide pylint disables, and no presenting speculation as fact.",
+ "name": "oppia/oppia",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 6022,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 7076,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/oppia/oppia",
+ "users": 1,
+ "what": "Requires full line and branch coverage for changed code, sets backend test and lint commands, and maps Oppia's backend, frontend and scripts directories."
+}

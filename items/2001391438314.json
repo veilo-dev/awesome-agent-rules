@@ -1,0 +1,29 @@
+{
+ "cat": "safety",
+ "for_who": "Swift macOS/iOS and Tauri developers building desktop companions for AI coding agents",
+ "hardware": "CLAUDE.md · Swift · 4.3 KB",
+ "id": "2001391438314",
+ "install": "cd NotchBuddy && xcodegen && xcodebuild -scheme NotchBuddy -configuration Debug build",
+ "language": "Swift",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No telemetry or secrets on disk; never overwrite Claude settings or auto-approve permissions; no hand-editing the Xcode project; don't restyle shipped views unasked.",
+ "name": "Louis-CFM/coucou",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows",
+  "iOS"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 4401,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 7744,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/Louis-CFM/coucou",
+ "users": 1,
+ "what": "Forbids telemetry, secrets on disk, unconfirmed permission approvals and renaming pill IDs; maps Swift and Tauri directories and sets release changelog requirements."
+}

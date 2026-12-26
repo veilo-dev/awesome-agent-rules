@@ -1,0 +1,27 @@
+{
+ "cat": "architecture",
+ "for_who": "Teams building Electron and self-hosted web apps on a shared Go backend",
+ "hardware": "CLAUDE.md + AGENTS.md · TypeScript · 8.9 KB",
+ "id": "200334485392",
+ "install": "one check",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No app-local scripts directories; no agent plans or notes under docs/; no default cursor on enabled controls; no automated test suites are maintained.",
+ "name": "mediago-dev/mediago",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 9102,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 9482,
+ "subs": 1,
+ "threads": 5,
+ "url": "https://github.com/mediago-dev/mediago",
+ "users": 2,
+ "what": "Maps a pnpm/turborepo monorepo of Go core, Electron, React UI and extensions, placing automation in packages/tooling and keeping planning files out of docs/."
+}

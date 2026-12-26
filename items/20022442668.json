@@ -1,0 +1,25 @@
+{
+ "cat": "architecture",
+ "for_who": "Go contributors to OpenShift's end-to-end test orchestrator and Ginkgo suites",
+ "hardware": "CLAUDE.md + AGENTS.md · Go · 15.7 KB",
+ "id": "20022442668",
+ "install": "go test ./pkg/...",
+ "language": "Go",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Never add tests to the retry allowlist; do not hand-edit APM-generated files or command copies; register new e2e packages in include.go.",
+ "name": "openshift/origin",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 16124,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 8696,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/openshift/origin",
+ "users": 2,
+ "what": "Maps the openshift-tests binary's e2e, monitor, disruption and extension directories, with build and verify commands and a shrink-only retry allowlist."
+}

@@ -1,0 +1,30 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Go and TypeScript monorepo using Nix, pnpm and Turbo",
+ "hardware": "CLAUDE.md · TypeScript · 12.3 KB",
+ "id": "200337414495",
+ "install": "pnpm check:changed",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No npm or yarn, no export_test.go files, no linter configs inside templates, no generic self-hosted runner labels, no moving PR refs in gated CI jobs.",
+ "name": "nhost/nhost",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Web",
+  "iOS",
+  "Android"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 12639,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 9419,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/nhost/nhost",
+ "users": 1,
+ "what": "Maps a Go and TypeScript monorepo's services, SDK, dashboard and templates, and requires language-specific design rules and prose lint checks after edits."
+}

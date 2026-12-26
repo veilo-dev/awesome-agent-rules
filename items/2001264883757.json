@@ -1,0 +1,27 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to a cross-platform screen-sharing app with macOS and Rust Linux parts.",
+ "hardware": "AGENTS.md · Rust · 3.8 KB",
+ "id": "2001264883757",
+ "install": "",
+ "language": "Rust",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "Don't treat a build as verification, change debug bundle IDs or signing, re-sign after granting screen recording, or replace the release receiver app.",
+ "name": "peetzweg/opendisplay",
+ "platforms": [
+  "macOS",
+  "Linux"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 3872,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 7163,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/peetzweg/opendisplay",
+ "users": 1,
+ "what": "Requires unit tests plus runtime verification beyond a build, stable macOS debug identities, loopback receiver testing on Linux, and a release impact record before release merges."
+}

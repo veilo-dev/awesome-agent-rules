@@ -1,0 +1,25 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors to a media server with a C++ worker and Node/Rust APIs.",
+ "hardware": "CLAUDE.md + AGENTS.md · C++ · 2.0 KB",
+ "id": "20027918697",
+ "install": "",
+ "language": "C++",
+ "license": "ISC",
+ "license_kind": "permissive",
+ "limits": "No quick fixes, no unverified proposals, and warning suppression only as a proven last resort. Claude-specific file changes only when explicitly requested.",
+ "name": "versatica/mediasoup",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 2048,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 7442,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/versatica/mediasoup",
+ "users": 2,
+ "what": "Requires root-cause investigation before fixes or warning suppressions, matching Node and Rust tests, and reading worker-specific rules before touching C++ worker files."
+}

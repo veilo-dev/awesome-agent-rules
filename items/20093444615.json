@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Go contributors and AI agents working on the Terraform AWS Provider",
+ "hardware": "AGENTS.md · Go · 12.7 KB",
+ "id": "20093444615",
+ "install": "",
+ "language": "Go",
+ "license": "MPL-2.0",
+ "license_kind": "copyleft",
+ "limits": "No acceptance tests without approval, no hand edits to generated files or CHANGELOG.md, no new dependencies without approval.",
+ "name": "hashicorp/terraform-provider-aws",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 12980,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 11184,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/hashicorp/terraform-provider-aws",
+ "users": 1,
+ "what": "Requires package-scoped Make gates for code generation, unit tests and lint fixes, approval before acceptance tests, and regeneration instead of hand-editing generated files."
+}

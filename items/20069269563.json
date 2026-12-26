@@ -1,0 +1,28 @@
+{
+ "cat": "architecture",
+ "for_who": "Go developers maintaining cross-platform desktop automation with Cgo and pure-Go backends",
+ "hardware": "AGENTS.md · Go · 16.7 KB",
+ "id": "20069269563",
+ "install": "go vet ./...",
+ "language": "Go",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No vendoring, committing C build artifacts, removing deprecated v1 aliases or adding APIs to them, mass-rewriting old types, or swallowing errors.",
+ "name": "go-vgo/robotgo",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 17088,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 10921,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/go-vgo/robotgo",
+ "users": 1,
+ "what": "Maps RobotGo's Cgo and pure-Go backends by build tag and requires new public APIs be forwarded and implemented, or marked unsupported, across every backend."
+}

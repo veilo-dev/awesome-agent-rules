@@ -1,0 +1,26 @@
+{
+ "cat": "workflow",
+ "for_who": "Maintainers of a Chinese Hackintosh model list mirrored to a Hexo blog",
+ "hardware": "AGENTS.md · Shell · 5.1 KB",
+ "id": "200165606994",
+ "install": "python3 Tools/gen_readme_en.py --check",
+ "language": "Shell",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Don't hand-edit the English README, change the blog path, delete Changelog entries, repair legacy uneven tables, or list VM tools, empty templates or repos lacking READMEs.",
+ "name": "daliansky/Hackintosh",
+ "platforms": [
+  "macOS"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 5242,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 10039,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/daliansky/Hackintosh",
+ "users": 1,
+ "what": "Sets the pipeline for collecting Hackintosh projects from GitHub into README tables, trimming changelogs, generating the English README, syncing to a Hexo blog and verifying."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "External contributors using AI agents to send changes to TabPFN.",
+ "hardware": "AGENTS.md · Python · 1.5 KB",
+ "id": "200509436902",
+ "install": "",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No bulk issues or pull requests, no more than three open pull requests at once, no submission without human review, and truthful AI-assistance disclosure.",
+ "name": "PriorLabs/TabPFN",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 1491,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 8665,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/PriorLabs/TabPFN",
+ "users": 1,
+ "what": "Requires AI agents to read the contribution guide, justify each change's value, and get human review before submitting pull requests or issues."
+}

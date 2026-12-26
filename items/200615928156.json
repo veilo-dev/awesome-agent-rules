@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "TypeScript Next.js chat app contributors juggling public and private branches",
+ "hardware": "CLAUDE.md · TypeScript · 11.8 KB",
+ "id": "200615928156",
+ "install": "npm run tscheck && npm run lint",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No killing running dev servers, pushing to the public remote, stashing, merging dev with main, exposing API keys, or lowering browser targets.",
+ "name": "enricoros/big-AGI",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 12131,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 7190,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/enricoros/big-AGI",
+ "users": 1,
+ "what": "Maps the Next.js app's directories, AI streaming and storage subsystems, and sets rules for branch rebasing, persisted data changes and type-check gates."
+}

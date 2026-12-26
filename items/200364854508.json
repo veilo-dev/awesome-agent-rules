@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Maintainers of the EverShop Express, React SSR, PostgreSQL and GraphQL commerce core.",
+ "hardware": "CLAUDE.md · TypeScript · 17.0 KB",
+ "id": "200364854508",
+ "install": "npm run lint",
+ "language": "TypeScript",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No hook registration after bootstrap, no skipping git hooks or type/lint failures without approval, no full compile while the dev server runs, no soft assertions for known bugs.",
+ "name": "evershopcommerce/evershop",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 17416,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 10601,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/evershopcommerce/evershop",
+ "users": 1,
+ "what": "Maps EverShop's module conventions, bootstrap-only hook registration and runtime traps, and requires wiki reading and a failing test before bug fixes."
+}

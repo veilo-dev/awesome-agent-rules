@@ -1,0 +1,29 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Go network-diagnostics tool handling traceroute, MTR and cross-platform sockets",
+ "hardware": "AGENTS.md · Go · 32.4 KB",
+ "id": "200491101744",
+ "install": "go test ./...",
+ "language": "Go",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No pull requests directly to NTrace-core, no vague commit subjects, no unprotected force pushes, no URL query tokens for deploy authentication.",
+ "name": "nxtrace/NTrace-core",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows",
+  "Web"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 33132,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 8446,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/nxtrace/NTrace-core",
+ "users": 1,
+ "what": "Maps NextTrace's CLI, MTR engine, Web and MCP layers, records platform-specific probing behavior, and requires Conventional Commits with PRs targeting the NTrace-dev repository."
+}

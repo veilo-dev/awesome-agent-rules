@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors adding weather backends or output frontends to a Go terminal client",
+ "hardware": "AGENTS.md · Go · 11.8 KB",
+ "id": "20026971815",
+ "install": "go test -v -race -cover ./...",
+ "language": "Go",
+ "license": "ISC",
+ "license_kind": "permissive",
+ "limits": "No new Go modules; new backends need a free tier; tests must not call live weather APIs; redact API keys in logs and errors.",
+ "name": "schachmat/wego",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 12128,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 8587,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/schachmat/wego",
+ "users": 1,
+ "what": "Maps the plugin registry of backends and frontends, fixes canonical weather units, requires icons for every weather code, and forbids new Go dependencies."
+}

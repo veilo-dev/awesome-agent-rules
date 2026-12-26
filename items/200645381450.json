@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Python backend and frontend repos with slow integration and end-to-end tests",
+ "hardware": "AGENTS.md · Python · 1.3 KB",
+ "id": "200645381450",
+ "install": "",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No production credentials in tests, no weakening or removing CI coverage, and no reporting an incomplete run as a full pass.",
+ "name": "Anil-matcha/suparagent",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 1377,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 7408,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/Anil-matcha/suparagent",
+ "users": 1,
+ "what": "Requires targeted tests before the slow full backend suite, CI-supplied throwaway test settings, and exact reporting of passed, skipped, failed or interrupted checks."
+}

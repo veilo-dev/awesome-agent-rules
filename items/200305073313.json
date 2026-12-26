@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to a Lua Neovim plugin with format, type and docs checks",
+ "hardware": "AGENTS.md · Lua · 1.9 KB",
+ "id": "200305073313",
+ "install": "make test",
+ "language": "Lua",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Failed required local checks block progress unless the user explicitly approves. Read the commit and pull request guides before committing or pushing.",
+ "name": "lewis6991/gitsigns.nvim",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 1927,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 7334,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/lewis6991/gitsigns.nvim",
+ "users": 1,
+ "what": "Requires Stylua formatting, EmmyLua type annotations, regenerated help docs and passing Neovim functional tests before commits and pull requests."
+}

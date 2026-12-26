@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "TypeScript teams building AI agents that act on users' accounts and browsers",
+ "hardware": "AGENTS.md · TypeScript · 6.8 KB",
+ "id": "2001387586059",
+ "install": "pnpm run check:ui",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No unauthorized push, deploy or publish; no code comments; no secrets or private content in Git or logs; tests never call live models or reset local databases.",
+ "name": "n8n-io/nod",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 6988,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 7987,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/n8n-io/nod",
+ "users": 1,
+ "what": "Sets an agent app's safety invariants (single trust check, owner scoping, redaction, vault secrecy), port/provider module boundaries, and narrowly targeted test and check rules."
+}

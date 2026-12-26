@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Go contributors to a Git hooks CLI that values backwards compatibility.",
+ "hardware": "AGENTS.md · Go · 2.0 KB",
+ "id": "200169250119",
+ "install": "bin/lint",
+ "language": "Go",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No silently ignored errors, production panics, goroutine leaks or unsafe shell concatenation; user input is untrusted; PR descriptions must end by naming the agent and model.",
+ "name": "evilmartians/lefthook",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 2047,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 9124,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/evilmartians/lefthook",
+ "users": 1,
+ "what": "Requires lint and unit tests before pull requests, schema regeneration after config changes, wrapped errors, and unchanged CLI exit codes, flags and output format."
+}

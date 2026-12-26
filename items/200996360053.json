@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors adding or maintaining AI models and providers in a TOML catalog",
+ "hardware": "AGENTS.md · TypeScript · 33.0 KB",
+ "id": "200996360053",
+ "install": "bun validate",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No breaking the published v1 API or schema; no id fields or unknown keys; no restated base values; no unsourced values or restricted-access models.",
+ "name": "anomalyco/models.dev",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 33780,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 8089,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/anomalyco/models.dev",
+ "users": 1,
+ "what": "Maps where lab model and provider TOML files live, how they inherit, and requires validation plus v1 API backward-compatibility checks after catalog changes."
+}

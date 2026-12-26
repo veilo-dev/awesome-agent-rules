@@ -1,0 +1,29 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to a TypeScript and Go monorepo with Electron and Cordova apps.",
+ "hardware": "AGENTS.md · TypeScript · 4.2 KB",
+ "id": "200125118418",
+ "install": "npm run lint:gts",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Do not submit unverified one-shot AI fixes; follow CONTRIBUTING.md; new web components use Lit; whole-codebase auto-formatting works only on Linux.",
+ "name": "OutlineFoundation/outline-apps",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "iOS",
+  "Android"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 4257,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 9313,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/OutlineFoundation/outline-apps",
+ "users": 1,
+ "what": "Maps the client, server manager and infrastructure components, sets npm run action as the build and test entry point, and requires testing AI-generated fixes."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to Claude Code plugin marketplaces editing skills, agents, manifests or cookbooks",
+ "hardware": "CLAUDE.md · Python · 5.9 KB",
+ "id": "2001217153065",
+ "install": "python3 scripts/lint-tool-scope.py",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Ask before re-sorting the marketplace list or unifying ignore files; consult vendors before changing their content; orchestrators get no MCP or write tools.",
+ "name": "anthropics/claude-for-legal",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 6035,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 10315,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/anthropics/claude-for-legal",
+ "users": 1,
+ "what": "Requires plugin schema validation, tool-scope lint and JSON checks before pull requests, plus marketplace naming invariants and restricted orchestrator tools."
+}

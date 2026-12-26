@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Python skill repository contributors maintaining multilingual docs and changelog-driven releases",
+ "hardware": "AGENTS.md · Python · 1.5 KB",
+ "id": "2001221429772",
+ "install": "",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Release notes are not to be handwritten, except to align an existing release with the changelog. Non-trivial changes should not bypass pull requests.",
+ "name": "ningzimu/codex-ppt-skill",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 1509,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 8674,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/ningzimu/codex-ppt-skill",
+ "users": 1,
+ "what": "Requires pull requests with Conventional Commit titles, English commit and release text, synced multilingual docs, changelog entries with PR numbers, and SemVer tags prefixed with v."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors using AI agents on rustfmt, a Rust formatter with strict policies.",
+ "hardware": "AGENTS.md · Rust · 10.5 KB",
+ "id": "20031830551",
+ "install": "cargo fmt",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No autonomous issues, PRs or comments; no LLM-written docs, comments, diagnostics or PR text; no manual snapshot rewrites, co-author trailers or direct rustfmt invocation.",
+ "name": "rust-lang/rustfmt",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 10784,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 7075,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/rust-lang/rustfmt",
+ "users": 1,
+ "what": "Requires LLM agents to get a named human reviewer, observe a failing test before bug fixes, and pause for user confirmations before pushing to rustfmt."
+}

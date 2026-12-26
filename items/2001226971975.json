@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "Contributors and AI agents on a Python security operations platform with CI gates.",
+ "hardware": "AGENTS.md · Python · 9.0 KB",
+ "id": "2001226971975",
+ "install": "ruff check services/ scripts/ tests/ tools/ && ruff format --check .",
+ "language": "Python",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No tool or AI attribution, no competitor names outside integrations, no edits under plans/, no fabricated data shown as real, no unverified URLs.",
+ "name": "beenuar/AiSOC",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 9170,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 9511,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/beenuar/AiSOC",
+ "users": 1,
+ "what": "Forbids editing locked plans, faking data or raising scanner ceilings; requires fixes to have failing-first tests, negative controls, pinned ruff and a mypy baseline."
+}

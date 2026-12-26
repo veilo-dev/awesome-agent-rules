@@ -1,0 +1,25 @@
+{
+ "cat": "architecture",
+ "for_who": "Maintainers of JavaScript agent-skill monorepos with npm workspaces and a shared API proxy",
+ "hardware": "CLAUDE.md + AGENTS.md · JavaScript · 16.3 KB",
+ "id": "2001190815318",
+ "install": "npm run ci",
+ "language": "JavaScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No hand-editing generated SKILL.md files, no tests pinning versions or changeset files, no bypassing CAPTCHA or identity checks, no plaintext credentials in Dolshoi mode.",
+ "name": "NomaDamas/k-skill",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 16658,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 8757,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/NomaDamas/k-skill",
+ "users": 2,
+ "what": "Maps skill source files versus generated stubs, sets API-key-only proxy inclusion, release automation via Changesets, and approval before irreversible actions."
+}

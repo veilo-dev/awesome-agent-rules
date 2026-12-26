@@ -1,0 +1,25 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to Python-based Korean text-editing skills for Claude Code, Codex or Gemini",
+ "hardware": "CLAUDE.md + AGENTS.md · Python · 20.9 KB",
+ "id": "2001220000506",
+ "install": "pytest tests/ -v",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No changes to numbers, proper nouns or quoted text; no new claims or omissions; no watermark-removal feature; halt rewrites changing over 50%.",
+ "name": "epoko77-ai/im-not-ai",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 21403,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 7182,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/epoko77-ai/im-not-ai",
+ "users": 2,
+ "what": "Maps a three-route Korean text-rewriting pipeline, its agents, directories and deterministic verification gates, and forbids altering facts, figures, names or quotations."
+}

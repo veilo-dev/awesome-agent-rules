@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "NestJS and SolidJS monorepo developers working on a self-hosted LLM gateway",
+ "hardware": "AGENTS.md · TypeScript · 146.5 KB",
+ "id": "200542185751",
+ "install": "npm test --workspace=packages/backend",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No per-surface logic forks, no promotion of other Manifest products, no OpenClaw-only framing, no new repo-root files unless a tool requires them.",
+ "name": "mnfst/llm-gateway",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 150009,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 7723,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/mnfst/llm-gateway",
+ "users": 1,
+ "what": "Maps a monorepo LLM gateway's backend, frontend, shared and CLI packages, requiring one service layer across dashboard, CLI and MCP, and fresh databases per dev session."
+}

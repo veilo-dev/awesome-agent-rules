@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to Valibot, a zero-dependency TypeScript schema validation monorepo using pnpm",
+ "hardware": "AGENTS.md · TypeScript · 2.4 KB",
+ "id": "200663456281",
+ "install": "pnpm test",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Documentation must not diverge from the library source; the core library keeps zero runtime dependencies.",
+ "name": "open-circle/valibot",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 2454,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 9189,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/open-circle/valibot",
+ "users": 1,
+ "what": "Maps the Valibot monorepo and core library folders, and requires ESM .ts imports, JSDoc on exports, and linting and formatting of changed files."
+}

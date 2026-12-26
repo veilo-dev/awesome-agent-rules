@@ -1,0 +1,26 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors to Jupytext's Python package and JupyterLab extension using Pixi",
+ "hardware": "AGENTS.md · Python · 6.0 KB",
+ "id": "200137444487",
+ "install": "pixi run pytest tests/unit",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No rewriting commits unless asked, no hand-editing generated sync modules, no Pygments runtime dependency for MyST lexers, no overwriting existing changes.",
+ "name": "jupytext/jupytext",
+ "platforms": [
+  "Linux"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 6116,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 7291,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/jupytext/jupytext",
+ "users": 1,
+ "what": "Requires task-specific Git worktrees, Pixi-run tests and hooks, paired version and changelog updates, optional changelog fragments, and CI actions pinned to commit SHAs."
+}

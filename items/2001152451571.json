@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a TypeScript agent framework monorepo built on Pi",
+ "hardware": "AGENTS.md · TypeScript · 10.5 KB",
+ "id": "2001152451571",
+ "install": "pnpm run check",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No Flue names for Pi concepts, no tests duplicating Pi or type guarantees, no asserting error message text, avoid broad mocking. Pull requests are not accepted.",
+ "name": "withastro/flue",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 10719,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 8750,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/withastro/flue",
+ "users": 1,
+ "what": "Requires following Pi's APIs, types and vocabulary, a two-tier error model, a small behavior-focused test suite, and a passing full repository check."
+}

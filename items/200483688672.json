@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Vue 3, Vite and TypeScript admin dashboard projects using pnpm",
+ "hardware": "AGENTS.md · Vue · 4.9 KB",
+ "id": "200483688672",
+ "install": "pnpm lint",
+ "language": "Vue",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No deleting files without consent, no manual edits to auto-generated types, no unrequested features or abstractions, no refactoring or reformatting unrelated code.",
+ "name": "un-pany/v3-admin-vite",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 5013,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 7070,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/un-pany/v3-admin-vite",
+ "users": 1,
+ "what": "Maps a Vue admin template's src layout, keeps each page's private APIs, components and composables together, and forbids hand-editing auto-generated types or deleting files unapproved."
+}

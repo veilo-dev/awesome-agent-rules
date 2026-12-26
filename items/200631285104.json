@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Go developers and coding agents contributing to a Google Maps scraper.",
+ "hardware": "AGENTS.md · Go · 1.2 KB",
+ "id": "200631285104",
+ "install": "make test",
+ "language": "Go",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Discourages magic numbers and frequent lint suppressions; any suppression needs an explanation.",
+ "name": "gosom/google-maps-scraper",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 1188,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 8956,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/gosom/google-maps-scraper",
+ "users": 1,
+ "what": "Requires Makefile targets for race-detecting tests, linting, vetting and formatting, plus Go conventions for imports, error wrapping, naming and context parameters."
+}

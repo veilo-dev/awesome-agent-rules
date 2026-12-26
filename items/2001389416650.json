@@ -1,0 +1,31 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Go desktop and mobile app framework with webview or native UI",
+ "hardware": "AGENTS.md · Go · 17.7 KB",
+ "id": "2001389416650",
+ "install": "go test ./...",
+ "language": "Go",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No cgo except mobile linking; no Bun at app runtime; no CI-skip markers in commit messages; no wall-clock-dependent tests; never commit CLI binaries.",
+ "name": "egoist/mygo",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows",
+  "Web",
+  "iOS",
+  "Android"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 18074,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 8810,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/egoist/mygo",
+ "users": 1,
+ "what": "Forbids cgo outside mobile glue, routes new behavior through the core package before platform backends, and requires cross-platform build, vet and timing-independent tests."
+}

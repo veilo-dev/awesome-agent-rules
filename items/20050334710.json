@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "TypeScript pnpm and turbo monorepo contributors working on Vite admin templates",
+ "hardware": "AGENTS.md · TypeScript · 0.9 KB",
+ "id": "20050334710",
+ "install": "pnpm lint",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Do not run the app-level staged check from the repository root without first changing into that app's directory.",
+ "name": "zuiidea/antd-admin",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 943,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 9770,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/zuiidea/antd-admin",
+ "users": 1,
+ "what": "Maps the monorepo's two admin templates, docs site and CLI package, delegating coding rules to per-app AGENTS.md files and listing root commands and pre-commit checks."
+}

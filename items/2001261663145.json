@@ -1,0 +1,26 @@
+{
+ "cat": "safety",
+ "for_who": "Rust and TypeScript contributors to a local-first research agent app and CLI",
+ "hardware": "AGENTS.md · Rust · 4.3 KB",
+ "id": "2001261663145",
+ "install": "cargo fmt --all && cargo clippy --all-targets --locked -- -D warnings",
+ "language": "Rust",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No unit tests, skipped lints or tests, Prettier, docker or container CI jobs, unrequested agent config edits, agent co-author trailers, or merging pull requests.",
+ "name": "alphaXiv/OpenResearch",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 4387,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 9009,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/alphaXiv/OpenResearch",
+ "users": 1,
+ "what": "Forbids sending research data off the user's machine or exposing the local server, and sets Rust, UI and e2e check gates plus pull request rules."
+}

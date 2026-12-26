@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "AI assistants and security scanners analysing the Apache Tomcat Java codebase.",
+ "hardware": "AGENTS.md · Java · 0.6 KB",
+ "id": "2002493904",
+ "install": "",
+ "language": "Java",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Check the threat model, scope declarations and known non-findings before reporting security issues.",
+ "name": "apache/tomcat",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 579,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 8298,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/apache/tomcat",
+ "users": 1,
+ "what": "Directs automated agents and security scanners to consult SECURITY.md and the linked Tomcat security model before reporting issues."
+}

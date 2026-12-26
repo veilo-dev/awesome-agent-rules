@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "Next.js teams using pnpm who want feature-based structure and pre-review gates.",
+ "hardware": "AGENTS.md · JavaScript · 3.4 KB",
+ "id": "200630874227",
+ "install": "pnpm lint && pnpm typecheck && pnpm test --run",
+ "language": "JavaScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Shared components and lib must not import features; components must not hold service paths, payloads or cache keys; lint allows zero warnings.",
+ "name": "Blazity/next-enterprise",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 3445,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 7471,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/Blazity/next-enterprise",
+ "users": 1,
+ "what": "Maps Next.js route, feature and shared-module boundaries, routes changes to topic guides, and requires lint, formatting, typecheck, test and build checks before review."
+}

@@ -1,0 +1,29 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors and coding agents working on the Stride C# game engine and editor.",
+ "hardware": "AGENTS.md · C# · 9.7 KB",
+ "id": "200136570231",
+ "install": "",
+ "language": "C#",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No graphics API list override on local builds, no committed dev versions, no regex edits of XML or YAML, no local gold images, no build server shutdown.",
+ "name": "stride3d/stride",
+ "platforms": [
+  "Linux",
+  "Windows",
+  "iOS",
+  "Android"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 9940,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 8027,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/stride3d/stride",
+ "users": 1,
+ "what": "Sets Stride's build and test rules for graphics API selection, local package versions and per-backend tests, plus when to add tests and upgrade docs."
+}

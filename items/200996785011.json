@@ -1,0 +1,26 @@
+{
+ "cat": "safety",
+ "for_who": "Go backend and web frontend teams running coding agents on Ubuntu with mise",
+ "hardware": "AGENTS.md · Go · 3.9 KB",
+ "id": "200996785011",
+ "install": "",
+ "language": "Go",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No Docker pruning, secret logging, weakened security checks, outside-repo agent memory, or unrequested worktrees; only a person may start the full test task.",
+ "name": "databasus/databasus",
+ "platforms": [
+  "Linux"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 3973,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 9508,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/databasus/databasus",
+ "users": 1,
+ "what": "Forbids Docker pruning, touching edits outside the request and logging secrets; requires module guides, formatter, linter and tests before finishing."
+}

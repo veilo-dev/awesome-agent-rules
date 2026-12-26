@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "TypeScript developers extending a Kubernetes-based serverless platform with NestJS and React",
+ "hardware": "CLAUDE.md · TypeScript · 9.3 KB",
+ "id": "200345325717",
+ "install": "npm run lint",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "",
+ "name": "labring/laf",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 9512,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 7531,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/labring/laf",
+ "users": 1,
+ "what": "Maps the Lerna monorepo's NestJS server, Node.js runtime, React console and packages, with per-workspace build, lint and test commands and steps for adding features."
+}

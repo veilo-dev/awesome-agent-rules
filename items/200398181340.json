@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": ".NET 10 and React teams building modular multitenant SaaS backends",
+ "hardware": "AGENTS.md · C# · 9.4 KB",
+ "id": "200398181340",
+ "install": "dotnet test src/FSH.Starter.slnx",
+ "language": "C#",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No BuildingBlocks changes without approval, no cross-module runtime references, no interpolated log messages, and no per-call data captured in mutation callback state.",
+ "name": "fullstackhero/dotnet-starter-kit",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 9614,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 6892,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/fullstackhero/dotnet-starter-kit",
+ "users": 1,
+ "what": "Maps a modular .NET monolith with two React apps, setting Contracts-only module boundaries, four-place module registration, default tenant isolation, and handler and validator rules."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a self-hosted Bun, React 19 and TypeScript CMS with plugins",
+ "hardware": "CLAUDE.md · TypeScript · 38.2 KB",
+ "id": "2001225753223",
+ "install": "bun run lint",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No direct pushes to main, destructive or edited migrations, breaking Stable plugin APIs, zod, immer, provider AI SDKs, Tailwind, or manual memoization outside listed exceptions.",
+ "name": "CoreBunch/Instatic",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 39113,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 9233,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/CoreBunch/Instatic",
+ "users": 1,
+ "what": "Maps a Bun CMS's layers and sets boundaries: additive-only database migrations, a stable plugin SDK tier, TypeBox validation, banned dependencies and architecture gate tests."
+}

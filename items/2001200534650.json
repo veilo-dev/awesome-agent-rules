@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to Topcoat, a Rust project with macros and a JavaScript runtime.",
+ "hardware": "AGENTS.md · Rust · 0.5 KB",
+ "id": "2001200534650",
+ "install": "",
+ "language": "Rust",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No unsafe code. Runtime expressions must not behave differently between Rust and JavaScript.",
+ "name": "tokio-rs/topcoat",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 537,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 7637,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/tokio-rs/topcoat",
+ "users": 1,
+ "what": "Forbids unsafe code, requires Rust and JavaScript parity for runtime expressions, and directs agents to read and maintain llms.txt guidance when changing features."
+}

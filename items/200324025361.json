@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Rust project contributors using spec-driven change proposals with human review before coding.",
+ "hardware": "AGENTS.md · Rust · 2.4 KB",
+ "id": "200324025361",
+ "install": "",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Log entries must never be edited; spec files hold no history or rationale; non-trivial code waits for human review of intent.",
+ "name": "pimalaya/himalaya",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 2478,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 7922,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/pimalaya/himalaya",
+ "users": 1,
+ "what": "Requires change proposals under cairn/changes/ before non-trivial work, then spec updates and a dated log entry once behaviour changes land."
+}

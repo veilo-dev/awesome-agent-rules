@@ -1,0 +1,27 @@
+{
+ "cat": "architecture",
+ "for_who": "Next.js, shadcn/ui and TanStack Query teams building SaaS admin dashboards with Clerk",
+ "hardware": "CLAUDE.md + AGENTS.md · TypeScript · 37.8 KB",
+ "id": "200713376647",
+ "install": "bun run lint && bun run typecheck",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No direct Tabler icon imports, raw palette colors, callbacks in shared mutation options, Server Actions as query functions, or tokens in browser code.",
+ "name": "Kiranism/next-shadcn-dashboard-starter",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 38730,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 7409,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/Kiranism/next-shadcn-dashboard-starter",
+ "users": 2,
+ "what": "Maps a feature-based Next.js dashboard, separating server-only data access, route handlers, browser services and React Query definitions, with lint rules against raw colors."
+}

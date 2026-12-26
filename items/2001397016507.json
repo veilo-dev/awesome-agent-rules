@@ -1,0 +1,28 @@
+{
+ "cat": "safety",
+ "for_who": "AI coding agents modding owned games, and contributors to the Python toolkit.",
+ "hardware": "CLAUDE.md + AGENTS.md · Python · 6.0 KB",
+ "id": "2001397016507",
+ "install": "uv run --with pytest pytest -q tests",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No anti-cheat-protected online clients, cheats, or DRM bypass; never commit game files or decompiled code; no killing processes by name; ask before publishing.",
+ "name": "rehan-remade/universal-modder",
+ "platforms": [
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 6128,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 10331,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/rehan-remade/universal-modder",
+ "users": 2,
+ "what": "Forbids anti-cheat or DRM bypass and player cheats, requires save backups and approval before publishing, and sets pytest and Python conventions for the toolkit."
+}

@@ -1,0 +1,23 @@
+{
+ "cat": "workflow",
+ "for_who": "Maintainers and contributors of a curated satellite-imagery deep learning link list",
+ "hardware": "AGENTS.md · 4.7 KB",
+ "id": "200129712017",
+ "install": "",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Don't alter unrelated entries, add notes to green ratings, claim reproduction without a linked run report, or run a contributor's assessment for them during review.",
+ "name": "satellite-image-deep-learning/techniques",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 4838,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 10329,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/satellite-image-deep-learning/techniques",
+ "users": 1,
+ "what": "Requires README entries to follow set placement and format, with link verification, reproducibility ratings recorded in a CSV, and contributor assessment reports before PR review."
+}

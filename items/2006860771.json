@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Embedded C teams maintaining a USB stack across many microcontroller boards.",
+ "hardware": "CLAUDE.md · C · 4.6 KB",
+ "id": "2006860771",
+ "install": "",
+ "language": "C",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No dynamic allocation or tabs, no added static-analysis suppressions, defer interrupt work to tasks, and keep hardware rig config files out of automated fixes.",
+ "name": "hathach/tinyusb",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 4734,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 7348,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/hathach/tinyusb",
+ "users": 1,
+ "what": "Requires pre-commit with unit tests, full example builds for affected boards, code-size checks, and hardware test batteries for USB device controller driver changes."
+}

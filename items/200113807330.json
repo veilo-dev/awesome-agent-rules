@@ -1,0 +1,25 @@
+{
+ "cat": "architecture",
+ "for_who": "C#/.NET contributors and app builders working with the Terminal.Gui v2 library.",
+ "hardware": "CLAUDE.md + AGENTS.md · C# · 40.6 KB",
+ "id": "200113807330",
+ "install": "dotnet restore && dotnet build --no-restore",
+ "language": "C#",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No v1 APIs, limited `var` use, no parent/child terminology, no Console.WriteLine, no new tests in Legacy project, no incidental refactoring of fragile code.",
+ "name": "tui-cs/Terminal.Gui",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 41614,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 11347,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/tui-cs/Terminal.Gui",
+ "users": 2,
+ "what": "Maps Terminal.Gui's source and docs, sets C# style rules such as explicit types and guard clauses, and requires v2 APIs with xUnit v3 test commands."
+}

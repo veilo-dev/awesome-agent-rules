@@ -1,0 +1,28 @@
+{
+ "cat": "safety",
+ "for_who": "Agents and developers running workloads in local smolvm Linux virtual machines.",
+ "hardware": "AGENTS.md · Rust · 48.8 KB",
+ "id": "2001119210021",
+ "install": "",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Name machines by flag, not position; enable nested virtualisation only for trusted workloads; keep must-survive files in the workspace directory, not temporary ones.",
+ "name": "smol-machines/smolvm",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-24",
+ "rule_bytes": 49991,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 7480,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/smol-machines/smolvm",
+ "users": 1,
+ "what": "Documents smolvm CLI use for agents, including off-by-default networking, egress filtering, secret injection, SSH agent forwarding and state persistence in local virtual machines."
+}

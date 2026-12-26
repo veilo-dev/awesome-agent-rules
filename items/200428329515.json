@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Vue and Nuxt component library using Tailwind Variants",
+ "hardware": "AGENTS.md · TypeScript · 8.6 KB",
+ "id": "200428329515",
+ "install": "pnpm run typecheck",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No raw Tailwind palette colors or physical left/right utilities; only the two entry files resolve paths from module URLs; reviewers must not flag docs Soon badges.",
+ "name": "nuxt/ui",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 8808,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 7170,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/nuxt/ui",
+ "users": 1,
+ "what": "Maps component, theme, test and docs directories, sets Vue component and theming conventions, and requires build changes be checked against both Nuxt and Vue adapters."
+}

@@ -1,0 +1,28 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to Pyrefly, a Rust Python type checker and language server",
+ "hardware": "AGENTS.md · Rust · 14.4 KB",
+ "id": "200935685654",
+ "install": "./test.py --no-test --no-tensor-shapes --no-conformance --no-jsonschema --no-extension",
+ "language": "Rust",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No hand-editing conformance tests, glob or super imports (except inline tests), silent fallbacks for unreachable states, or cargo in Meta-internal checkouts.",
+ "name": "pyrefly-org/pyrefly",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 14736,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 7306,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/pyrefly-org/pyrefly",
+ "users": 1,
+ "what": "Maps Pyrefly's Rust directories across export, binding and solving phases, and sets import, visibility, testing and pre-commit lint rules."
+}

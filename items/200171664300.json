@@ -1,0 +1,28 @@
+{
+ "cat": "workflow",
+ "for_who": "Makepad Rust contributors coordinating several coding agents through devhub.",
+ "hardware": "AGENTS.md · Rust · 45.9 KB",
+ "id": "200171664300",
+ "install": "",
+ "language": "Rust",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No unapproved software installs or external downloads, no running pull request code, no new external dependencies, no polling, no plain git worktree creation for lanes.",
+ "name": "makepad/makepad",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 46995,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 7671,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/makepad/makepad",
+ "users": 1,
+ "what": "Sets a multi-agent delegation chain, devhub-managed lanes and landing, cleanup duties, install approval, and hand-porting of untrusted pull requests."
+}

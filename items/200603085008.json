@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "SvelteKit and TypeScript developers building LLM chat apps on OpenAI-compatible APIs",
+ "hardware": "CLAUDE.md · TypeScript · 5.1 KB",
+ "id": "200603085008",
+ "install": "npm run check && npm run lint && npm run test",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "ESLint rules disallow the any type and non-null assertions.",
+ "name": "huggingface/chat-ui",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 5206,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 11087,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/huggingface/chat-ui",
+ "users": 1,
+ "what": "Maps a SvelteKit chat app's directories, text generation flow and database collections, and sets type, lint, format and three-way test conventions."
+}

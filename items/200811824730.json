@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "Python developers building Windows game automation with PySide6 and screen recognition",
+ "hardware": "AGENTS.md · Python · 37.4 KB",
+ "id": "200811824730",
+ "install": "uv run --env-file .env pytest zzz-od-test/",
+ "language": "Python",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No unrequested commits, pushes or resets; no bulk staging, relative imports, shared packages importing game code, source-scanning tests, or whole-source lint runs.",
+ "name": "OneDragon-Anything/ZenlessZoneZero-OneDragon",
+ "platforms": [
+  "Windows"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 38345,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 8965,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/OneDragon-Anything/ZenlessZoneZero-OneDragon",
+ "users": 1,
+ "what": "Maps framework and game packages and sets rules for Operation nodes, screen profiles, coordinates, tests without side effects, and paired-repository pull requests."
+}

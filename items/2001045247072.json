@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Go Envoy LLM router with Python CLI and React dashboard",
+ "hardware": "AGENTS.md · Go · 4.7 KB",
+ "id": "2001045247072",
+ "install": "make harness-check",
+ "language": "Go",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No pushes to queued pull requests, no published credentials or private hostnames, no legacy config layouts in the runtime parser, no unrelated branch changes.",
+ "name": "vllm-project/semantic-router",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 4820,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 6894,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/vllm-project/semantic-router",
+ "users": 1,
+ "what": "Maps the router's directories and command placement, keeps configuration in one canonical layout, and sets make-based impact, check and verify gates."
+}

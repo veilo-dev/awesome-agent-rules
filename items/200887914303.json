@@ -1,0 +1,27 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors debugging or changing a Rust and Python PDF translation engine",
+ "hardware": "AGENTS.md · Rust · 10.3 KB",
+ "id": "200887914303",
+ "install": "uv run ruff check .",
+ "language": "Rust",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "Do not follow legacy Python modules, treat original glyph geometry as translated layout, drop PDF objects naively in the parser, or infer translation from capture filenames.",
+ "name": "funstory-ai/BabelDOC",
+ "platforms": [
+  "macOS",
+  "Windows"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 10500,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 10022,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/funstory-ai/BabelDOC",
+ "users": 1,
+ "what": "Maps the Rust core and Python callback shell of a PDF translation engine, covering pipeline order, legacy modules to ignore, verification traps and compatibility quirks."
+}

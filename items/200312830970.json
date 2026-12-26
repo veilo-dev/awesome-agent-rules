@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Java 21 Spring Boot and Vue 2 developers working on video surveillance signaling.",
+ "hardware": "AGENTS.md · Java · 3.3 KB",
+ "id": "200312830970",
+ "install": "mvn -q -DskipTests compile",
+ "language": "Java",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No string-built SQL, no new BYE bypasses, no sensitive data in logs or APIs, no committing build outputs or private application configs.",
+ "name": "648540858/wvp-GB28181-pro",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 3364,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 7489,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/648540858/wvp-GB28181-pro",
+ "users": 1,
+ "what": "Maps the GB28181/JT1078 backend modules, three-layer runtime state, SIP session cleanup path, MyBatis parameter binding, and JDK 21 build and test caveats."
+}

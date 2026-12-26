@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors using AI agents on Apache Cassandra's Java database codebase.",
+ "hardware": "AGENTS.md · Java · 4.3 KB",
+ "id": "200206424",
+ "install": ".build/check-code.sh -s",
+ "language": "Java",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No other build tools, dependency installs, full test runs, unrequested commits, secrets, or edits to generated or library files. Ask before changing CQL grammar.",
+ "name": "apache/cassandra",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 4438,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 10203,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/apache/cassandra",
+ "users": 1,
+ "what": "Requires Ant-only builds through helper scripts, targeted tests with regression coverage, and code checks, while protecting generated sources and managed dependencies."
+}

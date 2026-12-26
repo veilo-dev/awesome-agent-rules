@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "TypeScript NestJS developers extending a multi-engine WhatsApp HTTP API with two editions",
+ "hardware": "AGENTS.md · TypeScript · 6.4 KB",
+ "id": "200305646330",
+ "install": "",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No Plus references in Core; no object shorthand, awaits inside ternaries or nullish fallbacks, or decorative comment blocks; ask before adding MCP tools.",
+ "name": "devlikeapro/waha",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 6542,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 8157,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/devlikeapro/waha",
+ "users": 1,
+ "what": "Maps Core and Plus source boundaries, forbids Plus references in Core, and sets NestJS coding, DTO validation, MCP tool and commit prefix rules."
+}

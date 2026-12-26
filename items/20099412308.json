@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Java contributors to SeaTunnel connectors, transforms or the Zeta engine",
+ "hardware": "AGENTS.md · Java · 8.6 KB",
+ "id": "20099412308",
+ "install": "./mvnw -q -DskipTests verify",
+ "language": "Java",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No removing or renaming config options, breaking public APIs, wildcard imports, logging credentials, unnecessary dependencies, unrelated refactors, or duplicating existing pull requests.",
+ "name": "apache/seatunnel",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 8802,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 9900,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/apache/seatunnel",
+ "users": 1,
+ "what": "Requires Spotless formatting and a Maven verify before changes, IT updates where E2E tests exist, backward-compatible configs and APIs, and English and Chinese docs."
+}

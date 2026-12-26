@@ -1,0 +1,27 @@
+{
+ "cat": "architecture",
+ "for_who": "C# / .NET 10 WinUI 3 developers working on Windows desktop utility apps",
+ "hardware": "CLAUDE.md + AGENTS.md · C# · 12.9 KB",
+ "id": "2001248769131",
+ "install": "dotnet test TubaWinUi3.Tests/TubaWinUi3.Tests.csproj",
+ "language": "C#",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No committing build outputs, certificates or agent scratch folders; keep test parallelization off; edit only compiled WinUI pages, not root-level duplicates; avoid warning suppressions.",
+ "name": "luolangaga/tubatools",
+ "platforms": [
+  "Windows"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 13163,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 7158,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/luolangaga/tubatools",
+ "users": 2,
+ "what": "Maps a WinUI 3 toolbox app's projects and static services, with rules for adding built-in tools, localization, serialized xUnit tests and uncommitted files."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to a TypeScript pnpm and lerna monorepo of DI components",
+ "hardware": "AGENTS.md · TypeScript · 2.1 KB",
+ "id": "200140669486",
+ "install": "npm run test",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Avoid casually reverting lint-fix output; keep the managed OpenSpec block so it can be refreshed.",
+ "name": "midwayjs/midway",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 2107,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 7754,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/midwayjs/midway",
+ "users": 1,
+ "what": "Requires tests for new or changed components, mwts linting reruns after code edits, commented declarations, standard pull request titles, and beginner-first component docs."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Solidity teams using Foundry who want strict test layout and style rules",
+ "hardware": "AGENTS.md · Solidity · 8.7 KB",
+ "id": "200967181602",
+ "install": "make format",
+ "language": "Solidity",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "Tests must not depend on each other; errors belong in interfaces, not implementations; custom errors are preferred over require strings.",
+ "name": "QuipNetwork/ethereum-sdk",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 8894,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 11319,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/QuipNetwork/ethereum-sdk",
+ "users": 1,
+ "what": "Requires Foundry tests per public function, harnesses for internal functions, revert and edge-case coverage, plus Solidity layout, naming and ERC-7201 storage conventions."
+}

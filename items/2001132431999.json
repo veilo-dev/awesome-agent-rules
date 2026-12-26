@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "Python teams using uv where coding agents share one workspace.",
+ "hardware": "AGENTS.md · Python · 2.3 KB",
+ "id": "2001132431999",
+ "install": "",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No unapproved dependency changes, unrequested stash, worktree or branch operations, discarding others' work, or breaking hive exports outside major releases.",
+ "name": "aden-hive/hive",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 2388,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 11248,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/aden-hive/hive",
+ "users": 1,
+ "what": "Forbids unrequested stash, worktree or branch changes and unapproved dependency updates, requires uv for Python, and protects the hive package's public exports."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors using AI assistants to prepare Numba Python pull requests.",
+ "hardware": "AGENTS.md · Python · 1.8 KB",
+ "id": "2003659275",
+ "install": "",
+ "language": "Python",
+ "license": "BSD-2-Clause",
+ "license_kind": "permissive",
+ "limits": "No pull request without a maintainer-approved issue; do not ignore the PR template; avoid deprecated nopython decorator forms and unnecessary comments.",
+ "name": "numba/numba",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 1843,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 11251,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/numba/numba",
+ "users": 1,
+ "what": "Requires AI-use attribution, an approved issue and the PR template for pull requests, concise output with minimal comments, and plain @jit decorators."
+}

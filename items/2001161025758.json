@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "TypeScript developers and agents working on a local AI trading workspace.",
+ "hardware": "AGENTS.md · TypeScript · 3.3 KB",
+ "id": "2001161025758",
+ "install": "pnpm test:changed",
+ "language": "TypeScript",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No in-process model loop, no secrets in tracked files or logs, no force pushes or deletion of dev or master, no unrequested architecture docs.",
+ "name": "TraderAlice/OpenAlice",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 3361,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 7596,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/TraderAlice/OpenAlice",
+ "users": 1,
+ "what": "Sets boundaries between Alice and the UTA trading process, project state isolation, PR delivery to dev, and test and typecheck gates."
+}

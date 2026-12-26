@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Python contributors working on SQL parsers, transpilers or SQLGlot dialects.",
+ "hardware": "AGENTS.md · Python · 17.5 KB",
+ "id": "200347277349",
+ "install": "make check",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Only maintainers open pull requests. No license file changes, no suggesting Pratt parsing; avoid typing.Protocol, f-string SQL building and transpile-time NULL checks.",
+ "name": "tobymao/sqlglot",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 17892,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 9900,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/tobymao/sqlglot",
+ "users": 1,
+ "what": "Maps SQLGlot's tokenizer, parser, generator, dialect and optimizer layers, and sets coding patterns for generator methods, expression builders, type checks and dialect tests."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "PHP/Symfony developers contributing to the Sylius e-commerce framework",
+ "hardware": "AGENTS.md · PHP · 6.5 KB",
+ "id": "2002717549",
+ "install": "",
+ "language": "PHP",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No breaking interface signatures without deprecation, no deprecated features, no hardcoded template text, no plain CSS files; Components must not depend on Symfony.",
+ "name": "Sylius/Sylius",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 6613,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 8587,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/Sylius/Sylius",
+ "users": 1,
+ "what": "Maps Sylius bundle, component and test locations, requires paired MySQL and PostgreSQL migrations, and keeps interface changes backward compatible."
+}

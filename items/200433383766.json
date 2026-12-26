@@ -1,0 +1,26 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors using AI agents on Nextcloud All-in-One's PHP interface and containers.",
+ "hardware": "AGENTS.md · PHP · 9.8 KB",
+ "id": "200433383766",
+ "install": "",
+ "language": "PHP",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "Agents must not add DCO sign-offs, post unprompted, file vulnerability reports publicly, fully automate beginner issues, or use web features lacking wide Baseline support.",
+ "name": "nextcloud/all-in-one",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 10062,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 10990,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/nextcloud/all-in-one",
+ "users": 1,
+ "what": "Requires Conventional Commits with AI-assistance trailers, AI disclosure in pull requests, unit tests for changed logic, live-instance validation and single-concern changes."
+}

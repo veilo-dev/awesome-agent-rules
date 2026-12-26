@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Python Poetry library maintainers handling Dependabot security fixes without over-constraining users.",
+ "hardware": "CLAUDE.md · Python · 2.1 KB",
+ "id": "200594609262",
+ "install": "make lint",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Do not raise version floors just to avoid a CVE, add environment markers for convenience, or install into system Python.",
+ "name": "guardrails-ai/guardrails",
+ "platforms": [],
+ "pushed": "2026-12-24",
+ "rule_bytes": 2181,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 7713,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/guardrails-ai/guardrails",
+ "users": 1,
+ "what": "Requires wide pyproject ranges with patched versions pinned in poetry.lock, and passing lint, type and test gates before dependency changes are done."
+}

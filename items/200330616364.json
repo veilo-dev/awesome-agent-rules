@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Go services exposing REST, gRPC and message-queue RPC from one use-case layer.",
+ "hardware": "CLAUDE.md · Go · 15.8 KB",
+ "id": "200330616364",
+ "install": "make format && make linter-golangci && make test",
+ "language": "Go",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No outer-layer imports from inner layers, no hand edits to generated files, no package-level state, no ORM or concatenated SQL, no updating only one README.",
+ "name": "evrone/go-clean-template",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 16178,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 7740,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/evrone/go-clean-template",
+ "users": 1,
+ "what": "Maps Go clean-architecture layers, inward-only dependencies, a shared handler sequence across four transports, and Makefile-only format, lint and test gates."
+}

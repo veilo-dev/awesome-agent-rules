@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Icon library monorepos using Turborepo, with contributors adding or reviewing icons",
+ "hardware": "AGENTS.md · TypeScript · 0.9 KB",
+ "id": "20020893207",
+ "install": "npx turbo run build",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Do not load the icon review skill for unrelated changes that only touch shared build or release infrastructure.",
+ "name": "primer/octicons",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 965,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 8804,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/primer/octicons",
+ "users": 1,
+ "what": "Requires running tasks through Turborepo from the root and following a checklist and review skill when adding, updating or renaming Octicons."
+}

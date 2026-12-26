@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to a PHP 8 device-detection library with benchmark tracking",
+ "hardware": "CLAUDE.md · PHP · 3.0 KB",
+ "id": "2005627682",
+ "install": "vendor/bin/phpunit -v -c tests/phpunit.xml",
+ "language": "PHP",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Do not edit earlier sections of PERFORMANCE.md; rebase onto 4.x rather than main or master.",
+ "name": "serbanghita/Mobile-Detect",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 3084,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 10684,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/serbanghita/Mobile-Detect",
+ "users": 1,
+ "what": "Requires PHPUnit, PHPCS, PHPStan and PHPBench commands, rebasing onto the 4.x branch, version bumps on tags, and dated performance log entries."
+}

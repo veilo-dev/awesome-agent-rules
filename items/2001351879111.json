@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Python contributors and coding agents working on Reef packages and recipes",
+ "hardware": "AGENTS.md · Python · 0.9 KB",
+ "id": "2001351879111",
+ "install": "python -m mypy",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No new suppressions or raised baselines to pass checks. AI assistance must be disclosed on issues and pull requests.",
+ "name": "Human-Agent-Society/reef",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 951,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 7624,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/Human-Agent-Society/reef",
+ "users": 1,
+ "what": "Requires pre-commit, mypy and pytest on contributing and changed suites in the repo's virtualenv, and reporting any checks skipped."
+}

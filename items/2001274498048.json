@@ -1,0 +1,28 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors and coding agents working on a strict TypeScript ESM multi-agent runtime.",
+ "hardware": "AGENTS.md · TypeScript · 12.8 KB",
+ "id": "2001274498048",
+ "install": "npm run typecheck",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No committed secrets, personal data or local paths; no pnpm; no persona template edits; no co-author trailers; never replace the session stream function.",
+ "name": "spinabot/brigade",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 13148,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 11392,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/spinabot/brigade",
+ "users": 1,
+ "what": "Maps the gateway, agent runtime and dual storage backends, and sets rules for ESM imports, owner-only tool gating, memory origin isolation and pre-PR checks."
+}

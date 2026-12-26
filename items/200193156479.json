@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to the ArkType TypeScript validation monorepo using pnpm.",
+ "hardware": "AGENTS.md · TypeScript · 8.5 KB",
+ "id": "200193156479",
+ "install": "pnpm prChecks",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No semicolons or trailing commas; don't state benchmark claims outside the claims file; don't edit the generated migration reference; regex patterns must be anchored.",
+ "name": "arktypeio/arktype",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 8751,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 7953,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/arktypeio/arktype",
+ "users": 1,
+ "what": "Requires prChecks before pull requests, sharded @ark/aot tests run separately, lockstep version bumps, and set formatting and keyword-authoring conventions."
+}

@@ -1,0 +1,28 @@
+{
+ "cat": "safety",
+ "for_who": "C library maintainers limiting LLM edits to tests and tooling",
+ "hardware": "AGENTS.md · C · 1.8 KB",
+ "id": "20097212490",
+ "install": "",
+ "language": "C",
+ "license": "Zlib",
+ "license_kind": "permissive",
+ "limits": "No generated headers, shaders or docs; no self-applied review fixes; no unprompted git add, commit or push; never permanently disable warnings.",
+ "name": "floooh/sokol",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 1833,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 10538,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/floooh/sokol",
+ "users": 1,
+ "what": "Forbids LLM-written changes to headers, shaders and human-facing docs, allows them for tests and binding scripts, and sets per-host test scripts."
+}

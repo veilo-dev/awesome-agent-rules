@@ -1,0 +1,28 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors and agents on a native Go clipboard app for desktop platforms",
+ "hardware": "AGENTS.md · Go · 39.6 KB",
+ "id": "200808503417",
+ "install": "go vet ./... && go test ./...",
+ "language": "Go",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No unasked commits or pushes, direct work on master, unrequested tags or releases, WebView UI, clipboard contents or secrets in logs, or new legacy compatibility code.",
+ "name": "ayangweb/EcoPaste",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 40583,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 7782,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/ayangweb/EcoPaste",
+ "users": 1,
+ "what": "Requires explicit user authorization before commits or pushes, Conventional Commits, templated pull requests, attributed bilingual changelogs, and one-way Go package dependencies."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "C# Blazor component library contributors working on MudBlazor or similar codebases",
+ "hardware": "AGENTS.md · C# · 41.2 KB",
+ "id": "200288428676",
+ "install": "dotnet build src/MudBlazor/MudBlazor.csproj -f net11.0 -p:SkipBunCompile=true",
+ "language": "C#",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No new heavy dependencies without approval, editing generated docs tests, overwriting component parameters, hard-coded colors, ignored warnings, or piped dotnet output.",
+ "name": "MudBlazor/MudBlazor",
+ "platforms": [],
+ "pushed": "2026-12-25",
+ "rule_bytes": 42163,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 10689,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/MudBlazor/MudBlazor",
+ "users": 1,
+ "what": "Requires scoped, filtered dotnet test and build loops per change type, a final format pass, and Blazor component rules for parameter state, rendering, accessibility and docs."
+}

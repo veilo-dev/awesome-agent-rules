@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "Kotlin Android developers maintaining an app builder that generates APKs",
+ "hardware": "AGENTS.md · Kotlin · 45.7 KB",
+ "id": "2001104341840",
+ "install": "",
+ "language": "Kotlin",
+ "license": "Unlicense",
+ "license_kind": "permissive",
+ "limits": "No code comments, no string resources for user-visible text, no second shell template, no committed secrets or keystores, no commits outside local main.",
+ "name": "shiaho777/web-to-app",
+ "platforms": [
+  "Android"
+ ],
+ "pushed": "2026-12-25",
+ "rule_bytes": 46793,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 7662,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/shiaho777/web-to-app",
+ "users": 1,
+ "what": "Maps how host app code syncs into the APK shell template, requiring config changes to flow through export to runtime, with ten-language inline strings and delivery rules."
+}
