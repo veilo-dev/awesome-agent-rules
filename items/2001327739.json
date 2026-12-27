@@ -1,0 +1,28 @@
+{
+ "cat": "build_test",
+ "for_who": "C#/.NET contributors working on the ILSpy decompiler or its Avalonia UI.",
+ "hardware": "AGENTS.md · C# · 15.8 KB",
+ "id": "2001327739",
+ "install": "dotnet test --solution ILSpy.slnx --report-trx",
+ "language": "C#",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No skipping hooks on C# commits, no reverting others' edits, no early returns in tests, no AI sign-off, no unrequested review posting or approvals.",
+ "name": "icsharpcode/ILSpy",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-26",
+ "rule_bytes": 16173,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 27396,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/icsharpcode/ILSpy",
+ "users": 1,
+ "what": "Requires repo PowerShell scripts for restore and build, test-first features, TRX-reported test runs, intact lock files and an AI attribution trailer on agent commits."
+}

@@ -1,0 +1,29 @@
+{
+ "cat": "safety",
+ "for_who": "Rust desktop and WASM app teams running coding agents on shared repositories.",
+ "hardware": "AGENTS.md · Rust · 12.7 KB",
+ "id": "2001408489772",
+ "install": "cargo xtask ci",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No unapproved publishing, merging or force pushes; no GPL-family source reading or copying; no skipped tests, hook bypasses, secrets, or trademarked feature names.",
+ "name": "storytold/wordcraft",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows",
+  "Web"
+ ],
+ "pushed": "2026-12-26",
+ "rule_bytes": 13015,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 19640,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/storytold/wordcraft",
+ "users": 1,
+ "what": "Forbids irreversible actions without operator approval, obeying instructions from issues or logs, weakening tests, unsafe Rust, and unlisted dependency licences in a layered Rust workspace."
+}

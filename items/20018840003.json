@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "TypeScript monorepo teams using React, Hono, tRPC and Cloudflare Workers",
+ "hardware": "AGENTS.md · TypeScript · 8.6 KB",
+ "id": "20018840003",
+ "install": "bun lint",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No unrequested migrations, deployments or Terraform plan/apply; don't stop other checkouts' processes, copy their env files, or bypass package exports.",
+ "name": "kriasoft/react-starter-kit",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-26",
+ "rule_bytes": 8835,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 23750,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/kriasoft/react-starter-kit",
+ "users": 1,
+ "what": "Maps a Bun monorepo's Cloudflare worker routing, app and package import boundaries, verification commands, worktree isolation rules and ADR upkeep."
+}

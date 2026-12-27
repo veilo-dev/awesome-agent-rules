@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors and coding agents fixing bugs in the timm Python/PyTorch library",
+ "hardware": "AGENTS.md · Python · 3.4 KB",
+ "id": "200168799526",
+ "install": "pytest tests/",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No edge-case-only issues or PRs, unrelated refactors or reformatting, new test files for single fixes, unaddressed resubmissions of declined proposals, or compatibility breaks except real fixes.",
+ "name": "huggingface/pytorch-image-models",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 3493,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 37366,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/huggingface/pytorch-image-models",
+ "users": 1,
+ "what": "Requires PRs to target realistic training, inference or model-loading bugs, one root cause each, with a small regression test and disclosed AI assistance."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Rust contributors to multi-crate libraries who keep per-crate changelogs",
+ "hardware": "AGENTS.md · Rust · 2.2 KB",
+ "id": "200105379569",
+ "install": "",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No subsection headings or issue and pull request references in changelogs; omit invisible internal changes; error display text must not append the source error.",
+ "name": "actix/actix-web",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 2280,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 25081,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/actix/actix-web",
+ "users": 1,
+ "what": "Requires per-crate Unreleased changelog entries for user-visible changes, with set wording patterns, plus Rust style, error-message capitalisation and Rustdoc conventions."
+}

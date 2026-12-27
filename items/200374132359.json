@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Laravel 12 / PHP 8.3 developers building or extending Krayin CRM modules.",
+ "hardware": "AGENTS.md · PHP · 3.1 KB",
+ "id": "200374132359",
+ "install": "php artisan test --compact",
+ "language": "PHP",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No core file edits unless explicitly required, no direct database edits, no invented PR numbers, no version bumps outside releases; keep backward compatibility.",
+ "name": "krayin/laravel-crm",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 3131,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 24417,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/krayin/laravel-crm",
+ "users": 1,
+ "what": "Requires extending Krayin CRM through packages under packages/Webkul/, with repository contracts, migration-only schema changes, CHANGELOG updates and Pest plus Pint checks."
+}

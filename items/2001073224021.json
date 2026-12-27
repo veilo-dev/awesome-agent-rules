@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors to a Bun/TypeScript agent-skill plugin shipped across several coding harnesses",
+ "hardware": "AGENTS.md · TypeScript · 39.2 KB",
+ "id": "2001073224021",
+ "install": "bun run typecheck",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No direct pushes to main, hand-bumped release versions, hand-written release entries, destructive commands, or unapproved new-skill PRs from non-maintainers.",
+ "name": "EveryInc/compound-engineering-plugin",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 40161,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 26550,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/EveryInc/compound-engineering-plugin",
+ "users": 1,
+ "what": "Requires pull requests to main, pre-publish test, typecheck and release validation, skill-authoring rules for skills/, and disclosure sections that never name a model."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors and coding agents working in a polyglot Python and TypeScript SDK monorepo.",
+ "hardware": "AGENTS.md · Python · 11.7 KB",
+ "id": "200656099147",
+ "install": "",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No committing secrets, skipping pre-commit hooks, npm or yarn in TypeScript, unapproved workflow edits, new core Python dependencies, or public API changes without docs.",
+ "name": "mem0ai/mem0",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 11997,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 70925,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/mem0ai/mem0",
+ "users": 1,
+ "what": "Requires an accepted linked issue, signed CLA, AI-use disclosure and Conventional Commits for pull requests, and maps each monorepo package to its own toolchain."
+}

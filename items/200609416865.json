@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "TypeScript, React and Tauri developers shipping browser extension plus desktop translator builds",
+ "hardware": "AGENTS.md · TypeScript · 2.9 KB",
+ "id": "200609416865",
+ "install": "pnpm test",
+ "language": "TypeScript",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "Never commit API keys or user artifacts; keep secrets out of diffs; reuse shared helpers rather than duplicating logic.",
+ "name": "nextai-translator/nextai-translator",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 2932,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 25139,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/nextai-translator/nextai-translator",
+ "users": 1,
+ "what": "Requires Vitest and Playwright runs before review, lint and Prettier compliance, and maps browser extension, Tauri renderer, shared and Rust backend directories."
+}

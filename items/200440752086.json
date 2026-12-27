@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Agents and contributors changing the Go backend, frontend or docs of coder/coder.",
+ "hardware": "AGENTS.md · Go · 10.3 KB",
+ "id": "200440752086",
+ "install": "",
+ "language": "Go",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No hook bypassing, unrequested force pushes, deployment-wide new resources, sleeps hiding test timing issues, test export shims, direct chatd architecture-document edits, or dash punctuation.",
+ "name": "coder/coder",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 10504,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 17716,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/coder/coder",
+ "users": 1,
+ "what": "Requires Git hooks, scoped commit titles, PR and test-audit skill checks, regenerated database code, organization-scoped resources and disciplined Go test packages."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors and coding agents working in the Prisma TypeScript pnpm monorepo",
+ "hardware": "AGENTS.md · TypeScript · 11.5 KB",
+ "id": "200192925833",
+ "install": "pnpm typecheck",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No framework domain changes, npm or npx, any types, bare casts, suppressed lints, single-package builds, Node version switching or target branching.",
+ "name": "prisma/orm",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 11749,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 47749,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/prisma/orm",
+ "users": 1,
+ "what": "Maps Prisma 8 package domains, layers and planes, forbids changing the framework domain, and requires strict TypeScript casting rules and pnpm build, test and layering checks."
+}

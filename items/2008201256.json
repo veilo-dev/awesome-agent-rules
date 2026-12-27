@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors and agent crews working on a Go WebSocket command-line tool.",
+ "hardware": "CLAUDE.md · Go · 11.9 KB",
+ "id": "2008201256",
+ "install": "go test -count=1 ./...",
+ "language": "Go",
+ "license": "BSD-2-Clause",
+ "license_kind": "permissive",
+ "limits": "Agents must not push to origin, use git stash, hardcode ports, commit machine identifiers, reopen settled design decisions, or delete the website CNAME.",
+ "name": "joewalnes/websocketd",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 12177,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 17462,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/joewalnes/websocketd",
+ "users": 1,
+ "what": "Requires test-first changes, uncached Go tests to avoid stale integration passes, a separate browser-test module run, and CHANGES updates for user-visible changes."
+}

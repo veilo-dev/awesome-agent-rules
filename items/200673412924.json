@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors using AI agents on ms-swift, a Python LLM training and inference framework.",
+ "hardware": "AGENTS.md · Python · 20.3 KB",
+ "id": "200673412924",
+ "install": "",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No agent-submitted PRs, trivial or duplicate PRs, silently ignored options, staging everything at once, unrequested commits or pushes, or editing policy files to bypass rules.",
+ "name": "modelscope/ms-swift",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 20830,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 16364,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/modelscope/ms-swift",
+ "users": 1,
+ "what": "Sets swift v5 layering and swift/twinkle boundaries, bans Ray calls in business code, and requires human-submitted PRs, pre-commit linting and staging of explicit paths."
+}

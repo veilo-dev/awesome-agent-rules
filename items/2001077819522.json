@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "TypeScript and Bun monorepo contributors building a Three.js-based 3D editor",
+ "hardware": "AGENTS.md · TypeScript · 2.9 KB",
+ "id": "2001077819522",
+ "install": "bun run ci",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No compatibility shims, dead code or speculative abstractions; no private-repo plan paths; ask before secrets, spending, sign-ins or destructive actions; keep branch protection.",
+ "name": "pascalorg/editor",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 2985,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 26833,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/pascalorg/editor",
+ "users": 1,
+ "what": "Maps package ownership for a 3D editor monorepo, keeping core free of runtime Three.js, the viewer editor-agnostic, and old scenes loadable."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Multi-agent teams using Gas Town and beads for coordination and issue tracking.",
+ "hardware": "AGENTS.md · Go · 5.8 KB",
+ "id": "2001117184424",
+ "install": "",
+ "language": "Go",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No markdown or built-in to-do lists, no memory files, no bare bv launch, no raw tmux messaging, and no stopping before changes are pushed.",
+ "name": "gastownhall/gastown",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 5978,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 19195,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/gastownhall/gastown",
+ "users": 1,
+ "what": "Requires tracking all tasks with the bd issue tracker, messaging agents through gt commands, and pushing to the remote before ending a session."
+}

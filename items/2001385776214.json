@@ -1,0 +1,26 @@
+{
+ "cat": "build_test",
+ "for_who": "Kotlin Android contributors and agents sharing build machines and test devices.",
+ "hardware": "AGENTS.md · Kotlin · 10.3 KB",
+ "id": "2001385776214",
+ "install": "./gradlew :app:lintVitalRelease",
+ "language": "Kotlin",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No bot co-author trailers, bypassing device reservations with raw adb, stopping others' Gradle daemons, clearing app data to update, or narrating comments.",
+ "name": "Droid-Deck/DroidDeck",
+ "platforms": [
+  "Android"
+ ],
+ "pushed": "2026-12-26",
+ "rule_bytes": 10573,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 25740,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/Droid-Deck/DroidDeck",
+ "users": 1,
+ "what": "Sets Gradle and Python test gates, a pre-PR check script, device reservation rules for shared Android hardware, and strict limits on code comments."
+}

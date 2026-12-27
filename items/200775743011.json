@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to the Valkey C server who need its build and test rules",
+ "hardware": "AGENTS.md · C · 3.5 KB",
+ "id": "200775743011",
+ "install": "make -C src test-unit",
+ "language": "C",
+ "license": "BSD-3-Clause",
+ "license_kind": "permissive",
+ "limits": "No pushes to the upstream repository or unstable branch, no unrelated refactors or committed runtime artifacts, no STL or modern C++ in tests, vendored deps only when required.",
+ "name": "valkey-io/valkey",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 3549,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 28154,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/valkey-io/valkey",
+ "users": 1,
+ "what": "Requires GoogleTest unit tests in C-like C++, non-flaky Tcl integration tests, clang-format-18 on touched sources, and pushing only to a user's fork."
+}

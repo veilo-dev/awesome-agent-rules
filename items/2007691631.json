@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors using AI agents to open pull requests on this Go project.",
+ "hardware": "AGENTS.md · Go · 0.5 KB",
+ "id": "2007691631",
+ "install": "",
+ "language": "Go",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Forbids co-author trailers for LLMs or AI agents; those trailers are reserved for human contributors.",
+ "name": "moby/moby",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 554,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 72475,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/moby/moby",
+ "users": 1,
+ "what": "Requires reading CONTRIBUTING.md before changes, filling in the pull request template, and naming the AI agent at the end of the PR body."
+}

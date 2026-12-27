@@ -1,0 +1,28 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors and coding agents on a multi-backend C++/Python inference engine.",
+ "hardware": "AGENTS.md · C++ · 10.1 KB",
+ "id": "2001385946301",
+ "install": "python tools/check",
+ "language": "C++",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No unrequested helper scripts or abstractions, editing unrelated engines, ggml or llama.cpp code, force pushes after review starts, or unproduced measurements.",
+ "name": "Niko1221/Strata",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-26",
+ "rule_bytes": 10329,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 68681,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/Niko1221/Strata",
+ "users": 1,
+ "what": "Requires area-tagged PR titles, scope-approved issues for large changes, one engine per PR, a full check before merge, and verifiable evidence for test claims."
+}

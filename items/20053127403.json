@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Java Maven contributors to Apollo's config, admin and portal services",
+ "hardware": "AGENTS.md · Java · 4.0 KB",
+ "id": "20053127403",
+ "install": "./mvnw test",
+ "language": "Java",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No direct commits to master or main, no committed secrets or environment credentials; avoid hand-written API contracts that bypass the OpenAPI spec.",
+ "name": "apolloconfig/apollo",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 4103,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 29837,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/apolloconfig/apollo",
+ "users": 1,
+ "what": "Requires feature branches, Conventional Commits, squashing, PR-linked CHANGES.md entries, Spotless formatting and spec-first OpenAPI changes in a multi-module Maven repository."
+}

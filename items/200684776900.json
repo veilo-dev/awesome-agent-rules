@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to the Bend language compiler, written in TypeScript with Lean proofs.",
+ "hardware": "AGENTS.md · TypeScript · 3.2 KB",
+ "id": "200684776900",
+ "install": "",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Do not edit the language core file bend2/bend.ts. Only Taelin may change the file allow list and token caps.",
+ "name": "bendlang/bend",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 3282,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 26473,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/bendlang/bend",
+ "users": 1,
+ "what": "Maps the Bend compiler's files, tests, benchmarks and gate scripts, forbids editing the human-written language core, and sets file token caps."
+}

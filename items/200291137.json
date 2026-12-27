@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors using coding agents on Oh My Zsh shell pull requests.",
+ "hardware": "AGENTS.md · Shell · 1.5 KB",
+ "id": "200291137",
+ "install": "",
+ "language": "Shell",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No invented test results, requests or demos; no duplicate pull requests; no unrelated file changes; no claiming testing or committing follow-up work for contributors.",
+ "name": "ohmyzsh/ohmyzsh",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 1504,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 191557,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/ohmyzsh/ohmyzsh",
+ "users": 1,
+ "what": "Requires duplicate searches, the PR template, the commit format, single-purpose diffs, honest test reporting and AI-assistance disclosure before opening pull requests."
+}

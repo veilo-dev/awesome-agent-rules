@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Maintainers of agent skill collections shipped as Claude Code plugins",
+ "hardware": "AGENTS.md · Shell · 4.1 KB",
+ "id": "2001148788086",
+ "install": "claude plugin validate . --strict",
+ "language": "Shell",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No em-dashes in repo prose; unpromoted skills stay out of the top-level README and plugin manifest, and get no docs page.",
+ "name": "mattpocock/skills",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 4206,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 356696,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/mattpocock/skills",
+ "users": 1,
+ "what": "Maps skill folders into promoted and unpromoted buckets, requiring README, plugin manifest and docs entries to stay in sync with promoted skills."
+}

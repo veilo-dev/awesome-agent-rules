@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to a Python, Next.js and Rust agent-memory monorepo.",
+ "hardware": "CLAUDE.md · Python · 26.1 KB",
+ "id": "2001086419061",
+ "install": "cd hindsight-api-slim && uv run pytest tests/",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No hand edits to generated docs or skills, no new GitHub labels, no Unreleased changelog entries, no cross-bank data leakage, no pushing with unresolved must-fix issues.",
+ "name": "hindsightai/hindsight",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 26772,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 76191,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/hindsightai/hindsight",
+ "users": 1,
+ "what": "Requires lint runs, code review before pushing, real-LLM judge tests for model behaviour, dual-dialect Alembic migrations, and tests plus CI jobs for new integrations."
+}

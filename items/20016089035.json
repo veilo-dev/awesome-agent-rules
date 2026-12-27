@@ -1,0 +1,29 @@
+{
+ "cat": "workflow",
+ "for_who": "WeKan maintainer and contributors using AI agents on this Meteor kanban app.",
+ "hardware": "CLAUDE.md + AGENTS.md · JavaScript · 152.3 KB",
+ "id": "20016089035",
+ "install": "",
+ "language": "JavaScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No AI pushes or remote writes; contributors never commit to main or edit changelogs; never translate placeholders, overwrite correct-language human translations, or add external translation services.",
+ "name": "wekan/wekan",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-26",
+ "rule_bytes": 155949,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 21201,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/wekan/wekan",
+ "users": 2,
+ "what": "Forbids AI pushes to any remote, sets maintainer-on-main versus contributor pull request flows, and defines AI attribution, issue-fixing and translation rules."
+}

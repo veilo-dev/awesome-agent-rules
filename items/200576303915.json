@@ -1,0 +1,27 @@
+{
+ "cat": "architecture",
+ "for_who": "Android root developers working across C kernel, Rust daemons and Kotlin app.",
+ "hardware": "AGENTS.md · Kotlin · 6.6 KB",
+ "id": "200576303915",
+ "install": "cargo ndk -t arm64-v8a clippy",
+ "language": "Kotlin",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "Do not skip failing checks or the Android-targeted cargo steps; do not build the Manager without the ksud library; only one metamodule may be active.",
+ "name": "tiann/KernelSU",
+ "platforms": [
+  "Linux",
+  "Android"
+ ],
+ "pushed": "2026-12-26",
+ "rule_bytes": 6718,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 22541,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/tiann/KernelSU",
+ "users": 1,
+ "what": "Maps KernelSU's kernel, Rust daemon and Manager app boundaries, requiring IOCTL changes to be mirrored across them, plus Rust checks and commit format."
+}

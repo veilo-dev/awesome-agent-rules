@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors and coding agents working in the Svelte compiler and runtime monorepo.",
+ "hardware": "AGENTS.md · JavaScript · 4.3 KB",
+ "id": "20074293321",
+ "install": "pnpm --filter svelte check",
+ "language": "JavaScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No PR without a full test run; no prettier; avoid root-level typecheck and listing all remotes or branches; keep test-plan checklists out of PR comments.",
+ "name": "sveltejs/svelte",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 4433,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 90329,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/sveltejs/svelte",
+ "users": 1,
+ "what": "Requires the full test suite before any PR, sets pnpm test, typecheck and lint commands, changeset files for user-facing changes, and Svelte test-sample conventions."
+}

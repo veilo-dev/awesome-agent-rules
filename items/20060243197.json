@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors using AI agents on Nextcloud Server's PHP core and bundled apps",
+ "hardware": "AGENTS.md · PHP · 10.1 KB",
+ "id": "20060243197",
+ "install": "",
+ "language": "PHP",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "Agents must not add sign-off tags, post unasked, file vulnerability issues publicly, fully automate beginner issues, or include unrelated changes.",
+ "name": "nextcloud/server",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 10322,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 38018,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/nextcloud/server",
+ "users": 1,
+ "what": "Requires Conventional Commits with an Assisted-by trailer, AI disclosure in pull requests, tests for changed logic, SPDX headers and focused single-concern changes."
+}

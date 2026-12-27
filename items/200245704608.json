@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Zod contributors and TypeScript library maintainers working on performance-sensitive validation code.",
+ "hardware": "AGENTS.md · TypeScript · 21.5 KB",
+ "id": "200245704608",
+ "install": "nub exec --node vitest run",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No version bumps or release triggers, log statements, JavaScript tests, or erasing contributor commits; ask before creating files.",
+ "name": "colinhacks/zod",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 22033,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 44680,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/colinhacks/zod",
+ "users": 1,
+ "what": "Forbids schema-type branching in shared code and requires source changes to be measured for runtime speed, memory and bundle size, with Nub-based test gates."
+}

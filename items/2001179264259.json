@@ -1,0 +1,25 @@
+{
+ "cat": "safety",
+ "for_who": "Contributors to a Bun/TypeScript toolkit of agent skills and command-line tools.",
+ "hardware": "CLAUDE.md + AGENTS.md · TypeScript · 4.6 KB",
+ "id": "2001179264259",
+ "install": "bun run typecheck",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No hand edits to generated skill files or release-written version and changelog files, no unfiltered test runs (they trigger paid evals), no weakening tests.",
+ "name": "garrytan/gstack",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 4703,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 145624,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/garrytan/gstack",
+ "users": 2,
+ "what": "Forbids altering files gstack didn't write, committing keys or personal data, and running fork code; requires template-based skill generation, typechecks and pre-push tests."
+}

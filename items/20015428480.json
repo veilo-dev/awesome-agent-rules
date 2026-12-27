@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to a Bootstrap 5 dashboard template using TypeScript, Sass and Astro",
+ "hardware": "AGENTS.md · Astro · 2.9 KB",
+ "id": "20015428480",
+ "install": "npm run lint",
+ "language": "Astro",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Edit sources rather than generated output, keep compiled distribution changes out of contributor PRs, and fail on serious or critical accessibility violations.",
+ "name": "ColorlibHQ/AdminLTE",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 2985,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 45717,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/ColorlibHQ/AdminLTE",
+ "users": 1,
+ "what": "Requires lint, Vitest and, for UI changes, accessibility and browser checks; maps TypeScript, Sass and Astro source directories and sets commit and PR conventions."
+}

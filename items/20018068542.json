@@ -1,0 +1,26 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to xterm.js core or addons working in TypeScript and Node.js",
+ "hardware": "AGENTS.md · TypeScript · 5.1 KB",
+ "id": "20018068542",
+ "install": "npm run build && npm run esbuild",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Do not filter integration tests with grep. Constructor-only options such as column and row counts cannot change after creation.",
+ "name": "xtermjs/xterm.js",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-26",
+ "rule_bytes": 5182,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 21457,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/xtermjs/xterm.js",
+ "users": 1,
+ "what": "Requires building before unit tests, sets Mocha, Playwright and lint commands, and maps browser, headless and shared terminal source directories."
+}

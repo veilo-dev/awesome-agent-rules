@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "Contributors and agents working on a Python 3.14 OSINT reconnaissance tool.",
+ "hardware": "AGENTS.md · Python · 4.1 KB",
+ "id": "2001212922",
+ "install": "uv run pytest tests/test_agent_guidance.py",
+ "language": "Python",
+ "license": "GPL-2.0",
+ "license_kind": "copyleft",
+ "limits": "No live recon without authorization; no secrets or real target data in artifacts; agents leave upstream master untouched; direct dev pushes need maintainer request.",
+ "name": "laramies/theHarvester",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 4159,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 18740,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/laramies/theHarvester",
+ "users": 1,
+ "what": "Forbids unauthorized live reconnaissance and committing credentials or real target data, targets pull requests at dev, and sets uv-based pytest verification steps."
+}

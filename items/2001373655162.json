@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "Python developers building LLM-driven browser agents with strict execution safeguards",
+ "hardware": "AGENTS.md · Python · 1.1 KB",
+ "id": "2001373655162",
+ "install": "uv run pytest",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No hardcoded field values, paid API calls in tests, or unrequested commits or pushes; keep credentials server-side and the env file ignored.",
+ "name": "browser-use/jev-ultrafast",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 1176,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 25115,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/browser-use/jev-ultrafast",
+ "users": 1,
+ "what": "Forbids site-specific plans, model-emitted selectors or code, and retried browser mutations; requires independent outcome verification and Ruff, pytest, Node syntax and build checks."
+}

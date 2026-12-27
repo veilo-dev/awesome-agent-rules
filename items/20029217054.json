@@ -1,0 +1,25 @@
+{
+ "cat": "workflow",
+ "for_who": "Go framework maintainers coordinating Claude Code and Codex agents with human-owned merges.",
+ "hardware": "CLAUDE.md + AGENTS.md · Go · 11.9 KB",
+ "id": "20029217054",
+ "install": "make test",
+ "language": "Go",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No pushing to the other agent's branch, working on master, publishing releases, exposing credentials, bypassing branch protections, merging unverified changes, or unrequested auto-merge.",
+ "name": "micro/go-micro",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 12155,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 23076,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/micro/go-micro",
+ "users": 2,
+ "what": "Sets branch prefixes, single-purpose pull requests, cross-review and build, test, lint and harness gates for Claude Code and Codex working on a Go framework."
+}

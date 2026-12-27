@@ -1,0 +1,28 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to Bash and QEMU VM tooling on Linux or macOS hosts",
+ "hardware": "AGENTS.md · Shell · 4.2 KB",
+ "id": "200247567645",
+ "install": "shellcheck quickemu quickget quickreport chunkcheck",
+ "language": "Shell",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "",
+ "name": "quickemu-project/quickemu",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-26",
+ "rule_bytes": 4260,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 16946,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/quickemu-project/quickemu",
+ "users": 1,
+ "what": "Requires ShellCheck and quickget URL checks before pull requests, Conventional Commits titles, per-script indentation, and specific functions when adding an operating system."
+}

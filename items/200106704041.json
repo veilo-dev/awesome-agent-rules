@@ -1,0 +1,27 @@
+{
+ "cat": "build_test",
+ "for_who": "Go contributors and coding agents changing a CLI live-reload tool",
+ "hardware": "AGENTS.md · Go · 9.0 KB",
+ "id": "200106704041",
+ "install": "make check && go test ./...",
+ "language": "Go",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No unrelated refactors, unrequested CLI flag or output changes, unjustified dependencies, external network use, or edits to vendored, third-party or generated files.",
+ "name": "air-verse/air",
+ "platforms": [
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-26",
+ "rule_bytes": 9262,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 24213,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/air-verse/air",
+ "users": 1,
+ "what": "Requires make check and go test for Go changes, maps the runner package, and requires all translated READMEs to be updated together with the English one."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors and agents working on the tRPC v11 TypeScript pnpm monorepo",
+ "hardware": "AGENTS.md · TypeScript · 3.5 KB",
+ "id": "200280557054",
+ "install": "pnpm typecheck-packages",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No behaviour-changing defaults in v11, no porting v11 changes to v12, no .cursor folder, no editing installed skills or hand-editing generated package skills.",
+ "name": "trpc/trpc",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 3607,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 41083,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/trpc/trpc",
+ "users": 1,
+ "what": "Requires regression tests named in bug-fix PRs, no behaviour-changing defaults in v11, required internal parameters, and short templated PR bodies with follow-up on CodeRabbit reviews."
+}

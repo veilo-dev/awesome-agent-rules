@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "C#/.NET WinUI 3 desktop developers handling COM interop and out-of-process WinRT",
+ "hardware": "AGENTS.md · C# · 22.4 KB",
+ "id": "200164140756",
+ "install": "msbuild -restore Files.slnx -p:Configuration=Debug -p:Platform=x64 -v:quiet -clp:ErrorsOnly",
+ "language": "C#",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No new DllImport or ComImport, no editing generated CsWin32 or ABI output, no parallel builds, no unrelated refactors or reverting user changes.",
+ "name": "files-community/Files",
+ "platforms": [
+  "Windows"
+ ],
+ "pushed": "2026-12-26",
+ "rule_bytes": 22965,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 47509,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/files-community/Files",
+ "users": 1,
+ "what": "Sets native interop, Native AOT and WinRT server-client boundary rules for a WinUI 3 file manager, with a source layout map and per-project MSBuild checks."
+}

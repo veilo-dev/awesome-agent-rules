@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors and coding agents preparing pull requests to the Prometheus Go codebase.",
+ "hardware": "AGENTS.md · Go · 6.5 KB",
+ "id": "2006838921",
+ "install": "make lint",
+ "language": "Go",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No unrelated changes in a PR or commit; avoid unnecessary exported API changes and lint suppressions; library-only problems are not labelled bug fixes.",
+ "name": "prometheus/prometheus",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 6669,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 68421,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/prometheus/prometheus",
+ "users": 1,
+ "what": "Requires area-prefixed PR titles, signed-off self-contained commits, release-note blocks, tests for bug fixes, and benchmarks for performance changes."
+}

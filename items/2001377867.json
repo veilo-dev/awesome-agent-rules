@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Python contributors to Locust's gevent-based load testing core or protocol clients",
+ "hardware": "AGENTS.md · Python · 5.6 KB",
+ "id": "2001377867",
+ "install": "uv run pytest locust/test",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Use gevent rather than asyncio, pytest rather than unittest, and import from Locust before other modules.",
+ "name": "locustio/locust",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 5765,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 28373,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/locustio/locust",
+ "users": 1,
+ "what": "Sets ruff, mypy and pytest checks via uv, maps the locust package layout, and requires Locust imports first for gevent monkey patching."
+}

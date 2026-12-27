@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to the XState TypeScript monorepo, including its Python and C# ports.",
+ "hardware": "AGENTS.md · TypeScript · 1.9 KB",
+ "id": "20042455934",
+ "install": "pnpm typecheck",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No changesets for the Python or C# packages, no implementation details in changeset text, and no assuming v5 patterns work in v6 alpha.",
+ "name": "statelyai/xstate",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 1930,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 30693,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/statelyai/xstate",
+ "users": 1,
+ "what": "Requires pnpm test, lint, format and typecheck checks, a changeset before pull requests, docs audits for behavior changes, and notes v6 alpha syntax differences."
+}

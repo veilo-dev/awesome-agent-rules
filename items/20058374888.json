@@ -1,0 +1,28 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors and agents working on the labelme Python desktop annotation app",
+ "hardware": "AGENTS.md · Python · 1.5 KB",
+ "id": "20058374888",
+ "install": "just test",
+ "language": "Python",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "Never hand-edit CHANGELOG.md. Incompatible AI Assist prompts must be rejected before model download or inference, leaving the model setting unchanged.",
+ "name": "wkentaro/labelme",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-26",
+ "rule_bytes": 1489,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 16383,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/wkentaro/labelme",
+ "users": 1,
+ "what": "Requires towncrier changelog fragments for user-facing changes, the full test suite before pull requests, and a set preference order for driving the GUI."
+}

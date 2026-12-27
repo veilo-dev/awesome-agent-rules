@@ -1,0 +1,31 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors and agents navigating the Dioxus cross-platform Rust UI framework codebase",
+ "hardware": "AGENTS.md · Rust · 3.8 KB",
+ "id": "200329782568",
+ "install": "",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "",
+ "name": "DioxusLabs/dioxus",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows",
+  "Web",
+  "iOS",
+  "Android"
+ ],
+ "pushed": "2026-12-26",
+ "rule_bytes": 3939,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 40252,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/DioxusLabs/dioxus",
+ "users": 1,
+ "what": "Maps the Dioxus Rust workspace packages and points agents to per-subsystem architecture notes for core, CLI, RSX, signals, fullstack, renderers and hot-reload."
+}

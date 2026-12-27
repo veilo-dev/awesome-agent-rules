@@ -1,0 +1,26 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors and agents changing a portable C++11 SIMD JSON library",
+ "hardware": "AGENTS.md · C++ · 9.0 KB",
+ "id": "200126412363",
+ "install": "ctest --test-dir build --output-on-failure",
+ "language": "C++",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No hand edits to generated single-header files, global ISA compiler flags, value_unsafe(), new dependencies, core-library printing or aborts, or unrelated refactoring.",
+ "name": "simdjson/simdjson",
+ "platforms": [
+  "Windows"
+ ],
+ "pushed": "2026-12-26",
+ "rule_bytes": 9243,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 24920,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/simdjson/simdjson",
+ "users": 1,
+ "what": "Requires CMake developer-mode tests, Debug development-check runs before pull requests, sanitizer and exceptions-off builds, and benchmark numbers for performance claims."
+}

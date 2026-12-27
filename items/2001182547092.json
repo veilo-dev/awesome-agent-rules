@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Rust repositories with Docker and Kubernetes checks where agents open pull requests",
+ "hardware": "AGENTS.md · Rust · 4.7 KB",
+ "id": "2001182547092",
+ "install": "cargo ci",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No force pushes, publishing packages or images, or tests that merely inspect code or config; ask before changing system packages, drivers, kernel settings or deployments.",
+ "name": "NVIDIA/NemoClaw",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 4783,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 23296,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/NVIDIA/NemoClaw",
+ "users": 1,
+ "what": "Requires test-first behavior changes, cargo ci checks before pushing, Conventional Commits pull request titles, and approval before shared or irreversible actions."
+}

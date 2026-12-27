@@ -1,0 +1,26 @@
+{
+ "cat": "workflow",
+ "for_who": "TypeScript desktop video app contributors handling commits, releases and feature announcements.",
+ "hardware": "AGENTS.md · TypeScript · 5.1 KB",
+ "id": "20072343657",
+ "install": "yarn build && yarn download-ffmpeg-linux-x64",
+ "language": "TypeScript",
+ "license": "GPL-2.0",
+ "license_kind": "copyleft",
+ "limits": "No store submissions, releases or announcements without approval of exact text; no old-FFmpeg compatibility code; never commit recorded clips or results; don't upload media yourself.",
+ "name": "mifi/lossless-cut",
+ "platforms": [
+  "Linux"
+ ],
+ "pushed": "2026-12-26",
+ "rule_bytes": 5256,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 47515,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/mifi/lossless-cut",
+ "users": 1,
+ "what": "Requires changelog lines on user-visible commits, feature-list updates in the same commit, bundled-FFmpeg-only support, and user approval before any publishing."
+}

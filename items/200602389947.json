@@ -1,0 +1,25 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to PyGWalker's Python and React/Vite codebase, especially notebook widget work.",
+ "hardware": "CLAUDE.md + AGENTS.md · Python · 12.6 KB",
+ "id": "200602389947",
+ "install": "",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No committing built frontend bundles, hand-editing generated protocol types, relying on dev flags for end users, or auto-retrying ambiguous AI request timeouts.",
+ "name": "Kanaries/pygwalker",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 12916,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 16016,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/Kanaries/pygwalker",
+ "users": 2,
+ "what": "Maps the Python package and React frontend halves, their bundles, transports and generated message protocol, plus live-reload dev mode, log files and check commands."
+}

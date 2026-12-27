@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors writing and illustrating Chinese technical articles in this VuePress docs repository.",
+ "hardware": "AGENTS.md · JavaScript · 5.9 KB",
+ "id": "200132464395",
+ "install": "",
+ "language": "JavaScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No uploads to the shared projects folder; repository SVGs stay off image hosts; keep local files if upload or verification fails.",
+ "name": "Snailclimb/JavaGuide",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 6089,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 159988,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/Snailclimb/JavaGuide",
+ "users": 1,
+ "what": "Sets documentation illustration rules: reuse and register images, default hand-drawn style, size exceptions, OSS upload paths, and link verification before deleting local originals."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to Apache Spark using coding agents on Scala, Java or Python changes.",
+ "hardware": "AGENTS.md · Scala · 6.9 KB",
+ "id": "20017165658",
+ "install": "",
+ "language": "Scala",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No weakening failing tests, hand-editing golden outputs, pushing to upstream, or unrequested force pushes or amends; external actions need user approval.",
+ "name": "apache/spark",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 7078,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 44847,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/apache/spark",
+ "users": 1,
+ "what": "Requires narrow SBT compile and test runs, config-pinned tests, regenerated SQL golden files, license headers, and user approval before pushes or PRs."
+}

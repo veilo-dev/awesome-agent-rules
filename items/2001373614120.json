@@ -1,0 +1,26 @@
+{
+ "cat": "build_test",
+ "for_who": "Swift macOS app contributors, and agents editing Compositor .comp image projects.",
+ "hardware": "AGENTS.md · Swift · 1.2 KB",
+ "id": "2001373614120",
+ "install": "xcodebuild -project Compositor.xcodeproj -scheme Compositor -destination 'platform=macOS' build",
+ "language": "Swift",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Saved-data changes must bump the format version in the docs and manifest; British spelling is not allowed in code, comments or UI.",
+ "name": "robbietilton/Compositor",
+ "platforms": [
+  "macOS"
+ ],
+ "pushed": "2026-12-26",
+ "rule_bytes": 1192,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 19407,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/robbietilton/Compositor",
+ "users": 1,
+ "what": "Sets Xcode build and CompositorTests commands, requires a format version bump when saved data changes, and asks for American spelling and matching code style."
+}

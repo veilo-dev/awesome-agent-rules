@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "TypeScript monorepo contributors building browser-based LLM agents and extensions",
+ "hardware": "AGENTS.md · TypeScript · 7.2 KB",
+ "id": "2001062458369",
+ "install": "npm run typecheck",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No redundant or implementation-mirroring tests; live API tests stay out of default test and CI runs; do not hide errors; code and comments in English.",
+ "name": "alibaba/page-agent",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-26",
+ "rule_bytes": 7327,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 29812,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/alibaba/page-agent",
+ "users": 1,
+ "what": "Maps an npm workspaces monorepo, sets import and dependency boundaries between core, LLM, UI and DOM controller packages, and defines Vitest testing conventions."
+}

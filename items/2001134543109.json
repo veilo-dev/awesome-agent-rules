@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a TypeScript CLI and library that installs agent skills",
+ "hardware": "AGENTS.md · TypeScript · 20.5 KB",
+ "id": "2001134543109",
+ "install": "pnpm type-check",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No unsigned commits, wildcard re-exports, prompting or exiting in API calls, renamed diagnostic codes, hardcoded agent IDs outside definitions, or import-time filesystem and environment reads.",
+ "name": "vercel-labs/skills",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 20958,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 44928,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/vercel-labs/skills",
+ "users": 1,
+ "what": "Maps the skills CLI source tree, keeps the public API snapshotted and agent logic confined to definition files, and sets testing and signed-commit rules."
+}

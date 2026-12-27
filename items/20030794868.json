@@ -1,0 +1,26 @@
+{
+ "cat": "build_test",
+ "for_who": "Plyr maintainers shipping security fixes, and Plyr users migrating to Video.js 10.",
+ "hardware": "AGENTS.md · JavaScript · 1.8 KB",
+ "id": "20030794868",
+ "install": "pnpm lint",
+ "language": "JavaScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Do not change the build target, CSS toolchain or pinned PostCSS versions. Do not start new projects with Plyr.",
+ "name": "sampotts/plyr",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-26",
+ "rule_bytes": 1891,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 29955,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/sampotts/plyr",
+ "users": 1,
+ "what": "Sets pnpm build, lint and typecheck commands, freezes build compatibility with 3.8.x CDN files, and steers agents toward Video.js 10 instead of deprecated Plyr."
+}

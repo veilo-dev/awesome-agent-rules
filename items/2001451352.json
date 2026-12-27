@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors and agents changing Mocha's Node runtime, CLI or browser bundle.",
+ "hardware": "AGENTS.md · JavaScript · 6.8 KB",
+ "id": "2001451352",
+ "install": "npm run test-smoke",
+ "language": "JavaScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No hand edits to generated bundles, no pnpm or yarn, no unrequested broad upgrades or weakened checks, no claiming unrun checks passed.",
+ "name": "mochajs/mocha",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 6942,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 22900,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/mochajs/mocha",
+ "users": 1,
+ "what": "Requires change-specific validation with npm scripts, a format, lint, test and typecheck full gate, and building the bundle before direct browser tests."
+}

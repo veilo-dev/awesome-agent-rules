@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors using coding agents on Zephyr RTOS C, Kconfig and devicetree code",
+ "hardware": "AGENTS.md · C · 15.5 KB",
+ "id": "20059771425",
+ "install": "./scripts/ci/check_compliance.py --parallel -c upstream/main..HEAD",
+ "language": "C",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Agents must not add sign-off or co-author lines, merge main into branches, stage everything at once, disclose unpublished vulnerabilities, or work around CI checks.",
+ "name": "zephyrproject-rtos/zephyr",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 15868,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 17420,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/zephyrproject-rtos/zephyr",
+ "users": 1,
+ "what": "Sets commit, sign-off and AI-attribution trailer rules, pull request and release-note process, compliance checks, twister testing and C coding conventions for Zephyr contributions."
+}

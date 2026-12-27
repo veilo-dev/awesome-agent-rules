@@ -1,0 +1,28 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to an Electron and Node.js developer proxy tool in a pnpm workspace",
+ "hardware": "AGENTS.md · Vue · 11.2 KB",
+ "id": "200299584778",
+ "install": "pnpm lint",
+ "language": "Vue",
+ "license": "MPL-2.0",
+ "license_kind": "copyleft",
+ "limits": "Use pnpm, not npm, for installs. Never stage secrets or build artifacts. AI commits only with explicit user authorization. Don't edit synced default config rules locally.",
+ "name": "docmirror/dev-sidecar",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-26",
+ "rule_bytes": 11517,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 25610,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/docmirror/dev-sidecar",
+ "users": 1,
+ "what": "Maps a pnpm monorepo's core, MITM proxy and Electron GUI packages, with submodule push order, human-signed commits, test upkeep and upstream-managed default config rules."
+}

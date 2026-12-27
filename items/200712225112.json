@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Python contributors to GPU physics simulation engines using Quadrants kernels and torch",
+ "hardware": "AGENTS.md · Python · 73.6 KB",
+ "id": "200712225112",
+ "install": "",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Bans getattr/hasattr, catch-all exceptions, code duplication, unnecessary casts, hiding invalid values, augmented assignment on kernel fields, and continuing when contribution guidelines are violated.",
+ "name": "Genesis-Embodied-AI/genesis-world",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 75401,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 30530,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/Genesis-Embodied-AI/genesis-world",
+ "users": 1,
+ "what": "Sets coding rules for the Genesis simulation engine: solver data ownership, Quadrants kernel conventions, tensor transfer helpers, and identical physics across backends."
+}

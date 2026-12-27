@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to a FastAPI, Next.js and SurrealDB AI research app",
+ "hardware": "AGENTS.md · TypeScript · 4.0 KB",
+ "id": "200876286167",
+ "install": "uv run pytest tests/",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No synchronous database access, committed secrets, duplicate changelog sections, assumptions of production-grade auth, or release and triage workflows without the maintainer profile.",
+ "name": "lfnovo/open-notebook",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 4121,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 43196,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/lfnovo/open-notebook",
+ "users": 1,
+ "what": "Requires ruff, mypy, pytest and frontend lint, coverage and build in CI, a fixed service startup order, async-only calls and changelog entries."
+}

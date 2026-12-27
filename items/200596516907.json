@@ -1,0 +1,28 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to a Python Flask/Celery backend with a React TypeScript frontend",
+ "hardware": "AGENTS.md · Python · 16.5 KB",
+ "id": "200596516907",
+ "install": "ruff check . && python -m pytest",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No hand-editing requirements files or generated docs; avoid setup scripts in feature work; no new global state library or unrequested broad UI refactors.",
+ "name": "arc53/DocsGPT",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-26",
+ "rule_bytes": 16866,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 18428,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/arc53/DocsGPT",
+ "users": 1,
+ "what": "Requires ruff and pytest for backend, lint, test and build for frontend, lockfile-exported requirements, and leaving generated docs files to post-merge workflows."
+}

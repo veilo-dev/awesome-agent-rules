@@ -1,0 +1,28 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a TypeScript React and React Native video conferencing app.",
+ "hardware": "CLAUDE.md · TypeScript · 14.7 KB",
+ "id": "20015225670",
+ "install": "npm run lint:ci && npm run tsc:ci",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Avoid the any type and index files; commits need scoped Conventional Commits; lint and type checks must show zero warnings; justify bundle-growing dependencies.",
+ "name": "jitsi/jitsi-meet",
+ "platforms": [
+  "Web",
+  "iOS",
+  "Android"
+ ],
+ "pushed": "2026-12-26",
+ "rule_bytes": 15086,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 30496,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/jitsi/jitsi-meet",
+ "users": 1,
+ "what": "Maps web and native platform file suffixes, Redux feature layout and bundle entries, and requires warning-free lint and TypeScript checks before commits."
+}

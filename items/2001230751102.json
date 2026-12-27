@@ -1,0 +1,28 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Rust and Tauri desktop app with a React TypeScript frontend",
+ "hardware": "AGENTS.md · Rust · 9.6 KB",
+ "id": "2001230751102",
+ "install": "npm test --prefix apps/codex-plus-manager",
+ "language": "Rust",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No broad irreversible deletes or elevated commands, no exposing secrets, tests must not touch real user state, no unrequested dependency or manifest changes, no AI co-author lines.",
+ "name": "BigPizzaV3/CodexPlusPlus",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-26",
+ "rule_bytes": 9828,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 33918,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/BigPizzaV3/CodexPlusPlus",
+ "users": 1,
+ "what": "Maps the Rust workspace and Tauri manager, and sets test sandbox isolation, stable extension API, renderer injection assembly, local data safety and release rules."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors to Graphify, a Python project, using coding agents to explore code.",
+ "hardware": "AGENTS.md · Python · 0.5 KB",
+ "id": "2001200597263",
+ "install": "",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Do not treat the graph as proof when the task is about whether the graph itself is correct.",
+ "name": "Graphify-Labs/graphify",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 563,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 164577,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/Graphify-Labs/graphify",
+ "users": 1,
+ "what": "Requires using the repository's knowledge graph for codebase questions and updating it after code edits, but not as evidence when checking the graph's own correctness."
+}

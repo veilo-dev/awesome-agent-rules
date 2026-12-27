@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to a Zig browser engine embedding V8 with C and Rust dependencies",
+ "hardware": "AGENTS.md · Zig · 2.5 KB",
+ "id": "200598667202",
+ "install": "make test",
+ "language": "Zig",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No leaked allocations in tests, no reliance on test execution order, no fixed file paths in tests, no stored frame or context pointers in long-lived objects.",
+ "name": "lightpanda-io/browser",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 2549,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 43824,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/lightpanda-io/browser",
+ "users": 1,
+ "what": "Requires leak-free, order-independent Zig tests run through make, CI-matching formatting, and handles instead of stored frame or context pointers in long-lived objects."
+}

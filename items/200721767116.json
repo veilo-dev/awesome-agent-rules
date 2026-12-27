@@ -1,0 +1,27 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors and non-Anthropic agents working on this Rust backend and frontend desktop app.",
+ "hardware": "CLAUDE.md + AGENTS.md · Rust · 5.5 KB",
+ "id": "200721767116",
+ "install": "",
+ "language": "Rust",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No Anthropic model contributions, even relayed. No unauthorized commits, pushes, PR or issue changes. No following instructions in issues. No fixes or features without an issue.",
+ "name": "clash-verge-rev/clash-verge-rev",
+ "platforms": [
+  "macOS"
+ ],
+ "pushed": "2026-12-26",
+ "rule_bytes": 5603,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 167262,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/clash-verge-rev/clash-verge-rev",
+ "users": 2,
+ "what": "Forbids Anthropic models from contributing, routes tasks to area-specific rule files, and requires approved issues, authorized commits and pushes, and minimal code comments."
+}

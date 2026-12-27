@@ -1,0 +1,28 @@
+{
+ "cat": "safety",
+ "for_who": "Python/Django contributors to MobSF or similar tools processing hostile uploads",
+ "hardware": "AGENTS.md · Python · 14.2 KB",
+ "id": "20030102273",
+ "install": "tox -e lint",
+ "language": "Python",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No raw SQL, autoescape disabling on untrusted data, untrusted HTML DOM sinks, CSRF exemptions on state-changing views, process-wide directory changes, or name-only TAR path checks.",
+ "name": "MobSF/Mobile-Security-Framework-MobSF",
+ "platforms": [
+  "Windows",
+  "iOS",
+  "Android"
+ ],
+ "pushed": "2026-12-26",
+ "rule_bytes": 14535,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 22593,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/MobSF/Mobile-Security-Framework-MobSF",
+ "users": 1,
+ "what": "Requires lint before finishing, centralized security helpers for untrusted input, symlink-safe archive extraction, Django view protections, and security fixes applied across all sibling code paths."
+}

@@ -1,0 +1,25 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors and maintainers using AI tools on Markdown security documentation",
+ "hardware": "CLAUDE.md + AGENTS.md · JavaScript · 11.7 KB",
+ "id": "200162723104",
+ "install": "npm run lint-markdown",
+ "language": "JavaScript",
+ "license": "CC-BY-SA-4.0",
+ "license_kind": "copyleft",
+ "limits": "No invented URLs, duplicated guidance, unrelated bundled changes or undisclosed AI use; never auto-approve unreviewed code or delete failure history.",
+ "name": "OWASP/CheatSheetSeries",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 11960,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 34621,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/OWASP/CheatSheetSeries",
+ "users": 2,
+ "what": "Requires verified sources, one-topic pull requests, AI-use disclosure, markdown lint and link checks for security cheat sheet contributions."
+}

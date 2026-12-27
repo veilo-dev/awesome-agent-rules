@@ -1,0 +1,26 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors and AI agents working on the Swift macOS Shadowsocks client rewrite.",
+ "hardware": "AGENTS.md · Swift · 2.8 KB",
+ "id": "20060844036",
+ "install": "",
+ "language": "Swift",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "Do not assume GitHub Issues, commit personal tracker settings, or cite personal tracker items in code, commits, pull requests or comments.",
+ "name": "shadowsocks/ShadowsocksX-NG",
+ "platforms": [
+  "macOS"
+ ],
+ "pushed": "2026-12-26",
+ "rule_bytes": 2860,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 32866,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/shadowsocks/ShadowsocksX-NG",
+ "users": 1,
+ "what": "Requires English Conventional Commits, contributor-local issue tracker setup, fixed triage labels, and documentation rules separating maintained glossary and ADRs from historical design notes."
+}

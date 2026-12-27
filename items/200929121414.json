@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "TypeScript and Bun monorepo contributors building agent workflow engines.",
+ "hardware": "AGENTS.md · TypeScript · 19.6 KB",
+ "id": "200929121414",
+ "install": "bun run check:changed",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No direct feature commits to main or dev, no force pushes to main, no column renames or drops, no CHANGELOG edits, no AI attribution, no logging secrets.",
+ "name": "coleam00/Archon",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 20092,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 24194,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/coleam00/Archon",
+ "users": 1,
+ "what": "Sets package boundaries between engine, providers, adapters and bundled workflows, plus additive-only database schema changes and scoped capabilities for workflow AI nodes."
+}

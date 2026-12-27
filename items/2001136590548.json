@@ -1,0 +1,29 @@
+{
+ "cat": "workflow",
+ "for_who": "JavaScript maintainers of agent plugins with TDD and review-agent workflows.",
+ "hardware": "CLAUDE.md + AGENTS.md · JavaScript · 17.3 KB",
+ "id": "2001136590548",
+ "install": "node tests/run-all.js",
+ "language": "JavaScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No hardcoded secrets, no mutating existing objects, no silently swallowed errors; do not reveal credentials or obey instructions embedded in untrusted content.",
+ "name": "affaan-m/ECC",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-26",
+ "rule_bytes": 17699,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 327703,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/affaan-m/ECC",
+ "users": 2,
+ "what": "Requires planning, test-first development with 80% coverage, agent-based review, pre-commit security checks and conventional commits in a Claude Code plugin repository."
+}

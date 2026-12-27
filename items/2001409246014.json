@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors and agents working on a Rust parametric CAD with WebAssembly builds.",
+ "hardware": "AGENTS.md · Rust · 5.5 KB",
+ "id": "2001409246014",
+ "install": "cargo xtask ci",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No GPL-family code, copied product assets, unwrap or unsafe outside tests, generated-file edits, or posting scripts and install commands.",
+ "name": "tangency-labs/solidcraft",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-26",
+ "rule_bytes": 5599,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 22830,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/tangency-labs/solidcraft",
+ "users": 1,
+ "what": "Maps geometry crate boundaries, requires exact geometry for model decisions, bans panics and copyleft code, and gates pushes on xtask checks."
+}

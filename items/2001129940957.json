@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to a Python, Rust and TypeScript context-compression library.",
+ "hardware": "AGENTS.md · Python · 3.4 KB",
+ "id": "2001129940957",
+ "install": "uv run ruff check .",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No hand edits to the changelog, no content in the unpublished wiki or Pages branch, no savings claims beyond the measured table.",
+ "name": "headroomlabs-ai/headroom",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 3494,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 82538,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/headroomlabs-ai/headroom",
+ "users": 1,
+ "what": "Requires Ruff, pytest and Rust prechecks, Conventional Commits, failing-first bug tests, proof of real behavior on external PRs, and synced version files."
+}

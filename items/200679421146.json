@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "AI agents and contributors working on the OpenTofu Go repository",
+ "hardware": "AGENTS.md · Go · 2.0 KB",
+ "id": "200679421146",
+ "install": "",
+ "language": "Go",
+ "license": "MPL-2.0",
+ "license_kind": "copyleft",
+ "limits": "No LLM-assisted code, docs or pull requests; no suggested fix snippets in issues. Violations disqualify contributions and may bring a ban.",
+ "name": "opentofu/opentofu",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 2037,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 31348,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/opentofu/opentofu",
+ "users": 1,
+ "what": "Forbids pull requests with LLM-generated or LLM-assisted content, directing LLM-discovered problems to issues that disclose the tool and contain no fix code."
+}

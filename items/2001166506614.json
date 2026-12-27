@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors maintaining an agent skill library with Python validators in CI.",
+ "hardware": "AGENTS.md · Python · 2.4 KB",
+ "id": "2001166506614",
+ "install": "python tools/validate-skill.py --all",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No nesting skills by domain, regex frontmatter parsers, hand edits to the generated index, placeholders, invented endpoints or CVEs, or guessed framework IDs.",
+ "name": "mukul975/Anthropic-Cybersecurity-Skills",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 2472,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 38098,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
+ "users": 1,
+ "what": "Requires five validation, indexing and lint scripts after any skill change, a flat skills directory layout, and a four-part description format."
+}

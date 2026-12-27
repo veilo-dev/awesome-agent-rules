@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "Contributors to a Rust CLI for Google Workspace APIs that AI agents invoke",
+ "hardware": "AGENTS.md · Rust · 11.7 KB",
+ "id": "2001171026502",
+ "install": "cargo clippy -- -D warnings",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No new generated API crates for standard Google services, no unencoded user input in URLs, no helpers that merely wrap one Discovery call, use pnpm over npm.",
+ "name": "googleworkspace/cli",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 11981,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 32916,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/googleworkspace/cli",
+ "users": 1,
+ "what": "Requires validating file paths, resource names and URL segments against adversarial agent input, plus clippy, test coverage and a changeset for every pull request."
+}

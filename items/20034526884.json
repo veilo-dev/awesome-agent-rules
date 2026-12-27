@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors and AI agents changing Ant Design's React and TypeScript component library",
+ "hardware": "AGENTS.md · TypeScript · 14.9 KB",
+ "id": "20034526884",
+ "install": "",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No relative imports in regular demos, no absolute or alias imports in tests, no single-entry changelog groups, and no unrelated commits when retargeting PRs.",
+ "name": "ant-design/ant-design",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 15220,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 100739,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/ant-design/ant-design",
+ "users": 1,
+ "what": "Sets PR titles, templates, target branches and changelog format, plus import path rules for demos and tests and API table conventions for docs."
+}

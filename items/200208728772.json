@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to the Milvus vector database working across Go, C++ and Rust.",
+ "hardware": "CLAUDE.md · Go · 12.3 KB",
+ "id": "200208728772",
+ "install": "go test -tags dynamic,test -gcflags=\"all=-N -l\" -count=1 ./internal/querycoordv2/...",
+ "language": "Go",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No hand-editing mocks or generated protobuf; no fmt.Errorf or other loggers instead of merr and mlog; no claiming unverified benefits.",
+ "name": "milvus-io/milvus",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 12618,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 46949,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/milvus-io/milvus",
+ "users": 1,
+ "what": "Maps coordinators, nodes and subsystem docs, and requires reading them, tracing failure modes end-to-end, and following merr error-classification rules before declaring work done."
+}

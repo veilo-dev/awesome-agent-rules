@@ -1,0 +1,30 @@
+{
+ "cat": "architecture",
+ "for_who": "Flutter and Riverpod contributors to a cross-platform client wrapping a Go core.",
+ "hardware": "AGENTS.md · Dart · 9.4 KB",
+ "id": "200643504282",
+ "install": "",
+ "language": "Dart",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No app-side workarounds for core bugs, hand-edited generated files, hardcoded UI text, one-sided renames of shared keys, or committed secrets and core libraries.",
+ "name": "hiddify/hiddify-app",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows",
+  "iOS",
+  "Android"
+ ],
+ "pushed": "2026-12-26",
+ "rule_bytes": 9628,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 35373,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/hiddify/hiddify-app",
+ "users": 1,
+ "what": "Maps the Flutter app's layers and its boundary with the Go core submodule, and sets code generation, testing, documentation and pull request rules."
+}

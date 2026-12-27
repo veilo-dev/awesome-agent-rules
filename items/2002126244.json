@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors working on Bootstrap's Sass, TypeScript components and Astro docs",
+ "hardware": "AGENTS.md · JavaScript · 7.9 KB",
+ "id": "2002126244",
+ "install": "npm test",
+ "language": "JavaScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No editing generated build output, no Sass @import, no Sass lighten or darken functions, no raw radius or transition properties, no replacing smart punctuation.",
+ "name": "twbs/bootstrap",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 8042,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 175662,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/twbs/bootstrap",
+ "users": 1,
+ "what": "Sets SCSS module, token and layer conventions, TypeScript component patterns, docs authoring rules, and lint and build checks for Bootstrap v6 alpha."
+}

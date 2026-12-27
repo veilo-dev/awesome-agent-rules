@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Rust deep learning framework with multiple CPU and GPU backends",
+ "hardware": "AGENTS.md · Rust · 10.2 KB",
+ "id": "200515368123",
+ "install": "cargo run-checks",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No unimplemented defaults on new backend trait methods, hardcoded dtypes, host syncs in forward passes, losses or metrics, or AI coauthor commit trailers.",
+ "name": "tracel-ai/burn",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 10421,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 16509,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/tracel-ai/burn",
+ "users": 1,
+ "what": "Maps Burn's crate layers from tensor API to backends, sets rules for adding operations and kernels, and requires repository validation checks and AI-use disclosure in PRs."
+}

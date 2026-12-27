@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to LazyVim's Neovim Lua configuration, plugin specs and extras.",
+ "hardware": "AGENTS.md · Lua · 2.5 KB",
+ "id": "200583706111",
+ "install": "./scripts/test --offline",
+ "language": "Lua",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No manual edits to the changelog or generated Vim help; no news entries for routine fixes; no translated README churn for unrelated changes.",
+ "name": "LazyVim/LazyVim",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 2599,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 28068,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/LazyVim/LazyVim",
+ "users": 1,
+ "what": "Requires stylua formatting and headless MiniTest runs, maps core Lua directories, and forbids hand-editing generated changelog and help files."
+}

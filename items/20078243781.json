@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "Angular, Electron and Capacitor teams building offline-first apps with operation-log sync",
+ "hardware": "AGENTS.md · TypeScript · 15.2 KB",
+ "id": "20078243781",
+ "install": "npm run typecheck",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No telemetry, new root dependencies, `any`, new NgModules, NgRx state mutation, logging user content, or unrequested edits to agent instruction files.",
+ "name": "super-productivity/super-productivity",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-26",
+ "rule_bytes": 15601,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 24906,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/super-productivity/super-productivity",
+ "users": 1,
+ "what": "Sets sync-correctness rules for NgRx effects, reducers and vector clocks, plus product principles, per-file lint checks and E2E reproduction requirements for sync fixes."
+}

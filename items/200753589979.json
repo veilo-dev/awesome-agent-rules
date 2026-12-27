@@ -1,0 +1,28 @@
+{
+ "cat": "workflow",
+ "for_who": "pnpm and Turborepo TypeScript monorepos with web, mobile, and extension clients",
+ "hardware": "AGENTS.md · TypeScript · 3.5 KB",
+ "id": "200753589979",
+ "install": "pnpm lint:fix",
+ "language": "TypeScript",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "Don't touch unrelated code or translations, break old-client compatibility, add non-English strings in feature PRs, or add weakly maintained dependencies.",
+ "name": "karakeep-app/karakeep",
+ "platforms": [
+  "Web",
+  "iOS",
+  "Android"
+ ],
+ "pushed": "2026-12-26",
+ "rule_bytes": 3615,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 31453,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/karakeep-app/karakeep",
+ "users": 1,
+ "what": "Requires small single-concern changes, backward-compatible APIs, runtime verification with light and dark screenshots, and turbo-filtered package checks."
+}

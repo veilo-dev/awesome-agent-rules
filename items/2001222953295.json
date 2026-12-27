@@ -1,0 +1,25 @@
+{
+ "cat": "build_test",
+ "for_who": "Maintainers of a FastAPI, Postgres and Next.js full-stack ontology project",
+ "hardware": "CLAUDE.md + AGENTS.md · Python · 9.6 KB",
+ "id": "2001222953295",
+ "install": "uv run ruff check auto_ontology/ && uv run ruff format --check auto_ontology/",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No hand edits to applied migrations, pip installs, manual dependency edits, Co-Authored-By trailers, or resetting or reusing the dev database volume for tests.",
+ "name": "NVIDIA/auto-ontology",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 9811,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 20916,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/NVIDIA/auto-ontology",
+ "users": 2,
+ "what": "Requires database-backed pytest runs, Ruff, frontend lint and build, regenerated OpenAPI specs, Alembic schema changes, signed-off commits and green CI on pull requests."
+}

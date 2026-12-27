@@ -1,0 +1,26 @@
+{
+ "cat": "workflow",
+ "for_who": "Indie game developers using Claude Code subagents with Godot, Unity, Unreal or web.",
+ "hardware": "CLAUDE.md · Shell · 3.3 KB",
+ "id": "2001155965274",
+ "install": "",
+ "language": "Shell",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No commits without user instruction; no writes without permission, barring listed exemptions; multi-file changes need full approval; skipped questions are not consent.",
+ "name": "Donchitos/Claude-Code-Game-Studios",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-26",
+ "rule_bytes": 3416,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 44281,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+ "users": 1,
+ "what": "Requires agents to follow a question, options, decision, draft, approval cycle, ask before writing files, and keep a session checkpoint file."
+}

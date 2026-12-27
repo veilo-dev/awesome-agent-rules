@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors and coding agents working on the fuel-core Rust workspace.",
+ "hardware": "AGENTS.md · Rust · 2.0 KB",
+ "id": "200290882787",
+ "install": "cargo +nightly-2025-09-28 fmt --all -- --check",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Forbids formatting with the stable toolchain pinned by the repository, since it ignores nightly-only options and can rewrite hundreds of files.",
+ "name": "FuelLabs/fuel-core",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 2071,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 56699,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/FuelLabs/fuel-core",
+ "users": 1,
+ "what": "Requires Rust changes to be formatted and checked with CI's pinned nightly rustfmt, and recommends Clippy with warnings treated as errors."
+}

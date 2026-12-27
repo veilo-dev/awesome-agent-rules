@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to Haystack's Python framework, especially those writing components or pipelines.",
+ "hardware": "AGENTS.md · Python · 8.8 KB",
+ "id": "200221654678",
+ "install": "hatch run test:unit",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No direct python or pip; never widen deserialization allowlists in library code; no unrelated refactors; community contributors keep only one open pull request.",
+ "name": "deepset-ai/haystack",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 9001,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 27323,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/deepset-ai/haystack",
+ "users": 1,
+ "what": "Sets Haystack's component API, serialization, typing and import rules, plus Hatch-based tests, type checks, release notes and pull request limits."
+}

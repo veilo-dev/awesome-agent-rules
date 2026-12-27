@@ -1,0 +1,25 @@
+{
+ "cat": "architecture",
+ "for_who": "Python FastAPI and Vue 3 developers working on a Playwright scraping monitor",
+ "hardware": "CLAUDE.md + AGENTS.md · Python · 6.0 KB",
+ "id": "2001020672081",
+ "install": "pytest",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Do not commit real credentials or cookie files; avoid cross-layer coupling; change the default web login password in production.",
+ "name": "Usagi-org/ai-goofish-monitor",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 6096,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 22860,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/Usagi-org/ai-goofish-monitor",
+ "users": 2,
+ "what": "Maps a FastAPI backend layered API, services, domain, infrastructure, plus Vue frontend, Playwright scraper, pytest commands and Conventional-style commit rules."
+}

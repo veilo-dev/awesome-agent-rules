@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "Contributors to a Node.js and React app that generates nginx configs.",
+ "hardware": "AGENTS.md · JavaScript · 6.8 KB",
+ "id": "200114938943",
+ "install": "cd backend && yarn test",
+ "language": "JavaScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No editing existing migrations, committing secrets, adding GitHub Actions workflows, bumping versions or unneeded dependencies, or adding OS or Python packages in the Dockerfile.",
+ "name": "NginxProxyManager/nginx-proxy-manager",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 6955,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 35100,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/NginxProxyManager/nginx-proxy-manager",
+ "users": 1,
+ "what": "Requires escaping user input in nginx templates and shell commands, append-only portable migrations, schema updates for API changes, and Biome lint before finishing."
+}

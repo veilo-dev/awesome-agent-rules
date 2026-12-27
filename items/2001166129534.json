@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors and agents working on a Rust sandbox runtime for AI agents",
+ "hardware": "AGENTS.md · Rust · 20.9 KB",
+ "id": "2001166129534",
+ "install": "",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No secrets in commits or logs, no AI attribution, no unconfirmed destructive operations, no direct crypto in application crates, no unrelated changes.",
+ "name": "ai-openshell/openshell",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 21413,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 22733,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/ai-openshell/openshell",
+ "users": 1,
+ "what": "Maps Rust crate responsibilities and sets rules for OCSF security logging, TCP socket setup, cryptography routing, pull request gating and signed Conventional Commits."
+}

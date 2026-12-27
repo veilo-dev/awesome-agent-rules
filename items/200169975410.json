@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors and coding agents extending Leon's TypeScript and Python AI assistant.",
+ "hardware": "AGENTS.md · TypeScript · 20.4 KB",
+ "id": "200169975410",
+ "install": "pnpm lint",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No npm, unrequested commits or changelog edits, hand-edited generated context files, or SDK, tool and skill tests without the owner's explicit request.",
+ "name": "leon-ai/leon",
+ "platforms": [
+  "Windows"
+ ],
+ "pushed": "2026-12-26",
+ "rule_bytes": 20915,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 17796,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/leon-ai/leon",
+ "users": 1,
+ "what": "Maps boundaries between Leon's server, tooling, tools, skills and bridge SDKs, and sets branch, testing, dependency cooldown, migration and release rules."
+}

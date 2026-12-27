@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors and forkers working on lazygit's Go terminal UI with coding agents.",
+ "hardware": "AGENTS.md · Go · 13.4 KB",
+ "id": "200134017286",
+ "install": "just lint",
+ "language": "Go",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No pull requests, no edits under docs/ or to non-English translations, no searches outside the repository, no runtime UI-thread detection in production code.",
+ "name": "jesseduffield/lazygit",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 13742,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 84669,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/jesseduffield/lazygit",
+ "users": 1,
+ "what": "Sets Go concurrency rules for UI-thread refreshes and mutexes, requires just-based generate, format, lint and race-test gates, and forbids agent pull requests."
+}

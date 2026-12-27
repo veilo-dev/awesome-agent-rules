@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors using AI agents on Bokeh's Python library and BokehJS code",
+ "hardware": "AGENTS.md · TypeScript · 5.8 KB",
+ "id": "2003834332",
+ "install": "pixi run test-codebase",
+ "language": "TypeScript",
+ "license": "BSD-3-Clause",
+ "license_kind": "permissive",
+ "limits": "No pushes to main or release branches, self-merging, hand-editing generated files, weakening tests or lint, or reopening changes as new pull requests.",
+ "name": "bokeh/bokeh",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 5955,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 20513,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/bokeh/bokeh",
+ "users": 1,
+ "what": "Requires a triaged issue before any pull request, mandatory AI-use disclosure, approval for dependency or public API changes, and pixi-run test gates."
+}

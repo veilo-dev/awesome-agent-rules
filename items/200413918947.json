@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors and coding agents preparing pull requests in the Turborepo repository.",
+ "hardware": "AGENTS.md · Rust · 2.2 KB",
+ "id": "200413918947",
+ "install": "",
+ "language": "Rust",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No skipping git hooks; no scopes in PR titles; titles' descriptions start uppercase. External contributors' agents are told to add a root file declaring unchecked work.",
+ "name": "vercel/turborepo",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 2304,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 31530,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/vercel/turborepo",
+ "users": 1,
+ "what": "Requires commit and push hooks to run, Conventional Commit PR titles without scopes, and reading the installed turbo package's docs before changing Turborepo configuration."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Agents contributing to the Wasmer Rust runtime and its WASIX layer",
+ "hardware": "AGENTS.md · Rust · 3.2 KB",
+ "id": "200152572186",
+ "install": "",
+ "language": "Rust",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Agents must not pose as human users, skip required docs' rules, or build new mechanisms without first agreeing the design.",
+ "name": "wasmerio/wasmer",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 3230,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 21329,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/wasmerio/wasmer",
+ "users": 1,
+ "what": "Requires reading contributing and build docs before editing, copying sibling code patterns, agreeing designs before new mechanisms, and disclosing agent-made commits."
+}

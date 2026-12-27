@@ -1,0 +1,28 @@
+{
+ "cat": "build_test",
+ "for_who": "Go contributors to Keploy's eBPF-based API record and replay testing CLI.",
+ "hardware": "AGENTS.md · Go · 23.1 KB",
+ "id": "200449649393",
+ "install": "go build -tags=viper_bind_struct -o keploy .",
+ "language": "Go",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No hand edits to generated eBPF Go files; no real traces, tokens, internal hostnames or production logs in PRs, issues, tests or fixtures.",
+ "name": "keploy/keploy",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-26",
+ "rule_bytes": 23624,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 20483,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/keploy/keploy",
+ "users": 1,
+ "what": "Requires a specific Go build tag, golangci-lint on changed lines, signed-off Conventional Commits, and record/replay compatibility with the last released binary in CI."
+}

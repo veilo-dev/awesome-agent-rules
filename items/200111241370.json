@@ -1,0 +1,28 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors and agents changing Capacitor's TypeScript, Swift, Objective-C or Java code.",
+ "hardware": "AGENTS.md · TypeScript · 21.2 KB",
+ "id": "200111241370",
+ "install": "npm test -w core",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No new dependencies without approval, no Kotlin, no hand-editing generated files, no unrequested Swift async/await or strict concurrency migration.",
+ "name": "ionic-team/capacitor",
+ "platforms": [
+  "Web",
+  "iOS",
+  "Android"
+ ],
+ "pushed": "2026-12-26",
+ "rule_bytes": 21732,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 17347,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/ionic-team/capacitor",
+ "users": 1,
+ "what": "Maps Capacitor's monorepo, bridge behaviour and built-in plugin touchpoints, with per-path verification commands, Swift 5 concurrency limits and branch targeting."
+}

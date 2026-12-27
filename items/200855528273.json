@@ -1,0 +1,26 @@
+{
+ "cat": "build_test",
+ "for_who": "Electron and React desktop app contributors in a pnpm repo using GitHub Actions",
+ "hardware": "AGENTS.md · JavaScript · 4.3 KB",
+ "id": "200855528273",
+ "install": "pnpm --filter @void/desktop build",
+ "language": "JavaScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No local end-to-end or speed tests, no formatters, no screen-specific styling, no UI changes while a file picker is open, no shared test scratch folders.",
+ "name": "voideditor/void",
+ "platforms": [
+  "macOS"
+ ],
+ "pushed": "2026-12-26",
+ "rule_bytes": 4386,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 28675,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/voideditor/void",
+ "users": 1,
+ "what": "Requires local build and type-aware lint, runs end-to-end and speed tests only in GitHub Actions, and requires UI work to follow the design guide."
+}

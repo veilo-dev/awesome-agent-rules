@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to rust-analyzer or similar Rust IDE workspaces using AI assistants",
+ "hardware": "CLAUDE.md · Rust · 3.4 KB",
+ "id": "200115039706",
+ "install": "cargo lint",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No AI-written maintainer replies, autonomous issues or PRs, or code for easy instructed issues; no hand-editing generated files; dependencies added only with strong justification.",
+ "name": "rust-lang/rust-analyzer",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 3503,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 17161,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/rust-lang/rust-analyzer",
+ "users": 1,
+ "what": "Requires crate-scoped tests and clippy, codegen via xtask instead of hand edits, panic-free IDE features, and human-led AI contributions."
+}

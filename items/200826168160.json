@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "Python contributors building document converters that process untrusted files",
+ "hardware": "AGENTS.md · Python · 5.7 KB",
+ "id": "200826168160",
+ "install": "make check",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Forbids trusting document-declared sizes, sending credentials to document-named hosts, shell-based external programs, unsafe option defaults, attribute probing and trivial tests.",
+ "name": "docling-project/docling",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 5819,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 72394,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/docling-project/docling",
+ "users": 1,
+ "what": "Requires hostile-input guards for document parsing, including size limits, safe XML and archive handling, opt-in external programs, and validation before finishing."
+}

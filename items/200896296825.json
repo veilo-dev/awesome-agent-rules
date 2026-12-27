@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors and agents working on a Python MCP framework with TypeScript port",
+ "hardware": "AGENTS.md · Python · 22.2 KB",
+ "id": "200896296825",
+ "install": "",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No unrequested releases, comments or pull requests; no merging draft or do-not-merge PRs; no manual labels, bare except, or editing auto-generated docs and schemas.",
+ "name": "PrefectHQ/fastmcp",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 22750,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 29107,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/PrefectHQ/fastmcp",
+ "users": 1,
+ "what": "Requires targeted tests and prek checks before commits, and sets pull request format, contributor co-author credit, review-bot handling and release rules."
+}

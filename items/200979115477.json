@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Python LangGraph backend and Next.js agent harness monorepo",
+ "hardware": "AGENTS.md · Python · 5.6 KB",
+ "id": "200979115477",
+ "install": "cd backend && make test && make test-blocking-io",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Do not commit the local config files, keep new extension packages out of the main repository, and keep the plugin list out of API-writable config.",
+ "name": "bytedance/deer-flow",
+ "platforms": [],
+ "pushed": "2026-12-26",
+ "rule_bytes": 5752,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 86756,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/bytedance/deer-flow",
+ "users": 1,
+ "what": "Maps DeerFlow's services, ports and directories, steers new features into separate extension packages, and requires tests, docs and matching version fields with changes."
+}

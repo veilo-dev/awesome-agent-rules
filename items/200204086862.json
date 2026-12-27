@@ -1,0 +1,26 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to a Python and React library with protobuf-linked backend and frontend.",
+ "hardware": "AGENTS.md · Python · 10.2 KB",
+ "id": "200204086862",
+ "install": "make check",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No hand-editing or hand-merging the uv lockfile, no direct pytest on E2E tests, and no version floors in root dev dependency groups.",
+ "name": "streamlit/streamlit",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-26",
+ "rule_bytes": 10459,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 46954,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/streamlit/streamlit",
+ "users": 1,
+ "what": "Requires make targets and uv run for Python work, make-based E2E runs, unit and E2E tests for features, and element logic kept out of shared code."
+}
