@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "TypeScript monorepo teams building a multi-company AI-agent control plane with Express and React",
+ "hardware": "AGENTS.md · TypeScript · 11.2 KB",
+ "id": "2001170821064",
+ "install": "pnpm verify",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No cloud-specific policy or hardcoded deployment defaults in Core, no committing generated indexes, no ad-hoc PR bodies, no working around recorded invariants.",
+ "name": "paperclipai/paperclip",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 11423,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 124093,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/paperclipai/paperclip",
+ "users": 1,
+ "what": "Maps the monorepo and requires company-scoped data, synchronized db/shared/server/ui contracts, plugin-based cloud features, and targeted verification before hand-off."
+}

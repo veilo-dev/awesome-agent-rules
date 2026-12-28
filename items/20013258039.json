@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors using coding agents on a Python and Cython async HTTP library.",
+ "hardware": "AGENTS.md · Python · 3.6 KB",
+ "id": "20013258039",
+ "install": "",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No LLM co-author trailers, no conventional commits, no marking pull requests ready or requesting reviewers, no comments restating code.",
+ "name": "aio-libs/aiohttp",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 3659,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 16666,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/aio-libs/aiohttp",
+ "users": 1,
+ "what": "Requires passing tests, draft pull requests with human review and agent disclosure, changelog fragments, and threat model updates when security-relevant behaviour changes."
+}

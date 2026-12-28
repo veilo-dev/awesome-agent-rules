@@ -1,0 +1,25 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors using coding agents on the Nx TypeScript monorepo.",
+ "hardware": "CLAUDE.md + AGENTS.md · TypeScript · 19.9 KB",
+ "id": "200100061716",
+ "install": "nx affected -t build,test,lint",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Do not edit files in generated directories or guess CLI flags. Fix failed pre-push checks by amending, not adding commits. PR template sections cannot be empty.",
+ "name": "nrwl/nx",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 20337,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 29534,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/nrwl/nx",
+ "users": 2,
+ "what": "Sets issue handling modes, a pre-push validation gate, affected-project testing, conventional commits with required scope, PR template use and documentation style checks."
+}

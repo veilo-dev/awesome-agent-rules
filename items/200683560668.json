@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "C# WPF desktop developers building game automation with MVVM on Windows",
+ "hardware": "AGENTS.md · C# · 4.7 KB",
+ "id": "200683560668",
+ "install": "dotnet msbuild BetterGenshinImpact.sln -restore -p:Configuration=Debug -nologo -tl:off -clp:ErrorsOnly",
+ "language": "C#",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No launching the main program to test, no new in-repo Assets directory, no new resx localisation, no arbitrary removal of comments.",
+ "name": "babalae/better-genshin-impact",
+ "platforms": [
+  "Windows"
+ ],
+ "pushed": "2026-12-27",
+ "rule_bytes": 4763,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 19149,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/babalae/better-genshin-impact",
+ "users": 1,
+ "what": "Requires layered MVVM boundaries in WPF code, explicit XAML binding modes, separate localisation paths for UI and game text, and a compile-only MSBuild check."
+}

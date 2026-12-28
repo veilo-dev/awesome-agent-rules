@@ -1,0 +1,25 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors and coding agents working on the Wails Go and TypeScript repository.",
+ "hardware": "CLAUDE.md + AGENTS.md · Go · 11.1 KB",
+ "id": "200161951219",
+ "install": "task v3:runtime:build:assets",
+ "language": "Go",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No pushing without explicit confirmation, no local issue lists, no recreating the removed v3 unreleased changelog, no assumed ports between v2 and v3.",
+ "name": "wailsapp/wails",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 11379,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 37418,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/wailsapp/wails",
+ "users": 2,
+ "what": "Sets Wails v2/v3 separation, release triage, GitHub-only issue tracking, a pre-commit CodeRabbit review, a fixed commit identity and confirmed-only pushes."
+}

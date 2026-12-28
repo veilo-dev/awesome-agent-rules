@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Python agent-framework contributors maintaining library code and runnable cookbook examples.",
+ "hardware": "CLAUDE.md · Python · 8.3 KB",
+ "id": "200488641606",
+ "install": "./scripts/validate.sh",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No agent creation in loops, no private spec references in code, no emojis in examples, no older OpenAI chat class or gpt-4o models in cookbooks.",
+ "name": "agno-agi/agno",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 8475,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 43616,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/agno-agi/agno",
+ "users": 1,
+ "what": "Requires format and validate scripts plus targeted tests before pushing, logged cookbook test results, sync and async public methods, and fixed PR title formats."
+}

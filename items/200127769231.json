@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors and reviewers adding TypeScript feed routes to RSSHub.",
+ "hardware": "AGENTS.md · TypeScript · 7.9 KB",
+ "id": "200127769231",
+ "install": "",
+ "language": "TypeScript",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No route tests, fake publish dates, pagination, custom query or filtering parameters, fixed browser delays, title trimming, or extra README and radar files.",
+ "name": "DIYgod/RSSHub",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 8054,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 47784,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/DIYgod/RSSHub",
+ "users": 1,
+ "what": "Sets review rules for RSSHub routes: metadata format, item fields, caching, API-first fetching, media enclosures, Playwright usage and no route test files."
+}

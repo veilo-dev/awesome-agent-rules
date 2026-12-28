@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Django and DRF contributors adding type hints gradually to legacy Python code",
+ "hardware": "AGENTS.md · Python · 1.0 KB",
+ "id": "20021484781",
+ "install": "",
+ "language": "Python",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "Leave unrelated legacy code alone, keep runtime behaviour and accepted inputs unchanged, and avoid speculative annotations, casts or suppressions used only to satisfy Pyright.",
+ "name": "jumpserver/jumpserver",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 1047,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 32189,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/jumpserver/jumpserver",
+ "users": 1,
+ "what": "Requires type annotations on new or changed Python functions under apps/, checked by a Pyright script comparing errors against the pull request base."
+}

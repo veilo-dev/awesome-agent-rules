@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to vLLM's Python, Rust and CUDA inference engine using coding agents.",
+ "hardware": "AGENTS.md · Python · 7.2 KB",
+ "id": "200599547518",
+ "install": "",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No agent-only, duplicate or trivial one-off PRs; no system Python or bare pip; keep uncommon features out of core files; no added GPU synchronization.",
+ "name": "vllm-project/vllm",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 7322,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 99518,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/vllm-project/vllm",
+ "users": 1,
+ "what": "Maps vLLM's critical core files, limits changes to them, forbids new CPU/GPU syncs on the steady-state path, and routes agents to area-specific guides."
+}

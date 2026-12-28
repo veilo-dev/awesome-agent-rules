@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a TypeScript and Flow editor library with React bindings.",
+ "hardware": "AGENTS.md · TypeScript · 9.7 KB",
+ "id": "200318341089",
+ "install": "pnpm run ci-check",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No renaming or removing public exports in place, no new legacy React plugins, never commit the error codes JSON, no private links in PRs.",
+ "name": "meta/lexical",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-27",
+ "rule_bytes": 9961,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 24118,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/meta/lexical",
+ "users": 1,
+ "what": "Requires opt-in new behavior, preserved public APIs and saved JSON formats, regression tests run before fixes, and places features in package-owned extensions."
+}

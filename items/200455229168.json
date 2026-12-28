@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "Contributors to a NestJS, SvelteKit and Flutter monorepo with generated API clients.",
+ "hardware": "AGENTS.md · TypeScript · 2.4 KB",
+ "id": "200455229168",
+ "install": "",
+ "language": "TypeScript",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No LLM-written code or PR text, no good-first-issue work, no generated-file or non-English locale edits, no code comments; some features accept bug fixes only.",
+ "name": "immich-app/immich",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 2450,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 123827,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/immich-app/immich",
+ "users": 1,
+ "what": "Forbids hand-editing generated clients, specs and queries, bans LLM-generated PRs and PR text, and requires running tasks through mise."
+}

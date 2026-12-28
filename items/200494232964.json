@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Developers writing CuTeDSL attention kernels for Hopper and Blackwell GPUs",
+ "hardware": "CLAUDE.md · Python · 9.8 KB",
+ "id": "200494232964",
+ "install": "ruff check flash_attn/cute/ --fix",
+ "language": "Python",
+ "license": "BSD-3-Clause",
+ "license_kind": "permissive",
+ "limits": "Read the debug methodology before proposing root causes for hidden GPU failures. Large kernel files are excluded from auto-formatting. Treat agent_space as disposable, not product code.",
+ "name": "Dao-AILab/flash-attention",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 10066,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 25475,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/Dao-AILab/flash-attention",
+ "users": 1,
+ "what": "Sets pytest commands, a two-pass compile-then-run GPU test flow, ruff linting, a kernel module map and a required protocol for debugging GPU failures."
+}

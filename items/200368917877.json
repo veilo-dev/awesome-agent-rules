@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors and agents working on the Qwik v2 TypeScript and Rust monorepo",
+ "hardware": "AGENTS.md · TypeScript · 14.7 KB",
+ "id": "200368917877",
+ "install": "pnpm tsc.check",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No v1 package imports outside compatibility code, no committed focused-only tests, no reverting unrelated work, no hydration wording for Qwik, no public security reports.",
+ "name": "QwikDev/qwik",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 15078,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 22088,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/QwikDev/qwik",
+ "users": 1,
+ "what": "Requires test-first changes, focused Vitest or Playwright runs, then type, API, build, unit and e2e checks before Qwik v2 pull requests."
+}

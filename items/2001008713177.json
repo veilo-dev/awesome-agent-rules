@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "TypeScript ESM monorepo contributors building a CLI agent with maintainer-gated core code",
+ "hardware": "AGENTS.md · TypeScript · 20.0 KB",
+ "id": "2001008713177",
+ "install": "npm run build && npm run typecheck",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No direct edits to the synced harness package, no speculative features or `any` types, no large external core refactors, no evidence screenshots committed to PR branches.",
+ "name": "QwenLM/qwen-code",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 20473,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 31556,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/QwenLM/qwen-code",
+ "users": 1,
+ "what": "Requires build, typecheck and per-package Vitest runs, caps test file growth, and gates external pull requests touching core modules behind maintainer review."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a layered TypeScript backend and JavaScript SDK deployed multi-region.",
+ "hardware": "AGENTS.md · TypeScript · 37.9 KB",
+ "id": "200766341786",
+ "install": "npm run check",
+ "language": "TypeScript",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No cross-layer access, edits to merged migrations, hand-edited generated types, ticket references in code, or unapproved SDK breaking changes.",
+ "name": "HeyPuter/puter",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 38780,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 44402,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/HeyPuter/puter",
+ "users": 1,
+ "what": "Maps backend layers and their import boundaries, store-owned queries, append-only migrations, puter.js compatibility and typing requirements, and test and benchmark gates."
+}

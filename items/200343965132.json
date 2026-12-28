@@ -1,0 +1,26 @@
+{
+ "cat": "safety",
+ "for_who": "Maintainers of Jupyter course repositories with auto-generated translations and a Vue quiz app",
+ "hardware": "AGENTS.md · Jupyter Notebook · 9.2 KB",
+ "id": "200343965132",
+ "install": "python .github/scripts/run_notebooks.py --check-only",
+ "language": "Jupyter Notebook",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No editing or reading translation folders, no committed secrets, no force pushes to main, and no quiz app tests or builds.",
+ "name": "microsoft/ML-For-Beginners",
+ "platforms": [
+  "Windows"
+ ],
+ "pushed": "2026-12-27",
+ "rule_bytes": 9450,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 92983,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/microsoft/ML-For-Beginners",
+ "users": 1,
+ "what": "Forbids touching auto-generated translation folders and sets notebook, Flask, ONNX, lint and link checks for an English-source machine learning course."
+}

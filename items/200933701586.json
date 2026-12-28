@@ -1,0 +1,25 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors adding self-contained Python LLM agent or RAG examples to this collection.",
+ "hardware": "CLAUDE.md + AGENTS.md · Python · 15.1 KB",
+ "id": "200933701586",
+ "install": "",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Never commit secrets or refer to the repository by the other similarly named project; submit only one project per pull request.",
+ "name": "Arindam200/awesome-ai-apps",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 15423,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 17337,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/Arindam200/awesome-ai-apps",
+ "users": 2,
+ "what": "Maps the category folders of a Python AI-app example collection, sets how each project is installed and run, and fixes the repository's correct identity."
+}

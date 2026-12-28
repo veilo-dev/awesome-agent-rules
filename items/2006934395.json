@@ -1,0 +1,28 @@
+{
+ "cat": "architecture",
+ "for_who": "C++ contributors and AI agents writing or reviewing RocksDB storage engine changes.",
+ "hardware": "CLAUDE.md · C++ · 38.8 KB",
+ "id": "2006934395",
+ "install": "",
+ "language": "C++",
+ "license": "GPL-2.0",
+ "license_kind": "copyleft",
+ "limits": "Avoid new defaulted parameters, C-style or static casts, plain auto declarations, silently ignored failures, automatic data loss, and costs for users with features disabled.",
+ "name": "meta/rocksdb",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-27",
+ "rule_bytes": 39779,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 32453,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/meta/rocksdb",
+ "users": 1,
+ "what": "Sets RocksDB review rules covering component layer contracts, file format versioning, compatibility, data integrity priority, hot-path performance and test coverage."
+}

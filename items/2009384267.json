@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to Electron's C++ and TypeScript code, patches, and Chromium or Node upgrades",
+ "hardware": "CLAUDE.md · C++ · 15.1 KB",
+ "id": "2009384267",
+ "install": "npm run lint",
+ "language": "C++",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Bans npx, bare pointers to garbage-collected objects in heap fields, and renaming TODO assignees; agents should not run start or test unless asked.",
+ "name": "electron/electron",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 15495,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 124604,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/electron/electron",
+ "users": 1,
+ "what": "Maps Electron's source layout and sets rules for upstream patches, cppgc memory management, release-note lines, backport labels, and e-command builds."
+}

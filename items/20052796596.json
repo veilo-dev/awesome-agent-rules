@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "NetBox contributors using AI agents on its Python and Django codebase",
+ "hardware": "AGENTS.md · Python · 19.9 KB",
+ "id": "20052796596",
+ "install": "ruff check",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No hand-written migrations, unjustified dependencies, reformatting existing files, committing local configuration, agent-opened issues, or pull requests failing contributor checks.",
+ "name": "netbox-community/netbox",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 20395,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 22194,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/netbox-community/netbox",
+ "users": 1,
+ "what": "Requires an open, assigned issue and a vouched author before pull requests, sets commit formats, and maps Django apps, tests and migration rules."
+}

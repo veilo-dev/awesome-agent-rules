@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors and AI agents working on Atuin's Rust CLI, daemon and sync server.",
+ "hardware": "AGENTS.md · Rust · 10.4 KB",
+ "id": "200301244405",
+ "install": "cargo clippy -- -D warnings",
+ "language": "Rust",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No edits to existing migrations (one sidecar exception), no client domain types in the common crate, no casual database calls in hot paths; unsafe code denied.",
+ "name": "atuinsh/atuin",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 10640,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 33097,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/atuinsh/atuin",
+ "users": 1,
+ "what": "Maps the Rust workspace crates and client crate placement, sets rstest and clippy gates, forbids editing existing migrations, and requires AI disclosure in pull requests."
+}

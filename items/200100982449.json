@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to Argo Workflows, a Go Kubernetes workflow engine with React UI",
+ "hardware": "AGENTS.md · Go · 7.0 KB",
+ "id": "200100982449",
+ "install": "make test",
+ "language": "Go",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No hand-editing generated code or manifests; executor never writes Workflow objects; use the repo's own logger, not logrus; document every environment variable.",
+ "name": "argoproj/argo-workflows",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 7171,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 17174,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/argoproj/argo-workflows",
+ "users": 1,
+ "what": "Maps controller, executor, server and shared-package boundaries, forbids hand-editing generated files, and sets codegen, lint and test gates."
+}

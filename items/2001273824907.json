@@ -1,0 +1,28 @@
+{
+ "cat": "architecture",
+ "for_who": "Bun TypeScript contributors and agents working on an LLM provider proxy",
+ "hardware": "AGENTS.md · TypeScript · 30.3 KB",
+ "id": "2001273824907",
+ "install": "bun run typecheck",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No Lab imports from core request files, no unreleased security notes in tracked folders, no agent actions using the user's identity, no committed PR screenshots.",
+ "name": "lidge-jun/opencodex",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-27",
+ "rule_bytes": 31029,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 19203,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/lidge-jun/opencodex",
+ "users": 1,
+ "what": "Maps the proxy's directories, bars core request files from importing the optional Lab subsystem, and sets test, file-size, security-note and pull request gates."
+}

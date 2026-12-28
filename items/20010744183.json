@@ -1,0 +1,25 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors to the Netdata Agent's C and Go code, especially collectors",
+ "hardware": "CLAUDE.md + AGENTS.md · Go · 7.9 KB",
+ "id": "20010744183",
+ "install": "",
+ "language": "Go",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No direct commits to master or committed secrets; pushes, history rewrites, file deletion, destructive restores and new worktrees need explicit approval.",
+ "name": "netdata/netdata",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 8075,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 82031,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/netdata/netdata",
+ "users": 2,
+ "what": "Requires root-cause analysis, planned work records for non-trivial changes, per-task branches off master, approval for destructive actions, and synchronized collector code, metadata, schema and docs."
+}

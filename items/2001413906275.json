@@ -1,0 +1,29 @@
+{
+ "cat": "safety",
+ "for_who": "Multi-platform Android, iOS, Web and Windows apps with site source plugins.",
+ "hardware": "AGENTS.md · TypeScript · 2.3 KB",
+ "id": "2001413906275",
+ "install": "",
+ "language": "TypeScript",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No weakening TLS, source isolation, redirect limits or cookie partitioning; no sensitive data in the repository; commits, tags, pushes and releases only within authorized scope.",
+ "name": "twobirdsfly/Hentai-Park",
+ "platforms": [
+  "Windows",
+  "Web",
+  "iOS",
+  "Android"
+ ],
+ "pushed": "2026-12-27",
+ "rule_bytes": 2372,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 25071,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/twobirdsfly/Hentai-Park",
+ "users": 1,
+ "what": "Forbids committing credentials, sessions, backups or raw logs, keeps site logic in source plugins, and requires preserving TLS checks, source isolation and user data during migrations."
+}

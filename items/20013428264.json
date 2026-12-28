@@ -1,0 +1,28 @@
+{
+ "cat": "architecture",
+ "for_who": "C#/.NET Avalonia desktop contributors keeping one codebase across Windows, Linux and macOS.",
+ "hardware": "AGENTS.md · C# · 12.2 KB",
+ "id": "20013428264",
+ "install": "",
+ "language": "C#",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No force pushes or history rewrites, no native or OS-specific code in shared projects, no CA1416 suppression, no real user data in upload tests.",
+ "name": "ShareX/ShareX",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-27",
+ "rule_bytes": 12544,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 42644,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/ShareX/ShareX",
+ "users": 1,
+ "what": "Maps which C# projects may hold operating system code, bans native calls, WinForms and GDI+ in shared code, and requires Release builds and tests before pushing."
+}

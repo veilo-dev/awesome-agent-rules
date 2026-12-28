@@ -1,0 +1,26 @@
+{
+ "cat": "workflow",
+ "for_who": "TypeScript agent platform contributors with Postgres, multiple deployment shapes and strict PR review",
+ "hardware": "AGENTS.md · TypeScript · 17.8 KB",
+ "id": "2001316527318",
+ "install": "npm run lint:ci",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No code comments, AI commit attribution, committed screenshots or secrets, merge-queue bypass, hand-edited generated schema, or changes to merged migrations.",
+ "name": "yc-software/qm",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-27",
+ "rule_bytes": 18237,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 16708,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/yc-software/qm",
+ "users": 1,
+ "what": "Requires per-directory index updates, parallel multi-lens PR reviews, merge-queue landing, human review of schema changes, and live QA for substantial behavior changes."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors and coding agents working on the Go-based TypeScript compiler and language server",
+ "hardware": "AGENTS.md · Go · 7.5 KB",
+ "id": "20020929025",
+ "install": "npx hereby test",
+ "language": "Go",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No suggesting tracker issues for users to pick, no unrequested dependency changes, no removing assertions or panics, no timeout wrappers, no change summaries in markdown files.",
+ "name": "microsoft/TypeScript",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 7641,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 112159,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/microsoft/TypeScript",
+ "users": 1,
+ "what": "Requires a minimal compiler test before each fix or feature, hereby build, test, lint and format tasks, baseline review, and a fixed PR description template."
+}

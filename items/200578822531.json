@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Flutter app backed by a Rust networking core.",
+ "hardware": "AGENTS.md · Dart · 12.7 KB",
+ "id": "200578822531",
+ "install": "",
+ "language": "Dart",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "AI contributions only for bug fixes, very small changes or proven experts; no isolate logic in task helpers; keep FOSS removal markers; avoid system Flutter.",
+ "name": "localsend/localsend",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 13042,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 106011,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/localsend/localsend",
+ "users": 1,
+ "what": "Maps a Flutter and Rust monorepo, setting dependency direction, isolate and server-event boundaries, peer fingerprint trust rules, and Dart and Rust check commands."
+}

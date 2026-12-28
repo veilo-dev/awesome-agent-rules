@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors and AI agents working on Tabler's SCSS framework and Astro sites",
+ "hardware": "AGENTS.md · TypeScript · 9.5 KB",
+ "id": "200119811010",
+ "install": "pnpm run check:agent-skills",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No hand-written changesets, secondary-colour buttons, bundled client scripts, hand-built page chrome, edits to generated public skills, or builds while dev servers run.",
+ "name": "tabler/tabler",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 9726,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 42307,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/tabler/tabler",
+ "users": 1,
+ "what": "Requires skill-generated changesets, routes new features to the next branch and fixes to dev, and maps a pnpm monorepo with component, class and script conventions."
+}

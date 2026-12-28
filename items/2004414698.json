@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors to a TypeScript web app with Vitest, Cypress and AWS workers",
+ "hardware": "AGENTS.md · TypeScript · 14.4 KB",
+ "id": "2004414698",
+ "install": "npm run ts-check",
+ "language": "TypeScript",
+ "license": "BSD-2-Clause",
+ "license_kind": "permissive",
+ "limits": "No skipping commit hooks, amending commits, force pushes, shared short links in commit messages, or frontend imports from backend code.",
+ "name": "compiler-explorer/compiler-explorer",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 14719,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 19238,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/compiler-explorer/compiler-explorer",
+ "users": 1,
+ "what": "Requires type check, lint and tests before committing, forbids hook bypasses and history rewrites, and bars frontend imports from backend code."
+}

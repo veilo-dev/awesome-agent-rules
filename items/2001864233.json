@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Developers changing ERPNext or similar Frappe-based ERP code in Python and JavaScript.",
+ "hardware": "AGENTS.md · Python · 5.1 KB",
+ "id": "2001864233",
+ "install": "",
+ "language": "Python",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No direct ledger row edits, monkey-patching Frappe, per-row queries, commits or rollbacks in tests, merging develop into PR branches, or new CRM/support features.",
+ "name": "frappe/erpnext",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 5216,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 42437,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/frappe/erpnext",
+ "users": 1,
+ "what": "Maps ERPNext modules, controller inheritance and ledger sources of truth, and requires server-side validation, permission checks, MariaDB-consistent queries and targeted tests."
+}

@@ -1,0 +1,31 @@
+{
+ "cat": "workflow",
+ "for_who": "TypeScript and Rust desktop, web and mobile app teams running autonomous coding agents",
+ "hardware": "CLAUDE.md + AGENTS.md · TypeScript · 50.4 KB",
+ "id": "2001158096951",
+ "install": "pnpm mobile:lint",
+ "language": "TypeScript",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No lowering code health thresholds, skipping push hooks without owner approval, force-pushing the native UI branch, leaving broken code on main, or touching user vault data.",
+ "name": "refactoringhq/tolaria",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Web",
+  "iOS",
+  "Android"
+ ],
+ "pushed": "2026-12-27",
+ "rule_bytes": 51593,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 20733,
+ "subs": 1,
+ "threads": 5,
+ "url": "https://github.com/refactoringhq/tolaria",
+ "users": 2,
+ "what": "Requires Linear-tracked tasks, proof before pushing directly to main, fully green CircleCI before review, TDD, CodeScene health ratchets and Codacy scans."
+}

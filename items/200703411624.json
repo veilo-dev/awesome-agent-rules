@@ -1,0 +1,23 @@
+{
+ "cat": "safety",
+ "for_who": "Agents or researchers who land on the retired Letta repository looking for current Letta.",
+ "hardware": "AGENTS.md · 3.2 KB",
+ "id": "200703411624",
+ "install": "",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No production, benchmarks, research, integrations or code copying from the archive; no patching it; no issues or pull requests here; historical inspection stays read-only.",
+ "name": "letta-ai/letta",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 3236,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 25816,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/letta-ai/letta",
+ "users": 1,
+ "what": "Forbids using or patching the retired V1 server code, packages or Docker image, and redirects all current work to the letta-code repository."
+}

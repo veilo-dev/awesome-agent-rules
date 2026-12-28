@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "Rust egui/wgpu desktop and WebAssembly app teams using coding agents on PRs",
+ "hardware": "AGENTS.md · Rust · 14.3 KB",
+ "id": "2001398080271",
+ "install": "",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No unsafe code, weakened or skipped tests, secrets in code or logs, copying other products, reading GPL-family source, or irreversible actions without operator approval.",
+ "name": "storytold/photocraft",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-27",
+ "rule_bytes": 14635,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 85817,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/storytold/photocraft",
+ "users": 1,
+ "what": "Maps layered Rust crates L0 to L6, routes every action through engine commands, and sets local check, clean-room, licence and pull request rules."
+}

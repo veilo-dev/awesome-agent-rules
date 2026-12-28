@@ -1,0 +1,26 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors to the p5.js JavaScript library who use AI coding assistants",
+ "hardware": "AGENTS.md · JavaScript · 21.8 KB",
+ "id": "2008424040",
+ "install": "",
+ "language": "JavaScript",
+ "license": "LGPL-2.1",
+ "license_kind": "copyleft",
+ "limits": "No fully AI-generated pull requests or code the contributor cannot explain; no code analysis, scripts or edits before a conversation; no suggesting assigned issues.",
+ "name": "processing/p5.js",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-27",
+ "rule_bytes": 22341,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 24600,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/processing/p5.js",
+ "users": 1,
+ "what": "Requires agents to talk with contributors before analysing or changing code, confirm issues are unassigned with an agreed approach, and point people to the community."
+}

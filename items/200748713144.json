@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Python and PyTorch robotics contributors using uv and optional extras",
+ "hardware": "AGENTS.md · Python · 6.0 KB",
+ "id": "200748713144",
+ "install": "",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No cross-package imports from another package's files or subpackages, with stated exceptions; do not call is_package_available for optional dependencies.",
+ "name": "huggingface/lerobot",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 6153,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 29660,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/huggingface/lerobot",
+ "users": 1,
+ "what": "Maps the src/lerobot package layout and sets cross-package import rules, optional-dependency guards, pytest marks for extras and GPU, and mypy and pre-commit checks."
+}

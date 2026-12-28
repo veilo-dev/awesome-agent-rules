@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors using AI agents to send changes to upstream llama.cpp (C++).",
+ "hardware": "AGENTS.md · C++ · 13.0 KB",
+ "id": "200612354784",
+ "install": "",
+ "language": "C++",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No Co-authored-by trailers, PR floods, unsolicited reviews, trivial one-off PRs, new CLI tools without maintainer discussion, or fully autonomous agent contributions.",
+ "name": "ggml-org/llama.cpp",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 13357,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 140499,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/ggml-org/llama.cpp",
+ "users": 1,
+ "what": "Requires user confirmation before commits, pushes and GitHub posts, duplicate-work checks before coding, self-review before pushing, and one logical change per pull request."
+}

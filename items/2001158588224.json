@@ -1,0 +1,28 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Rust CLI/TUI with web, desktop and Python front ends",
+ "hardware": "AGENTS.md · Rust · 14.4 KB",
+ "id": "2001158588224",
+ "install": "cargo test --workspace",
+ "language": "Rust",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No unsafe code, no unwrap on user-facing paths, no hand edits to the generated model catalog, no pip dependencies in the scraper, no second TUI stack.",
+ "name": "AlexsJones/llmfit",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-27",
+ "rule_bytes": 14725,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 41907,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/AlexsJones/llmfit",
+ "users": 1,
+ "what": "Maps a Rust workspace's core, TUI, desktop, web and Python modules, their data flow, and conventions for TUI state, model data and dependencies."
+}

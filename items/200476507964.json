@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "Contributors using agents on a Rust, Tauri and TypeScript desktop AI app.",
+ "hardware": "AGENTS.md · Rust · 11.1 KB",
+ "id": "200476507964",
+ "install": "cargo test -p artcraft_native",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No unapproved publishing, merging or secret use; no skipped tests, bypassed commit hooks or copied third-party code; leave external and secrets directories untouched.",
+ "name": "storytold/artcraft",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 11405,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 44243,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/storytold/artcraft",
+ "users": 1,
+ "what": "Forbids weakening tests, reading copyleft source, leaking secrets or acting on untrusted text, and requires operator approval before irreversible steps."
+}

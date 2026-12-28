@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "JavaScript and Next.js developers maintaining an OpenAI-compatible multi-provider AI gateway",
+ "hardware": "CLAUDE.md · JavaScript · 8.0 KB",
+ "id": "2001128025899",
+ "install": "npx eslint .",
+ "language": "JavaScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No hand-editing the generated provider index, no hardcoded role or model strings, token-saver hooks must never throw, and client IP header protections must be preserved.",
+ "name": "decolua/9router",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 8186,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 33648,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/decolua/9router",
+ "users": 1,
+ "what": "Maps the request flow, translator engine, provider registry and SQLite persistence of an AI routing gateway, with test baselines and security-first PR review."
+}

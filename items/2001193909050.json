@@ -1,0 +1,28 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors and coding agents working on a Rust terminal agent runtime",
+ "hardware": "AGENTS.md · Rust · 30.2 KB",
+ "id": "2001193909050",
+ "install": "just check",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No state mutation during render, no unwrap in production, no changes to published codecs, no agent merging of pull requests, no AI co-author lines.",
+ "name": "herdrdev/herdr",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-27",
+ "rule_bytes": 30942,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 56328,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/herdrdev/herdr",
+ "users": 1,
+ "what": "Sets boundaries between state, rendering, platform code and server/TUI client, freezes published wire codecs, and requires `just check` before maintainer commits."
+}

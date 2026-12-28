@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Open-source maintainers and contributors restricting AI-generated pull requests to a JavaScript project.",
+ "hardware": "AGENTS.md · JavaScript · 3.1 KB",
+ "id": "200382496361",
+ "install": "",
+ "language": "JavaScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No unreviewed or untested AI-generated pull requests, no AI replies to review comments; agents must revert out-of-scope changes and warn the user.",
+ "name": "louislam/uptime-kuma",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 3128,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 95889,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/louislam/uptime-kuma",
+ "users": 1,
+ "what": "Limits public code agents to tiny fixes, grammar and codebase explanations, requires contributors to review and test changes, and gates maintainer instructions on git identity."
+}

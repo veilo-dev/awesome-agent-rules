@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to an Electron, React and TypeScript npm workspaces monorepo",
+ "hardware": "AGENTS.md · TypeScript · 13.8 KB",
+ "id": "20056899284",
+ "install": "npm run type-check",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No unrequested reformatting or refactoring, no new router clientActions for data mutations, no bare TanStack Query hooks, and no skipping install scripts in worktree setup.",
+ "name": "Kong/insomnia",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 14118,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 40233,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/Kong/insomnia",
+ "users": 1,
+ "what": "Maps the monorepo packages and sets data-query, mutation, IPC and database-buffering patterns, plus lint, type-check, test and circular-import gates."
+}

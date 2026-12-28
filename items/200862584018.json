@@ -1,0 +1,27 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors and coding agents changing the MCP Python SDK or similar libraries",
+ "hardware": "AGENTS.md · Python · 8.6 KB",
+ "id": "200862584018",
+ "install": "uv run --frozen pytest",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No pip or latest-version pins, no broad exception catching outside top-level handlers, no dependency floor bumps only for CVEs, avoid new coverage or type suppressions.",
+ "name": "modelcontextprotocol/python-sdk",
+ "platforms": [
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-27",
+ "rule_bytes": 8757,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 25240,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/modelcontextprotocol/python-sdk",
+ "users": 1,
+ "what": "Requires uv-only dependency management, full branch coverage, Ruff and Pyright checks, anyio-based deterministic tests, and maintainer approval for v2 public API changes."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to SubQuery's TypeScript indexer and CLI monorepo using Claude Code",
+ "hardware": "CLAUDE.md · TypeScript · 4.7 KB",
+ "id": "200321530801",
+ "install": "yarn lint",
+ "language": "TypeScript",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "Do not start implementing until the user approves the plan; avoid over-planning and design a minimal version.",
+ "name": "subquery/subql",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 4787,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 18688,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/subquery/subql",
+ "users": 1,
+ "what": "Maps the Yarn monorepo's packages and CLI command structure, lists build, test and lint commands, and requires an approved written plan before implementation."
+}

@@ -1,0 +1,26 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to TypeScript pnpm monorepos, especially LangChain.js core and provider integrations",
+ "hardware": "AGENTS.md · TypeScript · 11.2 KB",
+ "id": "200598342280",
+ "install": "pnpm lint",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No process.env outside tests, no explicit any, no default exports, no circular dependencies; dependencies must be permissively licensed and pull requests focused.",
+ "name": "langchain-ai/langchainjs",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-27",
+ "rule_bytes": 11447,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 18409,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/langchain-ai/langchainjs",
+ "users": 1,
+ "what": "Sets pnpm build, lint, format and test commands, test file naming, lint rules and a pull request checklist for the LangChain.js monorepo."
+}

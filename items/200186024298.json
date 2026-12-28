@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Rust contributors using AI agents on Nushell's multi-crate shell workspace.",
+ "hardware": "AGENTS.md · Rust · 2.3 KB",
+ "id": "200186024298",
+ "install": "cargo fmt --all",
+ "language": "Rust",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No unapproved commits or pushes, agent-created issues or PRs, nightly features, GPL dependencies, git dependencies in PRs, concurrent cargo runs, or cleaning build artifacts.",
+ "name": "nushell/nushell",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 2365,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 41401,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/nushell/nushell",
+ "users": 1,
+ "what": "Requires formatting, CI-matching clippy and typo checks before handoff, explains integration test targets, and bans unwrap outside tests and panics on user input."
+}

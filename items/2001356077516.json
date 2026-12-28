@@ -1,0 +1,28 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to a Rust FFmpeg tool being ported while preserving released behaviour.",
+ "hardware": "AGENTS.md · Python · 2.7 KB",
+ "id": "2001356077516",
+ "install": "cargo fmt --check",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No unintended output differences from the released version; no '/'-based path handling; don't wait for checks the change cannot affect.",
+ "name": "kajisho5/ffmpeg-skill",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-27",
+ "rule_bytes": 2798,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 18658,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/kajisho5/ffmpeg-skill",
+ "users": 1,
+ "what": "Requires fmt, clippy (including Windows and macOS targets), tests and release build before pushing, plus output comparison against the released version."
+}

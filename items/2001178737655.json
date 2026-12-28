@@ -1,0 +1,28 @@
+{
+ "cat": "workflow",
+ "for_who": "TypeScript monorepo teams using automated agent review on pull requests",
+ "hardware": "AGENTS.md · TypeScript · 4.4 KB",
+ "id": "2001178737655",
+ "install": "",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No style-only or unreachable-path findings; no hard-coded vendors in shared layers; raw error messages never serve as user-facing sentences.",
+ "name": "THU-MAIC/OpenMAIC",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-27",
+ "rule_bytes": 4461,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 49029,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/THU-MAIC/OpenMAIC",
+ "users": 1,
+ "what": "Sets code review severity and scope rules, requiring owner-scoped data access, deployed-database-compatible schema changes, version bumps for published packages, and Windows support."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors and AI agents working on the ESLint JavaScript codebase",
+ "hardware": "AGENTS.md · JavaScript · 8.0 KB",
+ "id": "20011061773",
+ "install": "npm test",
+ "language": "JavaScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No file I/O, console or async in Linter and rules; never delete tests or hand-edit generated files; AI-authored GitHub content must be disclosed.",
+ "name": "eslint/eslint",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 8242,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 27814,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/eslint/eslint",
+ "users": 1,
+ "what": "Maps ESLint's strict layering from CLI to rules, limiting which layer may touch files, console or async code, plus rule, test and coverage requirements."
+}

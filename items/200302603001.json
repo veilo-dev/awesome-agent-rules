@@ -1,0 +1,28 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to a Go desktop music player with plugins and many locales.",
+ "hardware": "AGENTS.md · Go · 3.7 KB",
+ "id": "200302603001",
+ "install": "",
+ "language": "Go",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No merge commits, hardcoded UI strings, silent locale fallbacks, hand-concatenated date or number formatting, or layouts sized to Chinese text.",
+ "name": "qier222/YesPlayMusic",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-27",
+ "rule_bytes": 3782,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 34185,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/qier222/YesPlayMusic",
+ "users": 1,
+ "what": "Requires Go vet, race tests and cross-platform compiles, plus rules for plugin source code, localisation, linear Git history and Conventional Commits."
+}

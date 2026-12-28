@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "Python contributors building local-first AI memory, MCP tools or storage backends",
+ "hardware": "CLAUDE.md · Python · 8.2 KB",
+ "id": "2001201656210",
+ "install": "uv run pytest tests/ -v --ignore=tests/benchmarks",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No summarizing or lossy storage of user data, telemetry, cloud sync, required API keys for core memory, silent external providers, or destructive rebuilds.",
+ "name": "MemPalace/mempalace",
+ "platforms": [
+  "Windows"
+ ],
+ "pushed": "2026-12-27",
+ "rule_bytes": 8387,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 61131,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/MemPalace/mempalace",
+ "users": 1,
+ "what": "Maps the Python memory system's modules and extension points, requires verbatim, append-only, local-first storage, and sets pytest, ruff and conventional-commit rules."
+}

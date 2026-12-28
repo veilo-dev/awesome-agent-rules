@@ -1,0 +1,26 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors and reviewers of a Python and PyTorch speech model toolkit.",
+ "hardware": "AGENTS.md · Python · 11.2 KB",
+ "id": "200200722670",
+ "install": "uv sync --locked --python 3.13 --extra all --extra cu13 --group test",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No direct pushes to main; no unrequested CI workflow edits or test file deletions; reviewers must not rewrite external contributors' commits.",
+ "name": "NVIDIA-NeMo/Speech",
+ "platforms": [
+  "macOS"
+ ],
+ "pushed": "2026-12-27",
+ "rule_bytes": 11455,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 18868,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/NVIDIA-NeMo/Speech",
+ "users": 1,
+ "what": "Requires matching DCO sign-offs, pre-commit checks, regression tests for bug fixes, documentation updates and design rules such as never silently losing data."
+}

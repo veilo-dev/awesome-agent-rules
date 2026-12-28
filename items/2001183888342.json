@@ -1,0 +1,28 @@
+{
+ "cat": "build_test",
+ "for_who": "TypeScript Electron teams running several coding agents on shared desktop machines",
+ "hardware": "AGENTS.md · TypeScript · 5.5 KB",
+ "id": "2001183888342",
+ "install": "pnpm check:changed",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No stealing window focus, raw tsc or vitest runs, full local test suites, skipped Git hooks, .test.tsx files, or real data in screenshots.",
+ "name": "stablyai/orca",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-27",
+ "rule_bytes": 5680,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 210004,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/stablyai/orca",
+ "users": 1,
+ "what": "Requires targeted local tests and typechecks via wrapper scripts, one changed-files check before pushing, background-only app launches, and no new tests by default."
+}

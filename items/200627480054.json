@@ -1,0 +1,29 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to a Python uv monorepo for LLM agents with Next.js frontend",
+ "hardware": "CLAUDE.md + AGENTS.md · Python · 7.8 KB",
+ "id": "200627480054",
+ "install": "make fmt-check && make test && make mypy",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Keep changes minimal and scoped, avoid reformatting unrelated code, keep public APIs stable unless required, and avoid silently swallowing exceptions.",
+ "name": "eosphoros-ai/DB-GPT",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-27",
+ "rule_bytes": 7964,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 20446,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/eosphoros-ai/DB-GPT",
+ "users": 2,
+ "what": "Sets uv setup, make targets for Ruff formatting, mypy on dbgpt-core, pytest and doctests, and maps the monorepo packages and Next.js web app."
+}

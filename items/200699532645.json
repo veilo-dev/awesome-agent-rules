@@ -1,0 +1,26 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to the uv Rust codebase writing tests and code changes.",
+ "hardware": "AGENTS.md · Rust · 4.2 KB",
+ "id": "200699532645",
+ "install": "cargo xwin clippy",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No release-profile builds unless asked or profiling, no bulk lockfile updates, no pull_request_target workflows or suppressing their lint; avoid panics, unwraps and unsafe code.",
+ "name": "astral-sh/uv",
+ "platforms": [
+  "Windows"
+ ],
+ "pushed": "2026-12-27",
+ "rule_bytes": 4258,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 93760,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/astral-sh/uv",
+ "users": 1,
+ "what": "Requires focused integration tests with insta snapshots, specific test runs over the full suite, fallible-code handling in Rust, and precise lockfile updates."
+}

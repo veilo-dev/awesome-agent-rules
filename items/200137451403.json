@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors using AI agents on Nacos's Java server, SDK and plugin modules.",
+ "hardware": "AGENTS.md · Java · 24.1 KB",
+ "id": "200137451403",
+ "install": "",
+ "language": "Java",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No AI-written issue or PR comments, no coding spec-impacting changes before maintainer discussion, no star or unused imports, no security reports via GitHub Issues.",
+ "name": "alibaba/nacos",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 24727,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 33603,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/alibaba/nacos",
+ "users": 1,
+ "what": "Requires reading specs before behavior changes, updating integration tests for HTTP API or Java SDK changes, and passing Spotless, Checkstyle, SpotBugs and license checks."
+}

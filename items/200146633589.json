@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to Arthas, a multi-module Java JVM diagnostic tool with Vue console.",
+ "hardware": "AGENTS.md · Java · 3.4 KB",
+ "id": "200146633589",
+ "install": "./mvnw -pl core -am test",
+ "language": "Java",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No hand-editing generated output, silent error swallowing, fake defaults, unrelated refactoring or repo-wide formatting; diagnostics must not disrupt business threads.",
+ "name": "alibaba/arthas",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 3461,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 37659,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/alibaba/arthas",
+ "users": 1,
+ "what": "Maps Arthas modules and requires JDK 8 compatibility, class-loading isolation, Command-Model-View separation, synced bilingual docs and module-scoped Maven tests."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "React/TypeScript frontend contributors and AI agents working on OpenHands Agent Canvas.",
+ "hardware": "AGENTS.md · TypeScript · 10.5 KB",
+ "id": "200771302083",
+ "install": "npm run lint",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No agent edits to the PR human section, release-please branches or verification skills during product work; no self-granted dependency age exceptions.",
+ "name": "OpenHands/OpenHands",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 10741,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 96266,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/OpenHands/OpenHands",
+ "users": 1,
+ "what": "Sets repository ownership boundaries, a seven-day dependency release-age rule, read-only verification skills, TDD expectations, and lint, test and build gates."
+}

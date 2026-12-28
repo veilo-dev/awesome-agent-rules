@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Python contributors to an autonomous penetration-testing agent framework managed with uv.",
+ "hardware": "CLAUDE.md · Python · 3.4 KB",
+ "id": "200607013954",
+ "install": "uv run python -m pytest -q",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No unrequested root README edits, features in the obsolete wrapper copy, restored benchmark runners, reverting others' worktree changes, or exposing credentials, flags or sensitive traces.",
+ "name": "GreyDGL/PentestGPT",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 3477,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 17096,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/GreyDGL/PentestGPT",
+ "users": 1,
+ "what": "Maps maintained, legacy and obsolete packages, limits the agent core to two LLM roles, and sets uv-based test, lint, type and build checks."
+}

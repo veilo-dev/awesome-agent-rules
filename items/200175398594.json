@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Maintainers of type-only TypeScript utility libraries needing strict type tests",
+ "hardware": "AGENTS.md · TypeScript · 7.8 KB",
+ "id": "200175398594",
+ "install": "npm test",
+ "language": "TypeScript",
+ "license": "CC0-1.0",
+ "license_kind": "permissive",
+ "limits": "No disabling lint rules, single-letter type parameters, unrelated changes, new readme Declined entries, or support for disabled exactOptionalPropertyTypes and listed unsupported edge cases.",
+ "name": "sindresorhus/type-fest",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 7951,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 17582,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/sindresorhus/type-fest",
+ "users": 1,
+ "what": "Requires npm test before commits, covering compiler, type tests and lint, with edge-case tests for any, never and unknown, plus .d.ts and export conventions."
+}

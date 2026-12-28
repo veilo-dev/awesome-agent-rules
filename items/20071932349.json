@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors using AI assistants on Ray's Python and C++ codebase.",
+ "hardware": "AGENTS.md · Python · 5.8 KB",
+ "id": "20071932349",
+ "install": "rtd-redirects validate doc/redirects/current.yaml",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No agent-only, duplicate or trivial PRs; no installing into system Python; instruction-file changes need their own dedicated PR.",
+ "name": "ray-project/ray",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 5989,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 44634,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/ray-project/ray",
+ "users": 1,
+ "what": "Requires duplicate-work checks, human review, AI disclosure, DCO-signed commits, and matching docs and redirects for public API changes in AI-assisted pull requests."
+}

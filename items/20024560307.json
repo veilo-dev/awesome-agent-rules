@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors using AI agents on Babel's TypeScript compiler monorepo.",
+ "hardware": "AGENTS.md · TypeScript · 6.9 KB",
+ "id": "20024560307",
+ "install": "make lint",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No pushing to the main repository, unreviewed posts, unverified claims, weakened tests, or AI promotion. Generated files are changed through their sources.",
+ "name": "babel/babel",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 7114,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 44113,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/babel/babel",
+ "users": 1,
+ "what": "Requires AI disclosure, contributor review before publishing, agent regression reviews before pull requests, and rebuilding before fixture tests in Babel's monorepo."
+}

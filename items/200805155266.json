@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "TypeScript desktop app contributors working with multi-process architecture, SQLite and i18n",
+ "hardware": "CLAUDE.md · TypeScript · 8.5 KB",
+ "id": "200805155266",
+ "install": "pnpm lint",
+ "language": "TypeScript",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "Keep shipped migrations and user databases intact; no full local gates unless asked; inline comments two lines at most, with stated exemptions.",
+ "name": "CherryHQ/cherry-studio",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 8741,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 54773,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/CherryHQ/cherry-studio",
+ "users": 1,
+ "what": "Maps data, IPC, window, service and path boundaries, and requires scoped local checks, safe database migrations and signed Conventional Commits."
+}

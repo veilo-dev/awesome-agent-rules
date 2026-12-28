@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors to Verdaccio's TypeScript pnpm monorepo maintaining several release branches",
+ "hardware": "AGENTS.md · TypeScript · 19.7 KB",
+ "id": "20056333861",
+ "install": "pnpm lint && pnpm format:check",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No skipping or loosening tests, bypassing commit hooks, AI attribution, unrequested comments or pushes, public exploit details, or live registry calls in tests.",
+ "name": "verdaccio/verdaccio",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 20223,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 18060,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/verdaccio/verdaccio",
+ "users": 1,
+ "what": "Requires per-branch bug-fix backports, one changeset per published-package PR, release-line and content labels, rebuilding packages before dependent tests, and never skipping failing tests."
+}

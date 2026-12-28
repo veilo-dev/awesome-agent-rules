@@ -1,0 +1,25 @@
+{
+ "cat": "architecture",
+ "for_who": "Rust contributors working on PDF text extraction and Markdown conversion",
+ "hardware": "CLAUDE.md + AGENTS.md · Rust · 9.8 KB",
+ "id": "2001151702019",
+ "install": "cargo clippy -- -D warnings",
+ "language": "Rust",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No committing until format, lint and tests pass; zero Clippy warnings; output avoids cosmetic padding.",
+ "name": "firecrawl/pdf-inspector",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 10031,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 20475,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/firecrawl/pdf-inspector",
+ "users": 2,
+ "what": "Maps the Rust extractor, table and Markdown modules, and requires formatting, zero-warning Clippy, tests and a snapshot regression run before committing."
+}

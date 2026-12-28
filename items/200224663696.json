@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Maintainers of JavaScript monorepos who want agents to review pull requests.",
+ "hardware": "CLAUDE.md · HTML · 3.4 KB",
+ "id": "200224663696",
+ "install": "npm run build",
+ "language": "HTML",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "",
+ "name": "alpinejs/alpine",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 3466,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 32110,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/alpinejs/alpine",
+ "users": 1,
+ "what": "Sets pull request review criteria covering tests, style, simplicity and precedent, with a three-level mergeability rating and a plain-language merge recommendation."
+}

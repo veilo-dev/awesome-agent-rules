@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Next.js and MCP monorepo authoring frontend best-practice rules.",
+ "hardware": "AGENTS.md · MDX · 20.7 KB",
+ "id": "200107111421",
+ "install": "pnpm typecheck",
+ "language": "MDX",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No skipping commit hooks, no hydration warning suppression, no opacity modifiers on semantic text colors, no direct lucide-react imports, no emoji in rule titles.",
+ "name": "thedaviddias/Front-End-Checklist",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-27",
+ "rule_bytes": 21200,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 75074,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/thedaviddias/Front-End-Checklist",
+ "users": 1,
+ "what": "Maps a pnpm monorepo and sets MDX rule frontmatter, section order, quality-score thresholds, MCP tool registration steps and pre-commit constraints."
+}

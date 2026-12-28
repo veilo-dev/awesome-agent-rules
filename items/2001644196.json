@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors using AI agents on Julia's runtime, compiler, Base or stdlib.",
+ "hardware": "AGENTS.md · Julia · 6.6 KB",
+ "id": "2001644196",
+ "install": "",
+ "language": "Julia",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No PRs or comments without explicit user permission, no co-author trailers for tools, no direct C runtime calls where wrappers exist.",
+ "name": "JuliaLang/julia",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 6733,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 49345,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/JuliaLang/julia",
+ "users": 1,
+ "what": "Requires rebuilding after runtime changes, Clang static analysis for C/C++ edits, LLVM pass tests, and an Assisted-by trailer on agent commits."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors and extension authors changing SillyTavern's plain JavaScript and Node.js codebase.",
+ "hardware": "AGENTS.md · JavaScript · 14.3 KB",
+ "id": "200599524116",
+ "install": "npm run lint",
+ "language": "JavaScript",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No rewriting or force-pushing pushed commits, no unapproved pull requests, no opening secrets.json, no committing private user data, no test servers in real installs.",
+ "name": "SillyTavern/SillyTavern",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 14635,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 37104,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/SillyTavern/SillyTavern",
+ "users": 1,
+ "what": "Sets pull request rules: a soft 200-line limit, targeting staging, no history rewrites after pushing, issue-first approval for big changes, and backward-compatible public APIs."
+}

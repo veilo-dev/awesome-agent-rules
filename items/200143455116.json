@@ -1,0 +1,27 @@
+{
+ "cat": "build_test",
+ "for_who": "C++ rendering engine contributors with Android and Web/WASM bindings",
+ "hardware": "AGENTS.md · C++ · 3.1 KB",
+ "id": "200143455116",
+ "install": "",
+ "language": "C++",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Do not finish C++ tasks without the verification pipeline; do not judge temporal anti-aliasing changes by eye before consulting the measurement harness.",
+ "name": "google/filament",
+ "platforms": [
+  "Web",
+  "Android"
+ ],
+ "pushed": "2026-12-27",
+ "rule_bytes": 3167,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 20938,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/google/filament",
+ "users": 1,
+ "what": "Requires following skill files for C++ header layering, thread-safety annotations, include formatting, desktop builds, core tests, binding synchronization and 50/72 commit messages."
+}

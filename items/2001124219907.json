@@ -1,0 +1,28 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Python agent app with CLI, WebSocket, SDK and desktop builds",
+ "hardware": "AGENTS.md · Python · 11.1 KB",
+ "id": "2001124219907",
+ "install": "python -m pip check",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Do not report partial desktop releases as complete or omit Intel Mac; avoid installing feature wheels over source checkouts; project-root env files are ignored.",
+ "name": "HKUDS/DeepTutor",
+ "platforms": [
+  "macOS",
+  "Windows",
+  "Web"
+ ],
+ "pushed": "2026-12-27",
+ "rule_bytes": 11371,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 69024,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/HKUDS/DeepTutor",
+ "users": 1,
+ "what": "Maps DeepTutor's Tool and Capability plugin layers, turn service routing, key files and modular dependencies, and requires complete desktop releases across all platforms."
+}

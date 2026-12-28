@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "TypeScript and Bun teams building agent memory on PGLite or Postgres.",
+ "hardware": "AGENTS.md · TypeScript · 9.2 KB",
+ "id": "2001202057891",
+ "install": "bun run verify",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No rebases or force pushes, no hand-edited versions or changelog, no real names or secrets committed, no tests against databases in use, no bypassing required checks.",
+ "name": "garrytan/gbrain",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 9387,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 34639,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/garrytan/gbrain",
+ "users": 1,
+ "what": "Requires fail-closed trust checks, source-scoped reads, guard and typecheck runs before pushing, and safe commit handling in brain checkouts shared by several agents."
+}

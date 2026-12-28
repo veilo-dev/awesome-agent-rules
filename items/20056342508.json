@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors using AI agents on Go open-source projects with strict PR gates.",
+ "hardware": "AGENTS.md · Go · 8.3 KB",
+ "id": "20056342508",
+ "install": "make fmt && make lint && make test",
+ "language": "Go",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No editing generated files or submodules, bypassing checks, deleting tests to pass, unrequested CI or dependency changes, or issues without human approval.",
+ "name": "jaegertracing/jaeger",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 8480,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 23583,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/jaegertracing/jaeger",
+ "users": 1,
+ "what": "Requires approved help-wanted issues for pull requests, signed-off commits, format, lint and test gates, 95% patch coverage, and regression tests for bug fixes."
+}

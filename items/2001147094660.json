@@ -1,0 +1,28 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Python agent gateway with WebUI, channel plugins and TUI.",
+ "hardware": "AGENTS.md · Python · 2.9 KB",
+ "id": "2001147094660",
+ "install": "",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No ruff formatting, per-channel branches in shared settings UI, custom error banners, remote-supplied client code, automatic stable publishing, or reused versions for changed files.",
+ "name": "HKUDS/nanobot",
+ "platforms": [
+  "Linux",
+  "Windows",
+  "Web"
+ ],
+ "pushed": "2026-12-27",
+ "rule_bytes": 2963,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 50971,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/HKUDS/nanobot",
+ "users": 1,
+ "what": "Sets boundaries keeping policy in the Python gateway and channel code in its own packages, plus WebUI, localisation, CI and release rules."
+}

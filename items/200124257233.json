@@ -1,0 +1,26 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors and agents fixing bugs in a TypeScript pnpm animation library monorepo.",
+ "hardware": "CLAUDE.md · TypeScript · 16.1 KB",
+ "id": "200124257233",
+ "install": "pnpm build-ci && pnpm test:types",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No hoist rules for missing modules, no faking requestAnimationFrame, no asserting private state, no new issue-named test files, limited console use.",
+ "name": "pmndrs/react-spring",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-27",
+ "rule_bytes": 16455,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 29411,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/pmndrs/react-spring",
+ "users": 1,
+ "what": "Requires format, lint, build, type and Vitest browser test checks before pull requests, maps the layered packages, and sets bug-fix and animation-testing rules."
+}

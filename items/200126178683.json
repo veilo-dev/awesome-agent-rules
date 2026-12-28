@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Full-stack teams on Java 21 Spring WebFlux backends with Vue 3 frontends.",
+ "hardware": "AGENTS.md · Java · 2.0 KB",
+ "id": "200126178683",
+ "install": "pnpm -C ui typecheck && pnpm -C ui lint",
+ "language": "Java",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No hand-editing the generated API client, hard-coded versions, bulk staging, committed secrets or blocking reactive I/O; ask before API, dependency, migration, security or CI changes.",
+ "name": "halo-dev/halo",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 2072,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 40847,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/halo-dev/halo",
+ "users": 1,
+ "what": "Sets Gradle and pnpm build, format, test and typecheck commands, maps backend, API and frontend modules, and requires regenerating the API client after contract changes."
+}

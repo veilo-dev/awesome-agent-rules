@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a TypeScript memory plugin changing capture, queueing, retries or states",
+ "hardware": "AGENTS.md · TypeScript · 3.0 KB",
+ "id": "2001048065319",
+ "install": "",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No persisting live inputs for replay, no new queues, retry stores or recovery loops, no deleting saved records to clear queues, no tracking tags in user-facing links.",
+ "name": "thedotmack/claude-mem",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 3055,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 124017,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/thedotmack/claude-mem",
+ "users": 1,
+ "what": "Sets observer lifecycle rules against replaying or backfilling inference inputs, requires single definitions for visible states, and requires tests, typecheck and bundle build."
+}

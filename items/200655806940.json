@@ -1,0 +1,28 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors maintaining Python and TypeScript generative AI lesson samples and notebooks.",
+ "hardware": "AGENTS.md · Jupyter Notebook · 15.8 KB",
+ "id": "200655806940",
+ "install": "python -m pytest tests/",
+ "language": "Jupyter Notebook",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Avoid the retired Azure AI inference SDK, keep credentials out of code and commits, don't hand-edit translations, and submit no partial or machine translations.",
+ "name": "microsoft/generative-ai-for-beginners",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-27",
+ "rule_bytes": 16161,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 125912,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/microsoft/generative-ai-for-beginners",
+ "users": 1,
+ "what": "Sets pytest and Markdown link checks, Azure OpenAI and Foundry model conventions, lesson file naming, and pull request rules for a 21-lesson generative AI course."
+}

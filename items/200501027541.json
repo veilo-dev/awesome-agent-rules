@@ -1,0 +1,28 @@
+{
+ "cat": "architecture",
+ "for_who": "React Native and Expo TypeScript teams building for iOS, Android and web",
+ "hardware": "AGENTS.md · TypeScript · 23.7 KB",
+ "id": "200501027541",
+ "install": "pnpm test",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Don't run translation extract or compile, call underlying test or lint tools directly, edit the generated react-native patch, or import expo-haptics directly.",
+ "name": "bluesky-social/social-app",
+ "platforms": [
+  "Web",
+  "iOS",
+  "Android"
+ ],
+ "pushed": "2026-12-27",
+ "rule_bytes": 24310,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 18467,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/bluesky-social/social-app",
+ "users": 1,
+ "what": "Maps where components, screens and features belong under src, and sets rules for ALF styling, Lingui translation, TanStack Query, platform files and dialog closing."
+}

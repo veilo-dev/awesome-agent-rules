@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors and AI agents working on Home Assistant's Python core and integrations.",
+ "hardware": "AGENTS.md · Python · 11.2 KB",
+ "id": "20012888993",
+ "install": "uv run --no-sync pytest",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No rewriting pushed PR commits, removing template items, coverage-exclusion pragmas, hand-editing the Actions lockfile, or autonomous issues, pull requests or comments.",
+ "name": "home-assistant/core",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 11446,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 93189,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/home-assistant/core",
+ "users": 1,
+ "what": "Requires the full PR template, unrewritten pushed history, specific code review and test conventions, lockfile regeneration for Actions, and human approval before anything is posted."
+}

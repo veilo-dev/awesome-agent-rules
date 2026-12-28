@@ -1,0 +1,29 @@
+{
+ "cat": "architecture",
+ "for_who": "TypeScript pnpm monorepo contributors building a Cordis plugin-based agent harness.",
+ "hardware": "AGENTS.md · TypeScript · 16.1 KB",
+ "id": "2001333065091",
+ "install": "pnpm run typecheck && pnpm run lint && pnpm run duplication",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No committing credentials, altering committed Session generations, new casts to unknown, editing archived notes, launching apps outside dsh profiles, or unprotected force pushes.",
+ "name": "deepseek-ai/deepseek-harness",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows",
+  "Web"
+ ],
+ "pushed": "2026-12-27",
+ "rule_bytes": 16437,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 299723,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/deepseek-ai/deepseek-harness",
+ "users": 1,
+ "what": "Requires new behavior to use plugin extension points, model-visible input to be session-logged, released Session data preserved, and relevant local checks before pushing."
+}

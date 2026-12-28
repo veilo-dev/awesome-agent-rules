@@ -1,0 +1,26 @@
+{
+ "cat": "build_test",
+ "for_who": "Next.js and TypeScript maintainers deploying a data-driven resource site to EdgeOne.",
+ "hardware": "AGENTS.md · TypeScript · 5.5 KB",
+ "id": "20068957920",
+ "install": "npm run check",
+ "language": "TypeScript",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No direct pushes to main, no new runtime reliance on local disk, and no development, deployment or operations details in the README.",
+ "name": "justjavac/wechat-miniapp-radar",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-27",
+ "rule_bytes": 5604,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 51120,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/justjavac/wechat-miniapp-radar",
+ "users": 1,
+ "what": "Requires regenerating committed data files after editing the resource YAML, sets npm check gates, and forbids runtime logic that depends on local disk."
+}

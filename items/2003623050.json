@@ -1,0 +1,26 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors using coding agents to add or update Homebrew casks.",
+ "hardware": "AGENTS.md · Ruby · 7.0 KB",
+ "id": "2003623050",
+ "install": "",
+ "language": "Ruby",
+ "license": "BSD-2-Clause",
+ "license_kind": "permissive",
+ "limits": "No batched or formatting-only changes, verbose PR bodies, AI-only commit authorship, or AI-written replies to reviewers. New casks must meet notability rules.",
+ "name": "Homebrew/homebrew-cask",
+ "platforms": [
+  "macOS"
+ ],
+ "pushed": "2026-12-27",
+ "rule_bytes": 7159,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 22361,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/Homebrew/homebrew-cask",
+ "users": 1,
+ "what": "Requires one cask per pull request, set commit message formats, local audit, style, install and uninstall checks, and AI-use disclosure."
+}

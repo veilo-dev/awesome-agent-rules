@@ -1,0 +1,25 @@
+{
+ "cat": "safety",
+ "for_who": "Rust agent-runtime contributors wanting strict security, state and pull request rules",
+ "hardware": "CLAUDE.md + AGENTS.md · Rust · 4.9 KB",
+ "id": "2001156956890",
+ "install": "cargo clippy --all-targets -- -D warnings",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No secrets or personal data, no direct pushes to master, no unwrap or expect in production without proven invariants, no bypassing failing checks or AI attribution footers.",
+ "name": "zeroclaw-labs/zeroclaw",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 4994,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 33902,
+ "subs": 1,
+ "threads": 5,
+ "url": "https://github.com/zeroclaw-labs/zeroclaw",
+ "users": 2,
+ "what": "Forbids committing secrets or silently weakening trust boundaries, requires one canonical source for state, and sets cargo format, clippy and test checks."
+}

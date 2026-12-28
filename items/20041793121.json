@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Maintainers of curated awesome lists reviewing nominations with coding agents",
+ "hardware": "AGENTS.md · Python · 8.5 KB",
+ "id": "20041793121",
+ "install": "",
+ "language": "Python",
+ "license": "CC0-1.0",
+ "license_kind": "permissive",
+ "limits": "No posting comments or changing issue states without explicit request; no alleging math errors unverified; no treating failed fetches as unavailability; no tests for prose-only changes.",
+ "name": "rossant/awesome-math",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 8677,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 17369,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/rossant/awesome-math",
+ "users": 1,
+ "what": "Requires an editorial assessment against CONTRIBUTING.md and prior decisions before technical checks when reviewing resource nominations, and sets the style for decision comments."
+}

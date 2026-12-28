@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to the core-js polyfill monorepo using npm workspaces.",
+ "hardware": "AGENTS.md · JavaScript · 4.6 KB",
+ "id": "20011481338",
+ "install": "npm run lint",
+ "language": "JavaScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Do not remove or retarget failing tests to pass, hand-edit generated files, use Prettier, or run a composite command alongside its own member.",
+ "name": "zloirock/core-js",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 4695,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 25511,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/zloirock/core-js",
+ "users": 1,
+ "what": "Sets ES3, Node version and generated-file rules for core-js packages, requiring related tests, targeted ESLint and codespell checks, and changelog entries."
+}

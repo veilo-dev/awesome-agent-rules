@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Python CLI toolkit using AI agents across multiple scripting languages",
+ "hardware": "AGENTS.md · Python · 3.9 KB",
+ "id": "2001042367133",
+ "install": "uv sync --extra test",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Avoid bare uv test runs outside the worktree's virtualenv; behaviour changes need positive and negative tests; PR-body disclosure does not cover later AI activity.",
+ "name": "github/spec-kit",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 3976,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 156765,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/github/spec-kit",
+ "users": 1,
+ "what": "Directs agents to specific design documents before changing CLI, MCP, integration, workflow or file I/O code, and requires PowerShell 7 parity and AI disclosure."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "TypeScript developers working on an MCP server for n8n workflow tooling",
+ "hardware": "CLAUDE.md · TypeScript · 5.5 KB",
+ "id": "200997890921",
+ "install": "npm run typecheck",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No direct commits to main, no secrets in the public file, no attribution inside source or docs, no dramatic wording; sub-agents cannot commit, push or spawn others.",
+ "name": "czlonkowski/n8n-mcp",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 5671,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 23451,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/czlonkowski/n8n-mcp",
+ "users": 1,
+ "what": "Maps the src subsystems of an n8n MCP server, requires repository and service layers, and sets typecheck, feature-branch and commit attribution rules."
+}

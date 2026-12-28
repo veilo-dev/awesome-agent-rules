@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to an Electron, Next.js and Python FastAPI monorepo.",
+ "hardware": "AGENTS.md · Python · 9.0 KB",
+ "id": "200835975784",
+ "install": "cd backend && uv run pytest",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No unrequested commits, pushes or PRs; no committed secrets; no new catch-all folders or layer-based splits; legacy fixes stay off the dev branch.",
+ "name": "MODSetter/SurfSense",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 9213,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 17570,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/MODSetter/SurfSense",
+ "users": 1,
+ "what": "Maps the website, desktop and backend trees, requires feature-sliced single-responsibility files, keeps architecture docs in step with behaviour, and sets per-area test commands."
+}

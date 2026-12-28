@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Developers working on Python or TypeScript apps built with Anthropic's SDK.",
+ "hardware": "CLAUDE.md · Python · 3.1 KB",
+ "id": "200849553306",
+ "install": "ruff check .",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Bans the CMA abbreviation for Managed Agents. Changes to files with copyright notices must be logged in that subdirectory's changelog.",
+ "name": "anthropics/claude-quickstarts",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 3132,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 22831,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/anthropics/claude-quickstarts",
+ "users": 1,
+ "what": "Sets lint, typecheck, test and build commands for three quickstart apps, plus shared naming, Managed Agent metadata tagging and changelog conventions."
+}

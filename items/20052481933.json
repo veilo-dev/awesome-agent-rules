@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors using AI agents on a Go music server with a web UI.",
+ "hardware": "AGENTS.md · Go · 5.2 KB",
+ "id": "20052481933",
+ "install": "make test",
+ "language": "Go",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No unapproved pull requests, force pushes after opening one, unagreed Subsonic API changes, machine translations, or ticking the human attestation boxes.",
+ "name": "navidrome/navidrome",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 5368,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 25530,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/navidrome/navidrome",
+ "users": 1,
+ "what": "Requires an approved, assigned issue before any pull request, plus signed-off commits, make-based Go commands, meaningful tests and one migration per pull request."
+}

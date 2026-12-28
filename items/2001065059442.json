@@ -1,0 +1,27 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a TypeScript, Temporal and Docker-based AI penetration testing agent.",
+ "hardware": "CLAUDE.md · TypeScript · 40.5 KB",
+ "id": "2001065059442",
+ "install": "pnpm run check",
+ "language": "TypeScript",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "Credentials must never be written to disk inside worker containers; native Windows is refused at startup; services layer stays independent of Temporal.",
+ "name": "KeygraphHQ/shannon",
+ "platforms": [
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-27",
+ "rule_bytes": 41500,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 55180,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/KeygraphHQ/shannon",
+ "users": 1,
+ "what": "Maps a pnpm monorepo's CLI and Temporal worker packages, Docker setup, five-phase pentest pipeline and AI model configuration, with build, type-check and lint commands."
+}

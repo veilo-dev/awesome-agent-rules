@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "People maintaining or studying Claude Code skills, subagents, hooks and commands.",
+ "hardware": "CLAUDE.md · HTML · 7.9 KB",
+ "id": "2001087192965",
+ "install": "",
+ "language": "HTML",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No bundling several files into one commit; subagents must not call other subagents through shell commands; search repository docs before outside sources.",
+ "name": "shanraisshan/claude-code-best-practice",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 8099,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 75598,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/shanraisshan/claude-code-best-practice",
+ "users": 1,
+ "what": "Maps the Command, Agent and Skill example flow, hooks folder and settings precedence, and requires a separate commit for each changed file."
+}

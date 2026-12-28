@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to a multi-module Go monorepo with Node.js and Python SDKs.",
+ "hardware": "AGENTS.md · Go · 6.3 KB",
+ "id": "20072477752",
+ "install": "mise exec -- make format && mise exec -- make lint && mise exec -- make test_fast",
+ "language": "Go",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No unapproved force pushes, hard resets or recursive deletes; no hand-editing generated files, skipping lint, fabricating output, undiscussed runtime dependencies or unrelated refactors.",
+ "name": "pulumi/pulumi",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 6410,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 26059,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/pulumi/pulumi",
+ "users": 1,
+ "what": "Requires format, lint and fast tests after Go edits, tidy and proto checks, changelog entries, and escalation for public SDK, CLI or engine changes."
+}

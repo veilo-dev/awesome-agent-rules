@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Maintainers of Jupyter and Vue curriculum repos with translations and Azure lessons",
+ "hardware": "AGENTS.md · Jupyter Notebook · 19.0 KB",
+ "id": "200344191198",
+ "install": "npm run test:english",
+ "language": "Jupyter Notebook",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Don't edit generated translations in English work, solve learner TODOs, commit credentials or outputs, use unauthorized Azure resources, or weaken authentication to pass tests.",
+ "name": "microsoft/Data-Science-For-Beginners",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 19475,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 38491,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/microsoft/Data-Science-For-Beginners",
+ "users": 1,
+ "what": "Requires quiz lint, tests and builds, fresh-kernel notebook execution, Markdown and spreadsheet checks, and treats blocked or skipped runtimes as not passing."
+}

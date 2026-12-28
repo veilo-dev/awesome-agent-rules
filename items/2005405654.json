@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a client-side JavaScript git visualization game using Vite and Jasmine",
+ "hardware": "CLAUDE.md · JavaScript · 8.7 KB",
+ "id": "2005405654",
+ "install": "yarn lint && yarn test",
+ "language": "JavaScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "",
+ "name": "pcottle/learnGitBranching",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-27",
+ "rule_bytes": 8910,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 34347,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/pcottle/learnGitBranching",
+ "users": 1,
+ "what": "Maps the simulated git engine, command parsing, visuals, Flux stores, levels and lazy locale loading, with Yarn build, Jasmine test and ESLint commands."
+}

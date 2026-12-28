@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors using coding agents on the Transformers Python library",
+ "hardware": "AGENTS.md · Python · 7.0 KB",
+ "id": "200155220641",
+ "install": "",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No theoretical bug fixes, unproven performance PRs, duplicate or trivial one-off PRs, new copy markers, or hand edits to generated model files.",
+ "name": "huggingface/transformers",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 7189,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 170204,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/huggingface/transformers",
+ "users": 1,
+ "what": "Sets issue and pull request eligibility rules, demands reproducers or benchmarks, and forbids editing files generated from modular model definitions."
+}

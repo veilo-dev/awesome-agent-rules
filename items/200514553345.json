@@ -1,0 +1,28 @@
+{
+ "cat": "architecture",
+ "for_who": "C++ and wxWidgets contributors to a cross-platform 3D slicer, including translators.",
+ "hardware": "AGENTS.md · C++ · 10.4 KB",
+ "id": "200514553345",
+ "install": "",
+ "language": "C++",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No committing planning docs, editing msgid, reordering positional placeholders, concatenating translated fragments or relying on transitive includes. Project files and profiles must stay compatible.",
+ "name": "OrcaSlicer/OrcaSlicer",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-27",
+ "rule_bytes": 10621,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 17036,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/OrcaSlicer/OrcaSlicer",
+ "users": 1,
+ "what": "Maps OrcaSlicer entry points and sets CMake build, Catch2 test, include hygiene, backward compatibility, profile versioning and translation string rules."
+}

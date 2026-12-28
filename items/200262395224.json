@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors and agents opening pull requests against .NET MAUI release branches",
+ "hardware": "AGENTS.md · C# · 1.5 KB",
+ "id": "200262395224",
+ "install": "",
+ "language": "C#",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Agents must not retarget or merge pull requests. Do not guess branches or hard-code inflight release numbers; ask a maintainer when the target release is unclear.",
+ "name": "dotnet/maui",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 1513,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 23328,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/dotnet/maui",
+ "users": 1,
+ "what": "Routes pull requests to base branches by release target, sending new .NET 12 work to main and .NET 11 servicing fixes to net11."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Developers who want coding agents to avoid over-engineering and unneeded dependencies.",
+ "hardware": "AGENTS.md · JavaScript · 2.7 KB",
+ "id": "2001266797999",
+ "install": "",
+ "language": "JavaScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No unrequested features, abstractions or config; no new dependency for trivial code; never cut trust-boundary validation, data-loss error handling, security or accessibility.",
+ "name": "DietrichGebert/ponytail",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 2721,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 219152,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/DietrichGebert/ponytail",
+ "users": 1,
+ "what": "Requires reading affected code first, making the smallest complete change, fixing bugs at the root, and reporting skipped or unchecked items in each reply."
+}

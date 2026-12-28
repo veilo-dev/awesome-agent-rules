@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors adding Docker-based vulnerable environments for security education.",
+ "hardware": "AGENTS.md · Dockerfile · 1.2 KB",
+ "id": "20087699760",
+ "install": "",
+ "language": "Dockerfile",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Disallows the .yaml Compose extension and the hyphenated legacy Compose command; text files must use LF line endings.",
+ "name": "vulhub/vulhub",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 1224,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 21653,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/vulhub/vulhub",
+ "users": 1,
+ "what": "Maps the layout of base images and vulnerability environments, and sets directory casing, Compose filename, Docker command form and line-ending conventions."
+}

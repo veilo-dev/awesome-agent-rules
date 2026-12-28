@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "Clojure and ClojureScript contributors using AI agents on the Penpot codebase",
+ "hardware": "AGENTS.md · Clojure · 6.4 KB",
+ "id": "20048769241",
+ "install": "./scripts/check-commit",
+ "language": "Clojure",
+ "license": "MPL-2.0",
+ "license_kind": "copyleft",
+ "limits": "No unasked pushes or commits, plain force pushes, remote setting changes, data destruction, manual changelog edits, piping test output to filters, or non-English code.",
+ "name": "penpot/penpot",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 6565,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 63731,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/penpot/penpot",
+ "users": 1,
+ "what": "Forbids unrequested pushes, data destruction and hand-edited changelogs, and requires reading module memory files, checked commit messages, and tests for behavior changes."
+}
