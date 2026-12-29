@@ -1,6 +1,6 @@
 <a name="top"></a>
 
-<p align="center"><img src="assets/hero-banner.svg" alt="CLAUDE.md und AGENTS.md aus der Praxis: 681 Repositorys, davon 57 mit beiden Dateien" width="100%"></p>
+<p align="center"><img src="assets/hero-banner.svg" alt="CLAUDE.md und AGENTS.md aus der Praxis: 681 Repositorys, davon 58 mit beiden Dateien" width="100%"></p>
 
 <h1 align="center">CLAUDE.md und AGENTS.md aus der Praxis</h1>
 
@@ -8,9 +8,9 @@
 
 <p align="center">
 <img src="https://img.shields.io/badge/Repositorys-681-2dd4bf?style=flat-square&amp;labelColor=161b29" alt="Repositorys: 681">
-<img src="https://img.shields.io/badge/mit%20beiden%20Dateien-57-fbbf24?style=flat-square&amp;labelColor=161b29" alt="mit beiden Dateien: 57">
+<img src="https://img.shields.io/badge/mit%20beiden%20Dateien-58-fbbf24?style=flat-square&amp;labelColor=161b29" alt="mit beiden Dateien: 58">
 <img src="https://img.shields.io/badge/Quelldateien-w%C3%B6chentlich%20gepr%C3%BCft-38bdf8?style=flat-square&amp;labelColor=161b29" alt="Quelldateien: wöchentlich geprüft">
-<img src="https://img.shields.io/badge/zuletzt%20gepr%C3%BCft-2026--12--28-64748b?style=flat-square&amp;labelColor=161b29" alt="zuletzt geprüft: 2026-12-28"><br>
+<img src="https://img.shields.io/badge/zuletzt%20gepr%C3%BCft-2026--12--29-64748b?style=flat-square&amp;labelColor=161b29" alt="zuletzt geprüft: 2026-12-29"><br>
 <a href="https://www.veilo.dev/resources/agent-rules"><img src="https://img.shields.io/badge/Website-suchen%20und%20filtern-a78bfa?style=flat-square&amp;labelColor=161b29" alt="Website: suchen und filtern"></a>
 <a href="https://www.veilo.dev/go/x?from=repo_rules_top"><img src="https://img.shields.io/badge/folgen-%40yanqingbuilds-0f1419?style=flat-square&amp;labelColor=161b29&amp;logo=x" alt="folgen: @yanqingbuilds"></a>
 </p>
@@ -36,9 +36,9 @@ npx skills add veilo-dev/awesome-agent-rules
 - **Quelldateien:** CLAUDE.md und AGENTS.md jedes Repositorys werden etwa einmal pro Woche neu gelesen
 - **Geprüft wird jedes Mal:** ob die Dateien noch vorhanden sind, ob sich ihr Inhalt geändert hat und welche Lizenz gilt
 - **Automatisch entfernt:** archivierte Repositorys, Repositorys ohne aktuelle Pushes und gelöschte Regeldateien
-- **Aktueller Stand:** Regeln und Repository-Daten vom 2026-12-28
+- **Aktueller Stand:** Regeln und Repository-Daten vom 2026-12-29
 
-Der erste Sterne-Stand wurde am 2026-12-28 erfasst. Veränderungen und Neuzugänge erscheinen hier nach einem späteren Update.
+Der erste Sterne-Stand wurde am 2026-12-29 erfasst. Veränderungen und Neuzugänge erscheinen hier nach einem späteren Update.
 
 ### ⭐ Repositorys mit den meisten Sternen
 
@@ -3102,12 +3102,12 @@ Beschreibt für ein Bun-Monorepo das Routing der Cloudflare Worker, die Import-G
 <tr>
 <td width="240" valign="top"><a href="https://github.com/czlonkowski/n8n-mcp"><img src="assets/previews/200997890921.png" width="220" alt="Vorschau von czlonkowski/n8n-mcp"></a></td>
 <td valign="top"><a name="t-200997890921"></a><a href="https://github.com/czlonkowski/n8n-mcp"><b>czlonkowski/n8n-mcp</b></a><br>
-<sub>📄 CLAUDE.md · TypeScript · 5.5 KB · ⭐ 23.451 · 🕒 Regelstand 2026-12-27 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+<sub>📄 CLAUDE.md + AGENTS.md · TypeScript · 12.6 KB · ⭐ 23.451 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
 Beschreibt die Subsysteme unter src eines n8n-MCP-Servers, verlangt Repository- und Service-Schichten und legt Regeln für Typecheck, Feature-Branches und Commit-Attribution fest.<br>
 <sub><b>Für</b>: TypeScript-Entwickler, die an einem MCP-Server für n8n-Workflow-Tooling arbeiten</sub><br>
 <sub><b>Verbote</b>: Keine direkten Commits auf main, keine Secrets in der öffentlichen Datei, keine Attribution in Quellcode oder Doku, keine dramatischen Formulierungen; Sub-Agenten dürfen weder committen noch pushen oder weitere Agenten starten.</sub><br>
 <sub><b>Prüfbefehl</b>: <code>npm run typecheck</code></sub><br>
-<sub><b>Original lesen</b>: <a href="https://github.com/czlonkowski/n8n-mcp/blob/HEAD/CLAUDE.md">CLAUDE.md</a></sub></td>
+<sub><b>Original lesen</b>: <a href="https://github.com/czlonkowski/n8n-mcp/blob/HEAD/CLAUDE.md">CLAUDE.md</a> · <a href="https://github.com/czlonkowski/n8n-mcp/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/Usagi-org/ai-goofish-monitor"><img src="assets/previews/2001020672081.png" width="220" alt="Vorschau von Usagi-org/ai-goofish-monitor"></a></td>

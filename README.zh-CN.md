@@ -1,6 +1,6 @@
 <a name="top"></a>
 
-<p align="center"><img src="assets/hero-banner.svg" alt="CLAUDE.md 与 AGENTS.md 实战精选：收录 681 个仓库，其中 57 个两种文件都有" width="100%"></p>
+<p align="center"><img src="assets/hero-banner.svg" alt="CLAUDE.md 与 AGENTS.md 实战精选：收录 681 个仓库，其中 58 个两种文件都有" width="100%"></p>
 
 <h1 align="center">CLAUDE.md 与 AGENTS.md 实战精选</h1>
 
@@ -8,9 +8,9 @@
 
 <p align="center">
 <img src="https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E4%BB%93%E5%BA%93-681-2dd4bf?style=flat-square&amp;labelColor=161b29" alt="收录仓库: 681">
-<img src="https://img.shields.io/badge/%E4%B8%A4%E7%A7%8D%E6%96%87%E4%BB%B6%E9%83%BD%E6%9C%89-57-fbbf24?style=flat-square&amp;labelColor=161b29" alt="两种文件都有: 57">
+<img src="https://img.shields.io/badge/%E4%B8%A4%E7%A7%8D%E6%96%87%E4%BB%B6%E9%83%BD%E6%9C%89-58-fbbf24?style=flat-square&amp;labelColor=161b29" alt="两种文件都有: 58">
 <img src="https://img.shields.io/badge/%E6%9D%A5%E6%BA%90%E6%96%87%E4%BB%B6-%E6%AF%8F%E5%91%A8%E5%A4%8D%E6%9F%A5-38bdf8?style=flat-square&amp;labelColor=161b29" alt="来源文件: 每周复查">
-<img src="https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%A3%80%E6%9F%A5-2026--12--28-64748b?style=flat-square&amp;labelColor=161b29" alt="最近检查: 2026-12-28"><br>
+<img src="https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%A3%80%E6%9F%A5-2026--12--29-64748b?style=flat-square&amp;labelColor=161b29" alt="最近检查: 2026-12-29"><br>
 <a href="https://www.veilo.dev/resources/agent-rules"><img src="https://img.shields.io/badge/%E7%BD%91%E7%AB%99-%E5%9C%A8%E7%BA%BF%E7%AD%9B%E9%80%89-a78bfa?style=flat-square&amp;labelColor=161b29" alt="网站: 在线筛选"></a>
 <a href="https://www.veilo.dev/go/x?from=repo_rules_top"><img src="https://img.shields.io/badge/%E5%85%B3%E6%B3%A8-%40yanqingbuilds-0f1419?style=flat-square&amp;labelColor=161b29&amp;logo=x" alt="关注: @yanqingbuilds"></a>
 </p>
@@ -36,9 +36,9 @@ npx skills add veilo-dev/awesome-agent-rules
 - **来源文件：** 每个仓库的 CLAUDE.md 和 AGENTS.md 约每周重读一次
 - **每次检查：** 文件是否还在、内容有没有变化，以及仓库的许可证
 - **自动移除：** 已归档的仓库、长期没有推送的仓库，以及已删除的规则文件
-- **当前数据：** 规则版本与仓库信息截至 2026-12-28
+- **当前数据：** 规则版本与仓库信息截至 2026-12-29
 
-首份星数快照记录于 2026-12-28。之后刷新时，这里会显示星数变化和新收录的仓库。
+首份星数快照记录于 2026-12-29。之后刷新时，这里会显示星数变化和新收录的仓库。
 
 ### ⭐ 星数最高的仓库
 
@@ -3102,12 +3102,12 @@ npx skills add veilo-dev/awesome-agent-rules
 <tr>
 <td width="240" valign="top"><a href="https://github.com/czlonkowski/n8n-mcp"><img src="assets/previews/200997890921.png" width="220" alt="czlonkowski/n8n-mcp 效果预览"></a></td>
 <td valign="top"><a name="t-200997890921"></a><a href="https://github.com/czlonkowski/n8n-mcp"><b>czlonkowski/n8n-mcp</b></a><br>
-<sub>📄 CLAUDE.md · TypeScript · 5.5 KB · ⭐ 23,451 · 🕒 规则版本 2026-12-27 · ⚖️ MIT (一般可商用)</sub><br>
+<sub>📄 CLAUDE.md + AGENTS.md · TypeScript · 12.6 KB · ⭐ 23,451 · 🕒 规则版本 2026-12-28 · ⚖️ MIT (一般可商用)</sub><br>
 梳理一个 n8n MCP 服务器的 src 子系统，要求使用 repository 层和 service 层，并规定类型检查、功能分支和提交署名规则。<br>
 <sub><b>适合</b>：为 n8n 工作流工具开发 MCP 服务器的 TypeScript 开发者</sub><br>
 <sub><b>红线</b>：不得直接提交到 main，公开文件中不得含密钥，源代码和文档内不得署名，不得使用夸张措辞；子智能体不能提交、推送或派生其他子智能体。</sub><br>
 <sub><b>验证命令</b>：<code>npm run typecheck</code></sub><br>
-<sub><b>查看原文件</b>：<a href="https://github.com/czlonkowski/n8n-mcp/blob/HEAD/CLAUDE.md">CLAUDE.md</a></sub></td>
+<sub><b>查看原文件</b>：<a href="https://github.com/czlonkowski/n8n-mcp/blob/HEAD/CLAUDE.md">CLAUDE.md</a> · <a href="https://github.com/czlonkowski/n8n-mcp/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/Usagi-org/ai-goofish-monitor"><img src="assets/previews/2001020672081.png" width="220" alt="Usagi-org/ai-goofish-monitor 效果预览"></a></td>

@@ -10,15 +10,16 @@
  "limits": "No direct commits to main, no secrets in the public file, no attribution inside source or docs, no dramatic wording; sub-agents cannot commit, push or spawn others.",
  "name": "czlonkowski/n8n-mcp",
  "platforms": [],
- "pushed": "2026-12-27",
- "rule_bytes": 5671,
+ "pushed": "2026-12-28",
+ "rule_bytes": 12895,
  "rule_files": [
-  "CLAUDE.md"
+  "CLAUDE.md",
+  "AGENTS.md"
  ],
  "stars": 23451,
  "subs": 1,
- "threads": 3,
+ "threads": 4,
  "url": "https://github.com/czlonkowski/n8n-mcp",
- "users": 1,
+ "users": 2,
  "what": "Maps the src subsystems of an n8n MCP server, requires repository and service layers, and sets typecheck, feature-branch and commit attribution rules."
 }

@@ -1,6 +1,6 @@
 <a name="top"></a>
 
-<p align="center"><img src="assets/hero-banner.svg" alt="CLAUDE.md・AGENTS.md 実例集：収録リポジトリ 681 件、うち両方のファイルがあるもの 57 件" width="100%"></p>
+<p align="center"><img src="assets/hero-banner.svg" alt="CLAUDE.md・AGENTS.md 実例集：収録リポジトリ 681 件、うち両方のファイルがあるもの 58 件" width="100%"></p>
 
 <h1 align="center">CLAUDE.md・AGENTS.md 実例集</h1>
 
@@ -8,9 +8,9 @@
 
 <p align="center">
 <img src="https://img.shields.io/badge/%E5%8F%8E%E9%8C%B2%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA-681-2dd4bf?style=flat-square&amp;labelColor=161b29" alt="収録リポジトリ: 681">
-<img src="https://img.shields.io/badge/%E4%B8%A1%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%82%E3%82%8A-57-fbbf24?style=flat-square&amp;labelColor=161b29" alt="両ファイルあり: 57">
+<img src="https://img.shields.io/badge/%E4%B8%A1%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%82%E3%82%8A-58-fbbf24?style=flat-square&amp;labelColor=161b29" alt="両ファイルあり: 58">
 <img src="https://img.shields.io/badge/%E5%85%83%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB-%E6%AF%8E%E9%80%B1%E5%86%8D%E7%A2%BA%E8%AA%8D-38bdf8?style=flat-square&amp;labelColor=161b29" alt="元ファイル: 毎週再確認">
-<img src="https://img.shields.io/badge/%E6%9C%80%E7%B5%82%E7%A2%BA%E8%AA%8D-2026--12--28-64748b?style=flat-square&amp;labelColor=161b29" alt="最終確認: 2026-12-28"><br>
+<img src="https://img.shields.io/badge/%E6%9C%80%E7%B5%82%E7%A2%BA%E8%AA%8D-2026--12--29-64748b?style=flat-square&amp;labelColor=161b29" alt="最終確認: 2026-12-29"><br>
 <a href="https://www.veilo.dev/resources/agent-rules"><img src="https://img.shields.io/badge/%E3%82%A6%E3%82%A7%E3%83%96%E3%82%B5%E3%82%A4%E3%83%88-%E7%B5%9E%E3%82%8A%E8%BE%BC%E3%81%BF%E6%A4%9C%E7%B4%A2-a78bfa?style=flat-square&amp;labelColor=161b29" alt="ウェブサイト: 絞り込み検索"></a>
 <a href="https://www.veilo.dev/go/x?from=repo_rules_top"><img src="https://img.shields.io/badge/%E3%83%95%E3%82%A9%E3%83%AD%E3%83%BC-%40yanqingbuilds-0f1419?style=flat-square&amp;labelColor=161b29&amp;logo=x" alt="フォロー: @yanqingbuilds"></a>
 </p>
@@ -36,9 +36,9 @@ npx skills add veilo-dev/awesome-agent-rules
 - **元ファイル：** 各リポジトリの CLAUDE.md と AGENTS.md をおよそ週 1 回読み直し
 - **毎回の確認内容：** ファイルの有無、内容の変化、リポジトリのライセンス
 - **自動で除外：** アーカイブ済みのリポジトリ、最近プッシュのないリポジトリ、削除されたルールファイル
-- **現在のデータ：** ルールとリポジトリ情報は 2026-12-28 時点
+- **現在のデータ：** ルールとリポジトリ情報は 2026-12-29 時点
 
-最初のスター数の記録は 2026-12-28 です。以降の更新後、スター数の変化と新規収録がここに表示されます。
+最初のスター数の記録は 2026-12-29 です。以降の更新後、スター数の変化と新規収録がここに表示されます。
 
 ### ⭐ スター数の多いリポジトリ
 
@@ -3102,12 +3102,12 @@ Bun monorepo における Cloudflare Worker のルーティング、アプリと
 <tr>
 <td width="240" valign="top"><a href="https://github.com/czlonkowski/n8n-mcp"><img src="assets/previews/200997890921.png" width="220" alt="czlonkowski/n8n-mcp のプレビュー"></a></td>
 <td valign="top"><a name="t-200997890921"></a><a href="https://github.com/czlonkowski/n8n-mcp"><b>czlonkowski/n8n-mcp</b></a><br>
-<sub>📄 CLAUDE.md · TypeScript · 5.5 KB · ⭐ 23,451 · 🕒 ルール取得日 2026-12-27 · ⚖️ MIT (商用利用は原則可)</sub><br>
+<sub>📄 CLAUDE.md + AGENTS.md · TypeScript · 12.6 KB · ⭐ 23,451 · 🕒 ルール取得日 2026-12-28 · ⚖️ MIT (商用利用は原則可)</sub><br>
 n8n MCP サーバーの src 配下のサブシステムを整理し、repository 層と service 層を義務付け、型チェック、フィーチャーブランチ、コミットの帰属表示のルールを定める。<br>
 <sub><b>対象</b>：n8n ワークフローツール向けの MCP サーバーに携わる TypeScript 開発者</sub><br>
 <sub><b>禁止事項</b>：main への直接コミット、公開ファイルへのシークレット記載、ソースやドキュメント内の帰属表示、大げさな表現は禁止。サブエージェントはコミット、プッシュ、他のサブエージェントの起動が不可。</sub><br>
 <sub><b>検証コマンド</b>：<code>npm run typecheck</code></sub><br>
-<sub><b>原文を読む</b>：<a href="https://github.com/czlonkowski/n8n-mcp/blob/HEAD/CLAUDE.md">CLAUDE.md</a></sub></td>
+<sub><b>原文を読む</b>：<a href="https://github.com/czlonkowski/n8n-mcp/blob/HEAD/CLAUDE.md">CLAUDE.md</a> · <a href="https://github.com/czlonkowski/n8n-mcp/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/Usagi-org/ai-goofish-monitor"><img src="assets/previews/2001020672081.png" width="220" alt="Usagi-org/ai-goofish-monitor のプレビュー"></a></td>
