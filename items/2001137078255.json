@@ -1,0 +1,25 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a TypeScript code-intelligence library, CLI and MCP server.",
+ "hardware": "CLAUDE.md + AGENTS.md · TypeScript · 54.7 KB",
+ "id": "2001137078255",
+ "install": "npm test",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No indexing imports in the main entry file; no error flags for recoverable MCP cases; no duplicated tool guidance; no retrieval performance regressions.",
+ "name": "colbymchenry/codegraph",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 55965,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 81025,
+ "subs": 1,
+ "threads": 5,
+ "url": "https://github.com/colbymchenry/codegraph",
+ "users": 2,
+ "what": "Maps CodeGraph's extraction-to-context pipeline and module boundaries, and sets build, asset-copy, installer-test and MCP response rules."
+}

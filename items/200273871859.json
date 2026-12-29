@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to Headscale, a Go Tailscale control server built with Nix.",
+ "hardware": "AGENTS.md · Go · 6.1 KB",
+ "id": "200273871859",
+ "install": "make test",
+ "language": "Go",
+ "license": "BSD-3-Clause",
+ "license_kind": "permissive",
+ "limits": "No skipping pre-commit hooks, editing generated files, importing config from types, DNS, DERP or policy packages, or guessing integration tool flags.",
+ "name": "juanfont/headscale",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 6202,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 47304,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/juanfont/headscale",
+ "users": 1,
+ "what": "Maps Headscale's state, policy and CLI layer boundaries, tag-versus-user node ownership, generated files, and Go test, lint and dependency gates."
+}

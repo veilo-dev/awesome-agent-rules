@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Rust-first CLI with per-agent adapter crates and npm packaging.",
+ "hardware": "AGENTS.md · Rust · 1.1 KB",
+ "id": "200992755069",
+ "install": "",
+ "language": "Rust",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Keep adapter logic out of the npm package; do not hand-edit the generated telemetry Worker schema.",
+ "name": "ccusage/ccusage",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 1077,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 20037,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/ccusage/ccusage",
+ "users": 1,
+ "what": "Maps Rust adapter, shared-crate and npm package boundaries, requires generated telemetry schemas, PR title checks, and co-author credit for reused work."
+}

@@ -1,0 +1,26 @@
+{
+ "cat": "build_test",
+ "for_who": "C#/.NET 10 WinUI maintainers packaging Windows x64 proxy app releases",
+ "hardware": "AGENTS.md · C# · 2.3 KB",
+ "id": "200193681686",
+ "install": "",
+ "language": "C#",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No locally built official packages, manual release creation or manual asset uploads; do not report a release done before verifying CI, visibility and both attachments.",
+ "name": "netchx/netch",
+ "platforms": [
+  "Windows"
+ ],
+ "pushed": "2026-12-28",
+ "rule_bytes": 2334,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 18016,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/netchx/netch",
+ "users": 1,
+ "what": "Requires tagged releases to be built and published only by GitHub Actions, and sets PowerShell packaging modes, output folder layout and bundled-component checks."
+}

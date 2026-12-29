@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "TypeScript and Bun teams building agent plan-review tools with multiple server runtimes.",
+ "hardware": "AGENTS.md · TypeScript · 7.6 KB",
+ "id": "2001123956658",
+ "install": "bun run --cwd apps/review build && bun run build:hook && bun run build:opencode",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No rebasing or force pushes on shared branches, AI attribution, concurrency caps, unapproved Inbox shortcuts, or tests using real user data, browsers or GitHub CLI.",
+ "name": "backnotprop/plannotator",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 7783,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 17767,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/backnotprop/plannotator",
+ "users": 1,
+ "what": "Forbids added UX friction, tests touching real user data, and shared-branch rebases; requires mirrored Bun and Pi server changes and a fixed build order."
+}

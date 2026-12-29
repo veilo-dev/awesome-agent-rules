@@ -1,0 +1,26 @@
+{
+ "cat": "build_test",
+ "for_who": "React charting library contributors watching bundle size, performance and visual regressions.",
+ "hardware": "AGENTS.md · TypeScript · 6.0 KB",
+ "id": "20040345658",
+ "install": "npm run test -- path/to/TestFile.spec.tsx",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No installs inside www, no hardcoded strings or formats, no import-time side effects, no throwaway benchmarks, no committed test reports, visual tests only via Docker.",
+ "name": "recharts/recharts",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-28",
+ "rule_bytes": 6142,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 27962,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/recharts/recharts",
+ "users": 1,
+ "what": "Sets rules for Recharts development: root-only installs, single-file test runs, tree-shaking bundle checks, browser performance reports, and Docker-only visual regression tests."
+}

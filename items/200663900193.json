@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Rust workspaces with Lua plugins that want strict style and simplification rules",
+ "hardware": "AGENTS.md · Rust · 16.5 KB",
+ "id": "200663900193",
+ "install": "stylua --color always --check .",
+ "language": "Rust",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No agent-created issues, pull requests or comments. No unrequested test changes or release builds. No restricted-path visibility or nightly-only features beyond formatting.",
+ "name": "sxyazi/yazi",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 16867,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 44290,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/sxyazi/yazi",
+ "users": 1,
+ "what": "Sets Rust and Lua conventions for a Cargo workspace: module layout, URL versus filesystem backend boundaries, minimal diffs, and per-package check, test and clippy validation."
+}

@@ -1,0 +1,26 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to Omarchy's Bash commands, Quickshell desktop and x86/ARM Linux setup scripts",
+ "hardware": "AGENTS.md · Shell · 19.1 KB",
+ "id": "200994093166",
+ "install": "./test/all",
+ "language": "Shell",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No test windows on the live desktop, no piping test output through filters, no new menu aliases, no moving existing keybindings, no invented platform names.",
+ "name": "omacom/omarchy",
+ "platforms": [
+  "Linux"
+ ],
+ "pushed": "2026-12-28",
+ "rule_bytes": 19609,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 48984,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/omacom/omarchy",
+ "users": 1,
+ "what": "Requires focused shell tests run through headless runners, sets rules for when tests are worth adding, and fixes Bash style, command naming and platform naming."
+}

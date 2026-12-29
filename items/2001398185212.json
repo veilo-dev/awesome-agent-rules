@@ -1,0 +1,29 @@
+{
+ "cat": "architecture",
+ "for_who": "Rust workspace teams building native and WASM desktop apps with coding agents",
+ "hardware": "AGENTS.md · Rust · 11.1 KB",
+ "id": "2001398185212",
+ "install": "cargo xtask ci --quick",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No reading GPL-family source or copying other products, no weakening or skipping tests, no committed secrets; irreversible actions like publishing or merging need operator approval.",
+ "name": "storytold/lightcraft",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows",
+  "Web"
+ ],
+ "pushed": "2026-12-28",
+ "rule_bytes": 11409,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 17208,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/storytold/lightcraft",
+ "users": 1,
+ "what": "Maps layered Rust crates, confines unsafe code to three crates, keeps GUI dependencies in top layers, and sets clean-room, testing and pull request rules."
+}

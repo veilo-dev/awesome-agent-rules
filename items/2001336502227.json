@@ -1,0 +1,26 @@
+{
+ "cat": "workflow",
+ "for_who": "Teams with a live TypeScript product spanning web, desktop, mobile and AI agents.",
+ "hardware": "AGENTS.md · TypeScript · 7.4 KB",
+ "id": "2001336502227",
+ "install": "",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No app code before the server supports it, no breaking released clients or running servers, no mock-heavy tests, no unrequested feature removal, no time estimates.",
+ "name": "CopilotKit/OpenBot",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-28",
+ "rule_bytes": 7576,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 16778,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/CopilotKit/OpenBot",
+ "users": 1,
+ "what": "Requires server-first pull request sequencing for API changes, functional and regression tests, screenshot checks in real browsers, and documentation updates for user-visible changes."
+}

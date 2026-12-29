@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Go contributors to a Docker-based local GitHub Actions runner",
+ "hardware": "AGENTS.md · Go · 6.0 KB",
+ "id": "200163883279",
+ "install": "make test-fast",
+ "language": "Go",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No hand-editing the generated protobuf file; no github.com/pkg/errors, standard log or gotest.tools; cyclomatic complexity capped at 20.",
+ "name": "nektos/act",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 6168,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 73001,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/nektos/act",
+ "users": 1,
+ "what": "Sets make targets, Docker-free short tests versus integration tests, golangci-lint import and complexity rules, and a map of the planner-runner-executor layers."
+}

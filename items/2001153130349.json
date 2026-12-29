@@ -1,0 +1,29 @@
+{
+ "cat": "safety",
+ "for_who": "TypeScript monorepo contributors building web, desktop and mobile coding-agent clients.",
+ "hardware": "AGENTS.md · TypeScript · 20.2 KB",
+ "id": "2001153130349",
+ "install": "vp run check:changed",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No killing processes by name match, no writing the live install, no baked dev origins, no unbounded loops, no editing vendored repos, no unrequested PRs.",
+ "name": "pingdotgg/t3code",
+ "platforms": [
+  "Linux",
+  "Web",
+  "iOS",
+  "Android"
+ ],
+ "pushed": "2026-12-28",
+ "rule_bytes": 20730,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 110465,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/pingdotgg/t3code",
+ "users": 1,
+ "what": "Forbids pattern-based process killing and writes to the live database, requires changes across all clients and providers, and sets scoped pre-push checks."
+}

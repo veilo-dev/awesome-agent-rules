@@ -1,0 +1,28 @@
+{
+ "cat": "workflow",
+ "for_who": "Rust agent-engine maintainers and contributors handling external pull requests",
+ "hardware": "AGENTS.md · Rust · 6.9 KB",
+ "id": "2001137711311",
+ "install": "scripts/check-file-size-budget.py",
+ "language": "Rust",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No new code comments, no source files over 4000 lines, no credentials in Git; publishing and destructive cleanup need separate authority; never run untrusted PR code with elevated triggers.",
+ "name": "codewhale-hq/Codewhale",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-28",
+ "rule_bytes": 7080,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 41315,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/codewhale-hq/Codewhale",
+ "users": 1,
+ "what": "Sets worktree, merge-gate and contributor-credit rules for a Rust agent engine, with contracts for turn ownership, prompt caching, replay logging and file size budgets."
+}

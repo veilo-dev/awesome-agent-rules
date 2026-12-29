@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Maintainers of a Python skill that generates procedural Three.js models for coding agents",
+ "hardware": "CLAUDE.md · Python · 3.3 KB",
+ "id": "2001301140808",
+ "install": "python3 -m unittest discover -s forge/tests -p 'test_*.py'",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No silent mesh or art downloads, no absolute showcase paths, no breaking old sculpt specs without planned migration, no visual claims without verified screenshots.",
+ "name": "img2threejs/img2threejs",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 3413,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 23692,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/img2threejs/img2threejs",
+ "users": 1,
+ "what": "Requires unittest runs, optional showcase typecheck gates, and saved, read-back screenshot comparisons before claiming a Three.js visual reconstruction is complete."
+}

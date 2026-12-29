@@ -1,14 +1,14 @@
 <a name="top"></a>
 
-<p align="center"><img src="assets/hero-banner.svg" alt="CLAUDE.md und AGENTS.md aus der Praxis: 681 Repositorys, davon 58 mit beiden Dateien" width="100%"></p>
+<p align="center"><img src="assets/hero-banner.svg" alt="CLAUDE.md und AGENTS.md aus der Praxis: 799 Repositorys, davon 71 mit beiden Dateien" width="100%"></p>
 
 <h1 align="center">CLAUDE.md und AGENTS.md aus der Praxis</h1>
 
-<p align="center">681 echte CLAUDE.md- und AGENTS.md-Dateien aus Open-Source-Repositorys, deren Lizenz die Nutzung erlaubt, geordnet nach Prüfbefehlen, Architektur, Sicherheitsregeln und Git-Workflows.</p>
+<p align="center">799 echte CLAUDE.md- und AGENTS.md-Dateien aus Open-Source-Repositorys, deren Lizenz die Nutzung erlaubt, geordnet nach Prüfbefehlen, Architektur, Sicherheitsregeln und Git-Workflows.</p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/Repositorys-681-2dd4bf?style=flat-square&amp;labelColor=161b29" alt="Repositorys: 681">
-<img src="https://img.shields.io/badge/mit%20beiden%20Dateien-58-fbbf24?style=flat-square&amp;labelColor=161b29" alt="mit beiden Dateien: 58">
+<img src="https://img.shields.io/badge/Repositorys-799-2dd4bf?style=flat-square&amp;labelColor=161b29" alt="Repositorys: 799">
+<img src="https://img.shields.io/badge/mit%20beiden%20Dateien-71-fbbf24?style=flat-square&amp;labelColor=161b29" alt="mit beiden Dateien: 71">
 <img src="https://img.shields.io/badge/Quelldateien-w%C3%B6chentlich%20gepr%C3%BCft-38bdf8?style=flat-square&amp;labelColor=161b29" alt="Quelldateien: wöchentlich geprüft">
 <img src="https://img.shields.io/badge/zuletzt%20gepr%C3%BCft-2026--12--29-64748b?style=flat-square&amp;labelColor=161b29" alt="zuletzt geprüft: 2026-12-29"><br>
 <a href="https://www.veilo.dev/resources/agent-rules"><img src="https://img.shields.io/badge/Website-suchen%20und%20filtern-a78bfa?style=flat-square&amp;labelColor=161b29" alt="Website: suchen und filtern"></a>
@@ -44,6 +44,9 @@ Der erste Sterne-Stand wurde am 2026-12-29 erfasst. Veränderungen und Neuzugän
 
 <table>
 <tr>
+<td width="25%" valign="top"><a href="https://github.com/openclaw/openclaw"><img src="assets/previews/2001103012935.png" width="190" alt="Vorschau von openclaw/openclaw"></a><br>
+<a href="https://github.com/openclaw/openclaw"><b>openclaw/openclaw</b></a><br>
+<sub>📄 AGENTS.md · TypeScript · 10.3 KB</sub></td>
 <td width="25%" valign="top"><a href="https://github.com/mattpocock/skills"><img src="assets/previews/2001148788086.png" width="190" alt="Vorschau von mattpocock/skills"></a><br>
 <a href="https://github.com/mattpocock/skills"><b>mattpocock/skills</b></a><br>
 <sub>📄 AGENTS.md · Shell · 4.1 KB</sub></td>
@@ -53,11 +56,11 @@ Der erste Sterne-Stand wurde am 2026-12-29 erfasst. Veränderungen und Neuzugän
 <td width="25%" valign="top"><a href="https://github.com/deepseek-ai/deepseek-harness"><img src="assets/previews/2001333065091.png" width="190" alt="Vorschau von deepseek-ai/deepseek-harness"></a><br>
 <a href="https://github.com/deepseek-ai/deepseek-harness"><b>deepseek-ai/deepseek-harness</b></a><br>
 <sub>📄 AGENTS.md · TypeScript · 16.1 KB</sub></td>
+</tr>
+<tr>
 <td width="25%" valign="top"><a href="https://github.com/react/react"><img src="assets/previews/20010270250.png" width="190" alt="Vorschau von react/react"></a><br>
 <a href="https://github.com/react/react"><b>react/react</b></a><br>
 <sub>📄 CLAUDE.md · JavaScript · 0.4 KB</sub></td>
-</tr>
-<tr>
 <td width="25%" valign="top"><a href="https://github.com/anomalyco/opencode"><img src="assets/previews/200975734319.png" width="190" alt="Vorschau von anomalyco/opencode"></a><br>
 <a href="https://github.com/anomalyco/opencode"><b>anomalyco/opencode</b></a><br>
 <sub>📄 AGENTS.md · Rust · 21.0 KB</sub></td>
@@ -67,9 +70,6 @@ Der erste Sterne-Stand wurde am 2026-12-29 erfasst. Veränderungen und Neuzugän
 <td width="25%" valign="top"><a href="https://github.com/DietrichGebert/ponytail"><img src="assets/previews/2001266797999.png" width="190" alt="Vorschau von DietrichGebert/ponytail"></a><br>
 <a href="https://github.com/DietrichGebert/ponytail"><b>DietrichGebert/ponytail</b></a><br>
 <sub>📄 AGENTS.md · JavaScript · 2.7 KB</sub></td>
-<td width="25%" valign="top"><a href="https://github.com/stablyai/orca"><img src="assets/previews/2001183888342.png" width="190" alt="Vorschau von stablyai/orca"></a><br>
-<a href="https://github.com/stablyai/orca"><b>stablyai/orca</b></a><br>
-<sub>📄 AGENTS.md · TypeScript · 5.5 KB</sub></td>
 </tr>
 </table>
 
@@ -77,10 +77,10 @@ Eine Regel gefunden, die du übernehmen möchtest? Ein ⭐ Star hilft anderen, d
 
 ## 📚 Inhalt
 
-- [Build-, Test- und Prüfschleifen](#c-build_test) (173)
-- [Architektur und Modulgrenzen](#c-architecture) (286)
-- [Sicherheitsregeln und verbotene Aktionen](#c-safety) (55)
-- [Git-Workflow und PR-Konventionen](#c-workflow) (167)
+- [Build-, Test- und Prüfschleifen](#c-build_test) (207)
+- [Architektur und Modulgrenzen](#c-architecture) (325)
+- [Sicherheitsregeln und verbotene Aktionen](#c-safety) (69)
+- [Git-Workflow und PR-Konventionen](#c-workflow) (198)
 - [🔍 So kommt eine Regeldatei auf die Liste](#method)
 
 <a name="c-build_test"></a>
@@ -90,9 +90,9 @@ Eine Regel gefunden, die du übernehmen möchtest? Ein ⭐ Star hilft anderen, d
 Tests, Typprüfungen und Builds, die Agents bestehen müssen, bevor sie eine Aufgabe als erledigt melden.
 
 <details>
-<summary>Schnellindex: 173 Repositorys</summary>
+<summary>Schnellindex: 207 Repositorys</summary>
 
-[firecrawl/firecrawl](#t-200787076358) · [stablyai/orca](#t-2001183888342) · [ollama/ollama](#t-200658928958) · [langchain-ai/langchain](#t-200552661142) · [vercel/next.js](#t-20070107786) · [microsoft/generative-ai-for-beginners](#t-200655806940) · [heygen-com/hyperframes](#t-2001177402105) · [microsoft/TypeScript](#t-20020929025) · [fatedier/frp](#t-20048378947) · [microsoft/playwright](#t-200221981891) · [angular/angular](#t-20024195339) · [mui/material-ui](#t-20023083156) · [microsoft/Web-Dev-For-Beginners](#t-200311525798) · [nvm-sh/nvm](#t-200612230) · [astral-sh/uv](#t-200699532645) · [rtk-ai/rtk](#t-2001139971460) · [sveltejs/svelte](#t-20074293321) · [headroomlabs-ai/headroom](#t-2001129940957) · [usestrix/strix](#t-2001032808806) · [abi/screenshot-to-code](#t-200718741813) · [hindsightai/hindsight](#t-2001086419061) · [warpdotdev/warp](#t-200384219990) · [boykopovar/AnyPS5](#t-2001322250666) · [rails/rails](#t-2008514) · [FuelLabs/fuel-core](#t-200290882787) · [WerWolv/ImHex](#t-200311683390) · [justjavac/wechat-miniapp-radar](#t-20068957920) · [JuliaLang/julia](#t-2001644196) · [streamlit/streamlit](#t-200204086862) · [ColorlibHQ/AdminLTE](#t-20015428480) · [ccxt/ccxt](#t-20091253698) · [apache/spark](#t-20017165658) · [lightpanda-io/browser](#t-200598667202) · [agno-agi/agno](#t-200488641606) · [lfnovo/open-notebook](#t-200876286167) · [nushell/nushell](#t-200186024298) · [halo-dev/halo](#t-200126178683) · [sgl-project/sglang](#t-200740303686) · [microsoft/Data-Science-For-Beginners](#t-200344191198) · [mukul975/Anthropic-Cybersecurity-Skills](#t-2001166506614) · [netty/netty](#t-2001064563) · [tinygrad/tinygrad](#t-200305144746) · [qier222/YesPlayMusic](#t-200302603001) · [binarywang/WxJava](#t-20049122742) · [labstack/echo](#t-20031504491) · [grafana/k6](#t-20054400687) · [jumpserver/jumpserver](#t-20021484781) · [QwenLM/qwen-code](#t-2001008713177) · [GoogleChrome/lighthouse](#t-20053370988) · [statelyai/xstate](#t-20042455934) · [sampotts/plyr](#t-20030794868) · [gastownhall/beads](#t-2001074561042) · [pmndrs/react-spring](#t-200124257233) · [reflex-dev/reflex](#t-200557075997) · [BloopAI/vibe-kanban](#t-2001002125012) · [voideditor/void](#t-200855528273) · [Kilo-Org/kilocode](#t-200946087422) · [locustio/locust](#t-2001377867) · [valkey-io/valkey](#t-200775743011) · [LazyVim/LazyVim](#t-200583706111) · [element-plus/element-plus](#t-200281319253) · [icsharpcode/ILSpy](#t-2001327739) · [angular/angular-cli](#t-20036891867) · [bazelbuild/bazel](#t-20020773773) · [pulumi/pulumi](#t-20072477752) · [Droid-Deck/DroidDeck](#t-2001385776214) · [zloirock/core-js](#t-20011481338) · [Dao-AILab/flash-attention](#t-200494232964) · [lvgl/lvgl](#t-20060667730) · [modelcontextprotocol/python-sdk](#t-200862584018) · [nextai-translator/nextai-translator](#t-200609416865) · [simdjson/simdjson](#t-200126412363) · [argoproj/argo-cd](#t-200120896210) · [magicuidesign/magicui](#t-200658921780) · [air-verse/air](#t-200106704041) · [oxc-project/oxc](#t-200599431918) · [steipete/CodexBar](#t-2001097695258) · [mochajs/mocha](#t-2001451352) · [anthropics/claude-quickstarts](#t-200849553306) · [open-ani/animeko](#t-200519845229) · [palantir/blueprint](#t-20071939872) · [QwikDev/qwik](#t-200368917877) · [onnx/onnx](#t-200102692863) · [SBoudrias/Inquirer.js](#t-20010114077) · [xtermjs/xterm.js](#t-20018068542) · [voyager-crew/voyager](#t-2001069943001) · [sveltejs/kit](#t-200304344049) · [google/filament](#t-200143455116) · [NVIDIA/auto-ontology](#t-2001222953295) · [keploy/keploy](#t-200449649393) · [eosphoros-ai/DB-GPT](#t-200627480054) · [decaporg/decap-cms](#t-20029514104) · [robbietilton/Compositor](#t-2001373614120) · [kajisho5/ffmpeg-skill](#t-2001356077516) · [opf/openproject](#t-2006899875) · [arc53/DocsGPT](#t-200596516907) · [langchain-ai/langchainjs](#t-200598342280) · [gnachman/iTerm2](#t-2001580036) · [vitest-dev/vitest](#t-200434708679) · [flet-dev/flet](#t-200473670467) · [sindresorhus/type-fest](#t-200175398594) · [baomidou/mybatis-plus](#t-20065987043) · [joewalnes/websocketd](#t-2008201256) · [rust-lang/rust-analyzer](#t-200115039706) · [triggerdotdev/trigger.dev](#t-200572570113) · [tikv/tikv](#t-20048833910) · [apple/foundationdb](#t-200114187903) · [graphql/graphiql](#t-20040518025) · [quickemu-project/quickemu](#t-200247567645) · [vercel/vercel](#t-20067753070) · [vibrantlabsai/ragas](#t-200637924634) · [liketrek/TREK](#t-2001186219527) · [ai-shifu/ChatALL](#t-200625187946) · [Anionex/banana-slides](#t-2001106663535) · [livekit/agents](#t-200707441527) · [apache/hadoop](#t-20023418517) · [TanStack/router](#t-200165670309) · [xcanwin/KeepChatGPT](#t-200620458878) · [567-labs/instructor](#t-200653589102) · [rolldown/rolldown](#t-200693187866) · [apache/tvm](#t-20070746484) · [glideapps/quicktype](#t-20097062850) · [blackboardsh/electrobun](#t-200764419211) · [humanlayer/humanlayer](#t-200838542536) · [cloudflare/quiche](#t-200150891532) · [webpro-nl/knip](#t-200545508308) · [kornia/kornia](#t-200145693916) · [cobusgreyling/loop-engineering](#t-2001263648864) · [simonw/datasette](#t-200107914493) · [mui/base-ui](#t-200762289766) · [meta/hermes](#t-200154201259) · [QuipNetwork/ethereum-sdk](#t-200967181602) · [hashicorp/terraform-provider-aws](#t-20093444615) · [nicolaka/netshoot](#t-20066426242) · [microsoft/fluentui-system-icons](#t-200263452252) · [47ng/nuqs](#t-200262932920) · [MudBlazor/MudBlazor](#t-200288428676) · [serbanghita/Mobile-Detect](#t-2005627682) · [rolling-scopes/rsschool-app](#t-200134417832) · [anthropics/claude-for-legal](#t-2001217153065) · [apache/cassandra](#t-200206424) · [webdriverio/webdriverio](#t-2002296970) · [apache/seatunnel](#t-20099412308) · [darknessomi/musicbox](#t-20022628919) · [falconry/falcon](#t-2007040500) · [xorbitsai/inference](#t-200653496050) · [miurla/morphic](#t-200782539945) · [kata-containers/kata-containers](#t-200113404957) · [OutlineFoundation/outline-apps](#t-200125118418) · [tsparticles/tsparticles](#t-200238514517) · [Nutlope/aicommits](#t-200601399291) · [evilmartians/lefthook](#t-200169250119) · [ever-co/gauzy](#t-200189829392) · [gosom/google-maps-scraper](#t-200631285104) · [kean/Nuke](#t-20032012751) · [harbor-framework/harbor](#t-2001032170083) · [mediaelement/mediaelement](#t-200802006) · [vudovn/ag-kit](#t-2001134109950) · [stride3d/stride](#t-200136570231) · [arktypeio/arktype](#t-200193156479) · [tabulator-tables/tabulator](#t-20044867148) · [midwayjs/midway](#t-200140669486) · [guardrails-ai/guardrails](#t-200594609262) · [Human-Agent-Society/reef](#t-2001351879111) · [ninenines/cowboy](#t-2001460612) · [lance-format/lance](#t-200511691380) · [Anil-matcha/suparagent](#t-200645381450) · [hathach/tinyusb](#t-2006860771) · [lewis6991/gitsigns.nvim](#t-200305073313) · [wasm-bindgen/wasm-pack](#t-200121253762) · [peetzweg/opendisplay](#t-2001264883757) · [oppia/oppia](#t-20040687563) · [marionettejs/marionette](#t-2002965621)
+[firecrawl/firecrawl](#t-200787076358) · [stablyai/orca](#t-2001183888342) · [ollama/ollama](#t-200658928958) · [langchain-ai/langchain](#t-200552661142) · [yangshun/tech-interview-handbook](#t-20062607227) · [vercel/next.js](#t-20070107786) · [microsoft/PowerToys](#t-200184456251) · [react/react-native](#t-20029028775) · [microsoft/generative-ai-for-beginners](#t-200655806940) · [heygen-com/hyperframes](#t-2001177402105) · [microsoft/TypeScript](#t-20020929025) · [fatedier/frp](#t-20048378947) · [denoland/deno](#t-200133442384) · [microsoft/playwright](#t-200221981891) · [angular/angular](#t-20024195339) · [mui/material-ui](#t-20023083156) · [microsoft/Web-Dev-For-Beginners](#t-200311525798) · [nvm-sh/nvm](#t-200612230) · [astral-sh/uv](#t-200699532645) · [rtk-ai/rtk](#t-2001139971460) · [sveltejs/svelte](#t-20074293321) · [microsoft/ai-agents-for-beginners](#t-200895508656) · [headroomlabs-ai/headroom](#t-2001129940957) · [usestrix/strix](#t-2001032808806) · [abi/screenshot-to-code](#t-200718741813) · [hindsightai/hindsight](#t-2001086419061) · [nektos/act](#t-200163883279) · [cline/cline](#t-200824874689) · [warpdotdev/warp](#t-200384219990) · [ghostty-org/ghostty](#t-200475553026) · [makeplane/plane](#t-200568098118) · [boykopovar/AnyPS5](#t-2001322250666) · [K-Dense-AI/scientific-agent-skills](#t-2001079456184) · [rails/rails](#t-2008514) · [FuelLabs/fuel-core](#t-200290882787) · [WerWolv/ImHex](#t-200311683390) · [justjavac/wechat-miniapp-radar](#t-20068957920) · [JuliaLang/julia](#t-2001644196) · [omacom/omarchy](#t-200994093166) · [exo-explore/exo](#t-200819554665) · [streamlit/streamlit](#t-200204086862) · [Leaflet/Leaflet](#t-200931135) · [ColorlibHQ/AdminLTE](#t-20015428480) · [SunshineStream/Sunshine](#t-200438803890) · [ccxt/ccxt](#t-20091253698) · [pyenv/pyenv](#t-2005625464) · [apache/spark](#t-20017165658) · [lightpanda-io/browser](#t-200598667202) · [agno-agi/agno](#t-200488641606) · [lfnovo/open-notebook](#t-200876286167) · [nushell/nushell](#t-200186024298) · [gofiber/fiber](#t-200234231371) · [halo-dev/halo](#t-200126178683) · [sgl-project/sglang](#t-200740303686) · [microsoft/Data-Science-For-Beginners](#t-200344191198) · [vlang/v](#t-200169677297) · [mukul975/Anthropic-Cybersecurity-Skills](#t-2001166506614) · [veggiemonk/awesome-docker](#t-20024297122) · [lerna/lerna](#t-20047394776) · [netty/netty](#t-2001064563) · [tinygrad/tinygrad](#t-200305144746) · [qier222/YesPlayMusic](#t-200302603001) · [telegramdesktop/tdesktop](#t-20019374812) · [getzep/graphiti](#t-200840056306) · [binarywang/WxJava](#t-20049122742) · [labstack/echo](#t-20031504491) · [grafana/k6](#t-20054400687) · [jumpserver/jumpserver](#t-20021484781) · [QwenLM/qwen-code](#t-2001008713177) · [GoogleChrome/lighthouse](#t-20053370988) · [statelyai/xstate](#t-20042455934) · [sampotts/plyr](#t-20030794868) · [gastownhall/beads](#t-2001074561042) · [grafana/loki](#t-200129717717) · [pmndrs/react-spring](#t-200124257233) · [reflex-dev/reflex](#t-200557075997) · [BloopAI/vibe-kanban](#t-2001002125012) · [voideditor/void](#t-200855528273) · [Kilo-Org/kilocode](#t-200946087422) · [locustio/locust](#t-2001377867) · [valkey-io/valkey](#t-200775743011) · [LazyVim/LazyVim](#t-200583706111) · [recharts/recharts](#t-20040345658) · [element-plus/element-plus](#t-200281319253) · [icsharpcode/ILSpy](#t-2001327739) · [angular/angular-cli](#t-20036891867) · [bazelbuild/bazel](#t-20020773773) · [pulumi/pulumi](#t-20072477752) · [Droid-Deck/DroidDeck](#t-2001385776214) · [zloirock/core-js](#t-20011481338) · [Dao-AILab/flash-attention](#t-200494232964) · [lvgl/lvgl](#t-20060667730) · [modelcontextprotocol/python-sdk](#t-200862584018) · [nextai-translator/nextai-translator](#t-200609416865) · [simdjson/simdjson](#t-200126412363) · [argoproj/argo-cd](#t-200120896210) · [magicuidesign/magicui](#t-200658921780) · [air-verse/air](#t-200106704041) · [Vonng/ddia](#t-200120710644) · [oxc-project/oxc](#t-200599431918) · [steipete/CodexBar](#t-2001097695258) · [1Panel-dev/MaxKB](#t-200691347156) · [img2threejs/img2threejs](#t-2001301140808) · [livewire/livewire](#t-200170355508) · [vectordotdev/vector](#t-200146327667) · [mochajs/mocha](#t-2001451352) · [anthropics/claude-quickstarts](#t-200849553306) · [open-ani/animeko](#t-200519845229) · [palantir/blueprint](#t-20071939872) · [QwikDev/qwik](#t-200368917877) · [onnx/onnx](#t-200102692863) · [SBoudrias/Inquirer.js](#t-20010114077) · [xtermjs/xterm.js](#t-20018068542) · [voyager-crew/voyager](#t-2001069943001) · [sveltejs/kit](#t-200304344049) · [google/filament](#t-200143455116) · [NVIDIA/auto-ontology](#t-2001222953295) · [keploy/keploy](#t-200449649393) · [eosphoros-ai/DB-GPT](#t-200627480054) · [decaporg/decap-cms](#t-20029514104) · [robbietilton/Compositor](#t-2001373614120) · [swoole/swoole-src](#t-2005133949) · [kajisho5/ffmpeg-skill](#t-2001356077516) · [sqlc-dev/sqlc](#t-200193160679) · [opf/openproject](#t-2006899875) · [arc53/DocsGPT](#t-200596516907) · [langchain-ai/langchainjs](#t-200598342280) · [gnachman/iTerm2](#t-2001580036) · [RightNow-AI/openfang](#t-2001166139870) · [netchx/netch](#t-200193681686) · [vitest-dev/vitest](#t-200434708679) · [flet-dev/flet](#t-200473670467) · [sindresorhus/type-fest](#t-200175398594) · [baomidou/mybatis-plus](#t-20065987043) · [joewalnes/websocketd](#t-2008201256) · [rust-lang/rust-analyzer](#t-200115039706) · [triggerdotdev/trigger.dev](#t-200572570113) · [tikv/tikv](#t-20048833910) · [apple/foundationdb](#t-200114187903) · [graphql/graphiql](#t-20040518025) · [quickemu-project/quickemu](#t-200247567645) · [vercel/vercel](#t-20067753070) · [kubernetes/kops](#t-20062091339) · [vibrantlabsai/ragas](#t-200637924634) · [scalar/scalar](#t-200679280065) · [liketrek/TREK](#t-2001186219527) · [ai-shifu/ChatALL](#t-200625187946) · [Anionex/banana-slides](#t-2001106663535) · [livekit/agents](#t-200707441527) · [apache/hadoop](#t-20023418517) · [TanStack/router](#t-200165670309) · [xcanwin/KeepChatGPT](#t-200620458878) · [567-labs/instructor](#t-200653589102) · [rolldown/rolldown](#t-200693187866) · [apache/tvm](#t-20070746484) · [glideapps/quicktype](#t-20097062850) · [blackboardsh/electrobun](#t-200764419211) · [humanlayer/humanlayer](#t-200838542536) · [cloudflare/quiche](#t-200150891532) · [webpro-nl/knip](#t-200545508308) · [kornia/kornia](#t-200145693916) · [cobusgreyling/loop-engineering](#t-2001263648864) · [simonw/datasette](#t-200107914493) · [mui/base-ui](#t-200762289766) · [meta/hermes](#t-200154201259) · [QuipNetwork/ethereum-sdk](#t-200967181602) · [hashicorp/terraform-provider-aws](#t-20093444615) · [nicolaka/netshoot](#t-20066426242) · [microsoft/fluentui-system-icons](#t-200263452252) · [47ng/nuqs](#t-200262932920) · [MudBlazor/MudBlazor](#t-200288428676) · [serbanghita/Mobile-Detect](#t-2005627682) · [rolling-scopes/rsschool-app](#t-200134417832) · [anthropics/claude-for-legal](#t-2001217153065) · [apache/cassandra](#t-200206424) · [webdriverio/webdriverio](#t-2002296970) · [apache/seatunnel](#t-20099412308) · [darknessomi/musicbox](#t-20022628919) · [falconry/falcon](#t-2007040500) · [xorbitsai/inference](#t-200653496050) · [miurla/morphic](#t-200782539945) · [kata-containers/kata-containers](#t-200113404957) · [OutlineFoundation/outline-apps](#t-200125118418) · [tsparticles/tsparticles](#t-200238514517) · [Nutlope/aicommits](#t-200601399291) · [evilmartians/lefthook](#t-200169250119) · [ever-co/gauzy](#t-200189829392) · [gosom/google-maps-scraper](#t-200631285104) · [kean/Nuke](#t-20032012751) · [harbor-framework/harbor](#t-2001032170083) · [mediaelement/mediaelement](#t-200802006) · [vudovn/ag-kit](#t-2001134109950) · [stride3d/stride](#t-200136570231) · [arktypeio/arktype](#t-200193156479) · [tabulator-tables/tabulator](#t-20044867148) · [midwayjs/midway](#t-200140669486) · [guardrails-ai/guardrails](#t-200594609262) · [Human-Agent-Society/reef](#t-2001351879111) · [ninenines/cowboy](#t-2001460612) · [lance-format/lance](#t-200511691380) · [Anil-matcha/suparagent](#t-200645381450) · [hathach/tinyusb](#t-2006860771) · [lewis6991/gitsigns.nvim](#t-200305073313) · [wasm-bindgen/wasm-pack](#t-200121253762) · [peetzweg/opendisplay](#t-2001264883757) · [oppia/oppia](#t-20040687563) · [marionettejs/marionette](#t-2002965621)
 
 </details>
 
@@ -138,6 +138,17 @@ Verlangt ein uv-Setup pro Paket, make-test- und Lint-Gates, mypy-Typprüfungen, 
 <sub><b>Original lesen</b>: <a href="https://github.com/langchain-ai/langchain/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/yangshun/tech-interview-handbook"><img src="assets/previews/20062607227.png" width="220" alt="Vorschau von yangshun/tech-interview-handbook"></a></td>
+<td valign="top"><a name="t-20062607227"></a><a href="https://github.com/yangshun/tech-interview-handbook"><b>yangshun/tech-interview-handbook</b></a><br>
+<sub>📄 AGENTS.md · TypeScript · 4.1 KB · ⭐ 144.116 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verlangt die Vite+-CLI `vp` für Abhängigkeiten, Entwicklung, Build und Tests sowie Format-, Lint-, Typ- und Testprüfungen zur Validierung von Änderungen.<br>
+<sub><b>Für</b>: TypeScript-Webprojekte mit der einheitlichen Toolchain Vite+</sub><br>
+<sub><b>Läuft auf</b>: Web</sub><br>
+<sub><b>Verbote</b>: Keine direkte Nutzung von pnpm, npm oder Yarn; keine separate Installation von Vitest, Oxlint, Oxfmt oder tsdown; Importe aus vite-plus statt aus vite oder vitest.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>vp check</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/yangshun/tech-interview-handbook/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/vercel/next.js"><img src="assets/previews/20070107786.png" width="220" alt="Vorschau von vercel/next.js"></a></td>
 <td valign="top"><a name="t-20070107786"></a><a href="https://github.com/vercel/next.js"><b>vercel/next.js</b></a><br>
 <sub>📄 AGENTS.md · JavaScript · 33.1 KB · ⭐ 144.012 · 🕒 Regelstand 2026-12-25 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
@@ -146,6 +157,27 @@ Legt pnpm-Befehle für Build, Watch, Lint und modusspezifische Tests im Next.js-
 <sub><b>Verbote</b>: Keine Secrets oder Vercel-Interna in öffentlichen Inhalten, keine `as any`-Casts, keine von Agents verfassten Beschreibungen für Fork-PRs, keine ungeprüfte Übernahme von PRs.</sub><br>
 <sub><b>Prüfbefehl</b>: <code>pnpm lint &amp;&amp; pnpm types</code></sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/vercel/next.js/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/microsoft/PowerToys"><img src="assets/previews/200184456251.png" width="220" alt="Vorschau von microsoft/PowerToys"></a></td>
+<td valign="top"><a name="t-200184456251"></a><a href="https://github.com/microsoft/PowerToys"><b>microsoft/PowerToys</b></a><br>
+<sub>📄 AGENTS.md · C · 8.5 KB · ⭐ 142.878 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verlangt vor dem Testen skriptgesteuerte Builds mit Exit-Code 0, VS Test Explorer oder vstest statt dotnet test und von Menschen verfasste Pull-Request-Beschreibungen.<br>
+<sub><b>Für</b>: Mitwirkende, die mit KI-Agents an den Windows-Desktop-Utilities in C++/C# von PowerToys arbeiten</sub><br>
+<sub><b>Läuft auf</b>: Windows</sub><br>
+<sub><b>Verbote</b>: Kein von Agents verfasster sichtbarer PR-Text, kein dotnet test, keine einseitigen Änderungen am IPC/JSON-Vertrag, keine nicht genehmigten Drittanbieter-Abhängigkeiten, kein übermäßiges Logging im Hot Path.</sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/microsoft/PowerToys/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/react/react-native"><img src="assets/previews/20029028775.png" width="220" alt="Vorschau von react/react-native"></a></td>
+<td valign="top"><a name="t-20029028775"></a><a href="https://github.com/react/react-native"><b>react/react-native</b></a><br>
+<sub>📄 AGENTS.md · C++ · 10.1 KB · ⭐ 127.228 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verlangt Jest- oder Fantom-Tests, Lint-, Flow- und Formatprüfungen, neu generierte API-Snapshots und bei Änderungen am Android-Networking den Nachweis der Kompatibilität mit OkHttp 3 und 5.<br>
+<sub><b>Für</b>: React-Native-Mitwirkende, die JavaScript-, C++-, Android- oder Apple-Code im Monorepo ändern</sub><br>
+<sub><b>Läuft auf</b>: macOS, iOS, Android</sub><br>
+<sub><b>Verbote</b>: Kein manuelles Bearbeiten generierter Ausgaben, keine Commits durch die Installation verursachter Dateiänderungen, keine sachfremden Refactorings oder Dependency-Updates, keine erst nach OkHttp 3 eingeführten APIs und kein okhttp-urlconnection in den Android-Hauptquellen.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>yarn lint &amp;&amp; yarn flow-check</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/react/react-native/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/microsoft/generative-ai-for-beginners"><img src="assets/previews/200655806940.png" width="220" alt="Vorschau von microsoft/generative-ai-for-beginners"></a></td>
@@ -186,6 +218,17 @@ Listet Make-Targets zum Bauen von frps und frpc, für Unit-, End-to-End- und Ben
 <sub><b>Für</b>: Mitwirkende und Coding-Agents, die an der Go-Codebasis von frp arbeiten</sub><br>
 <sub><b>Prüfbefehl</b>: <code>make alltest</code></sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/fatedier/frp/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/denoland/deno"><img src="assets/previews/200133442384.png" width="220" alt="Vorschau von denoland/deno"></a></td>
+<td valign="top"><a name="t-200133442384"></a><a href="https://github.com/denoland/deno"><b>denoland/deno</b></a><br>
+<sub>📄 CLAUDE.md · Rust · 11.6 KB · ⭐ 109.073 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verlangt Format- und Lint-Skripte vor Commits, führt Unit-Tests ausschließlich über cargo aus und beschreibt die Verzeichnisse für CLI, Runtime, Extensions und Spec-Tests.<br>
+<sub><b>Für</b>: Mitwirkende an der Rust-Runtime und CLI von Deno, die Code oder Tests ändern</sub><br>
+<sub><b>Läuft auf</b>: macOS, Linux</sub><br>
+<sub><b>Verbote</b>: Keine Force-Pushes auf Pull Requests, keine themenfremden Änderungen in einem PR und keine direkte Ausführung von Unit-Tests mit dem test-Befehl des gebauten Binarys.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>./tools/format.js &amp;&amp; ./tools/lint.js</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/denoland/deno/blob/HEAD/CLAUDE.md">CLAUDE.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/microsoft/playwright"><img src="assets/previews/200221981891.png" width="220" alt="Vorschau von microsoft/playwright"></a></td>
@@ -273,6 +316,16 @@ Verlangt die vollständige Testsuite vor jedem PR und legt pnpm-Befehle für tes
 <sub><b>Original lesen</b>: <a href="https://github.com/sveltejs/svelte/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/microsoft/ai-agents-for-beginners"><img src="assets/previews/200895508656.png" width="220" alt="Vorschau von microsoft/ai-agents-for-beginners"></a></td>
+<td valign="top"><a name="t-200895508656"></a><a href="https://github.com/microsoft/ai-agents-for-beginners"><b>microsoft/ai-agents-for-beginners</b></a><br>
+<sub>📄 AGENTS.md · Jupyter Notebook · 11.3 KB · ⭐ 84.030 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Legt das Python-3.12-Setup, manuelle Prüfungen der Notebook-Ausführung, Smoke-Tests für gehostete Agents, die Ordnerstruktur der Lektionen sowie Regeln für Titel und Dateien von Pull Requests fest.<br>
+<sub><b>Für</b>: Mitwirkende an Python-Notebook-Kursen mit Microsoft Agent Framework und Foundry</sub><br>
+<sub><b>Läuft auf</b>: Windows</sub><br>
+<sub><b>Verbote</b>: Keine Dateien mit Umgebungs-Secrets, virtuellen Umgebungen oder Cache-Ordner committen; temporäre Dateien und Backup-Notebooks vor dem Einreichen entfernen.</sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/microsoft/ai-agents-for-beginners/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/headroomlabs-ai/headroom"><img src="assets/previews/2001129940957.png" width="220" alt="Vorschau von headroomlabs-ai/headroom"></a></td>
 <td valign="top"><a name="t-2001129940957"></a><a href="https://github.com/headroomlabs-ai/headroom"><b>headroomlabs-ai/headroom</b></a><br>
 <sub>📄 AGENTS.md · Python · 3.4 KB · ⭐ 82.538 · 🕒 Regelstand 2026-12-26 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
@@ -313,6 +366,27 @@ Verlangt Lint-Läufe, Code-Review vor dem Push, Tests des Modellverhaltens mit e
 <sub><b>Original lesen</b>: <a href="https://github.com/hindsightai/hindsight/blob/HEAD/CLAUDE.md">CLAUDE.md</a></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/nektos/act"><img src="assets/previews/200163883279.png" width="220" alt="Vorschau von nektos/act"></a></td>
+<td valign="top"><a name="t-200163883279"></a><a href="https://github.com/nektos/act"><b>nektos/act</b></a><br>
+<sub>📄 AGENTS.md · Go · 6.0 KB · ⭐ 73.001 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Legt make-Targets, Docker-freie Kurztests gegenüber Integrationstests sowie golangci-lint-Regeln für Imports und Komplexität fest und beschreibt die Schichten planner, runner und executor.<br>
+<sub><b>Für</b>: Go-Entwickelnde mit Beiträgen zu einem Docker-basierten lokalen GitHub-Actions-Runner</sub><br>
+<sub><b>Verbote</b>: Kein manuelles Bearbeiten der generierten protobuf-Datei; kein github.com/pkg/errors, Standard-log oder gotest.tools; zyklomatische Komplexität auf 20 begrenzt.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>make test-fast</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/nektos/act/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/cline/cline"><img src="assets/previews/200824874689.png" width="220" alt="Vorschau von cline/cline"></a></td>
+<td valign="top"><a name="t-200824874689"></a><a href="https://github.com/cline/cline"><b>cline/cline</b></a><br>
+<sub>📄 AGENTS.md · TypeScript · 5.3 KB · ⭐ 72.333 · 🕒 Regelstand 2026-12-28 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Schreibt Bun statt npm, yarn oder pnpm vor, verlangt einen Rebuild der SDK-Pakete vor CLI- oder SDK-Tests und legt Build- und Testbefehle für CLI-, VS-Code- und Desktop-Apps fest.<br>
+<sub><b>Für</b>: Mitwirkende und Cloud-Agents, die an einem Bun-basierten TypeScript-Monorepo mit VS-Code-Extension arbeiten</sub><br>
+<sub><b>Läuft auf</b>: Linux</sub><br>
+<sub><b>Verbote</b>: Kein npm, yarn oder pnpm. Keine Changeset-Dateien und keine Changelog-Einträge pro PR; Release Notes werden zum Release-Zeitpunkt geschrieben.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>bun run build:sdk</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/cline/cline/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/warpdotdev/warp"><img src="assets/previews/200384219990.png" width="220" alt="Vorschau von warpdotdev/warp"></a></td>
 <td valign="top"><a name="t-200384219990"></a><a href="https://github.com/warpdotdev/warp"><b>warpdotdev/warp</b></a><br>
 <sub>📄 AGENTS.md · Rust · 19.3 KB · ⭐ 66.422 · 🕒 Regelstand 2026-12-25 · ⚖️ AGPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
@@ -324,6 +398,27 @@ Legt eine feste Validierungsreihenfolge aus gezieltem nextest, Clippy und Format
 <sub><b>Original lesen</b>: <a href="https://github.com/warpdotdev/warp/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/ghostty-org/ghostty"><img src="assets/previews/200475553026.png" width="220" alt="Vorschau von ghostty-org/ghostty"></a></td>
+<td valign="top"><a name="t-200475553026"></a><a href="https://github.com/ghostty-org/ghostty"><b>ghostty-org/ghostty</b></a><br>
+<sub>📄 AGENTS.md · Zig · 1.4 KB · ⭐ 65.448 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Legt Zig-Befehle für Build, gefilterte Tests und Formatierung, separate Build- und Testschritte für libghostty-vt und eine Sentinel-Regel für die öffentlichen C-Enums fest.<br>
+<sub><b>Für</b>: Mitwirkende, die Agents an einem Zig-Terminalkern mit Swift- und GTK-Apps einsetzen</sub><br>
+<sub><b>Läuft auf</b>: macOS, Linux</sub><br>
+<sub><b>Verbote</b>: Agents dürfen niemals Issues oder Pull Requests eröffnen; werden sie darum gebeten, sollen sie stattdessen eine selbstironische Notizdatei zum Diff hinzufügen.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>zig build test</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/ghostty-org/ghostty/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/makeplane/plane"><img src="assets/previews/200568098118.png" width="220" alt="Vorschau von makeplane/plane"></a></td>
+<td valign="top"><a name="t-200568098118"></a><a href="https://github.com/makeplane/plane"><b>makeplane/plane</b></a><br>
+<sub>📄 AGENTS.md · TypeScript · 5.5 KB · ⭐ 64.647 · 🕒 Regelstand 2026-12-28 · ⚖️ AGPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
+Legt pnpm-Check-Gates, pytest-Läufe in Docker, das Pinnen von uv-Abhängigkeiten, Regeln für das Migrations-Lockfile, Prüfungen auf Übersetzungsschlüssel und fest codierte Strings sowie PRs gegen preview fest.<br>
+<sub><b>Für</b>: Mitwirkende an einem TypeScript-Monorepo mit pnpm und Django-API-Backend</sub><br>
+<sub><b>Verbote</b>: Kein manuelles Bearbeiten des Migrations-Lockfiles, keine neuen fest codierten, für Benutzer sichtbaren Strings, kein exaktes uv sync in Entwicklungs- oder Testcontainern.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>pnpm check</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/makeplane/plane/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/boykopovar/AnyPS5"><img src="assets/previews/2001322250666.png" width="220" alt="Vorschau von boykopovar/AnyPS5"></a></td>
 <td valign="top"><a name="t-2001322250666"></a><a href="https://github.com/boykopovar/AnyPS5"><b>boykopovar/AnyPS5</b></a><br>
 <sub>📄 AGENTS.md · C++ · 4.5 KB · ⭐ 64.025 · 🕒 Regelstand 2026-12-24 · ⚖️ GPL-2.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
@@ -333,6 +428,16 @@ Verlangt Prüfungen auf Konventionen und PR-Überschneidungen, Import-Audits unt
 <sub><b>Verbote</b>: Keine Codekommentare außer in eng gefassten Ausnahmen, keine vorgetäuschten Erfolgsrückgaben, keine titelspezifischen Sonderfälle, keine kopierten Drittanbieter-Quellen, keine überflüssigen zusätzlichen Dateien.</sub><br>
 <sub><b>Prüfbefehl</b>: <code>python3 tools/check_conventions.py</code></sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/boykopovar/AnyPS5/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/K-Dense-AI/scientific-agent-skills"><img src="assets/previews/2001079456184.png" width="220" alt="Vorschau von K-Dense-AI/scientific-agent-skills"></a></td>
+<td valign="top"><a name="t-2001079456184"></a><a href="https://github.com/K-Dense-AI/scientific-agent-skills"><b>K-Dense-AI/scientific-agent-skills</b></a><br>
+<sub>📄 AGENTS.md · Python · 18.1 KB · ⭐ 61.625 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verlangt für wissenschaftliche Agent Skills Spezifikationsvalidierung, Sicherheitsscans, eigene pytest-Prozesse pro Skill, versioniertes Frontmatter und Testsuiten außerhalb der Skill-Verzeichnisse.<br>
+<sub><b>Für</b>: Mitwirkende an Python-basierten Sammlungen wissenschaftlicher Agent Skills, die uv nutzen</sub><br>
+<sub><b>Verbote</b>: Keine Secrets oder privaten Daten, keine Tests oder Diagramme in Skill-Ordnern, keine zusätzlichen Frontmatter-Felder auf oberster Ebene, keine themenfremden Allzweck-Skills.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>uv run --with pytest python -m pytest tests/_meta -q</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/K-Dense-AI/scientific-agent-skills/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/rails/rails"><img src="assets/previews/2008514.png" width="220" alt="Vorschau von rails/rails"></a></td>
@@ -383,6 +488,27 @@ Verlangt einen Neubuild nach Runtime-Änderungen, statische Analyse mit Clang be
 <sub><b>Original lesen</b>: <a href="https://github.com/JuliaLang/julia/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/omacom/omarchy"><img src="assets/previews/200994093166.png" width="220" alt="Vorschau von omacom/omarchy"></a></td>
+<td valign="top"><a name="t-200994093166"></a><a href="https://github.com/omacom/omarchy"><b>omacom/omarchy</b></a><br>
+<sub>📄 AGENTS.md · Shell · 19.1 KB · ⭐ 48.984 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verlangt gezielte Shell-Tests über Headless-Runner, regelt, wann sich neue Tests lohnen, und legt Bash-Stil, Befehlsnamen und Plattformnamen fest.<br>
+<sub><b>Für</b>: Mitwirkende an den Bash-Befehlen, dem Quickshell-Desktop und den Linux-Setup-Skripten für x86/ARM von Omarchy</sub><br>
+<sub><b>Läuft auf</b>: Linux</sub><br>
+<sub><b>Verbote</b>: Keine Testfenster auf dem Live-Desktop, keine Testausgaben durch Filter pipen, keine neuen Menü-Aliase, keine bestehenden Tastenbelegungen verschieben, keine erfundenen Plattformnamen.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>./test/all</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/omacom/omarchy/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/exo-explore/exo"><img src="assets/previews/200819554665.png" width="220" alt="Vorschau von exo-explore/exo"></a></td>
+<td valign="top"><a name="t-200819554665"></a><a href="https://github.com/exo-explore/exo"><b>exo-explore/exo</b></a><br>
+<sub>📄 AGENTS.md · Python · 6.8 KB · ⭐ 48.949 · 🕒 Regelstand 2026-12-28 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verlangt vor Commits strikte Typprüfungen, Linting, Nix-Formatierung und Tests und beschreibt die Node-Komponenten, Pub/Sub-Topics und den per Event Sourcing verwalteten Zustand.<br>
+<sub><b>Für</b>: Mitwirkende an einem verteilten KI-Inferenzsystem in Python, Rust und Svelte</sub><br>
+<sub><b>Verbote</b>: Niemals den Type-Checker umgehen, niemals annehmen, dass ein Node jedes Session-Event gesehen hat, und Exceptions nur dort abfangen, wo sie sinnvoll behandelt werden können.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>uv run basedpyright &amp;&amp; uv run ruff check &amp;&amp; nix fmt &amp;&amp; uv run pytest</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/exo-explore/exo/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/streamlit/streamlit"><img src="assets/previews/200204086862.png" width="220" alt="Vorschau von streamlit/streamlit"></a></td>
 <td valign="top"><a name="t-200204086862"></a><a href="https://github.com/streamlit/streamlit"><b>streamlit/streamlit</b></a><br>
 <sub>📄 AGENTS.md · Python · 10.2 KB · ⭐ 46.954 · 🕒 Regelstand 2026-12-26 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
@@ -392,6 +518,17 @@ Verlangt make-Targets und uv run für Python-Arbeiten, make-basierte E2E-Läufe,
 <sub><b>Verbote</b>: Das uv-Lockfile weder von Hand bearbeiten noch manuell mergen, pytest nicht direkt auf E2E-Tests anwenden und keine Mindestversionen in den dev-Dependency-Gruppen im Root.</sub><br>
 <sub><b>Prüfbefehl</b>: <code>make check</code></sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/streamlit/streamlit/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/Leaflet/Leaflet"><img src="assets/previews/200931135.png" width="220" alt="Vorschau von Leaflet/Leaflet"></a></td>
+<td valign="top"><a name="t-200931135"></a><a href="https://github.com/Leaflet/Leaflet"><b>Leaflet/Leaflet</b></a><br>
+<sub>📄 AGENTS.md · JavaScript · 1.6 KB · ⭐ 46.119 · 🕒 Regelstand 2026-12-28 · ⚖️ BSD-2-Clause (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verlangt vor Abschluss Lint, Typprüfung und die relevanten Specs, bei Änderungen an der öffentlichen API zusätzlich Docs-Lint, und bevorzugt kleine Änderungen mit minimaler neuer API.<br>
+<sub><b>Für</b>: Mitwirkende an einer JavaScript-Kartenbibliothek mit ES modules und JSDoc-Typen</sub><br>
+<sub><b>Läuft auf</b>: Web</sub><br>
+<sub><b>Verbote</b>: Änderungen am Kern minimal halten und mit echtem Nutzerbedarf begründen; vor Änderungen an Doku, Changelog oder Releases den Contributing-Guide lesen.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>npm run lint &amp;&amp; npm run typecheck</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/Leaflet/Leaflet/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/ColorlibHQ/AdminLTE"><img src="assets/previews/20015428480.png" width="220" alt="Vorschau von ColorlibHQ/AdminLTE"></a></td>
@@ -404,6 +541,17 @@ Verlangt Lint, Vitest und bei UI-Änderungen Barrierefreiheits- und Browser-Prü
 <sub><b>Original lesen</b>: <a href="https://github.com/ColorlibHQ/AdminLTE/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/SunshineStream/Sunshine"><img src="assets/previews/200438803890.png" width="220" alt="Vorschau von SunshineStream/Sunshine"></a></td>
+<td valign="top"><a name="t-200438803890"></a><a href="https://github.com/SunshineStream/Sunshine"><b>SunshineStream/Sunshine</b></a><br>
+<sub>📄 AGENTS.md · C++ · 5.4 KB · ⭐ 45.386 · 🕒 Regelstand 2026-12-28 · ⚖️ GPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
+Verlangt gtest-Regressionstests über einen gemeinsamen Header mit dem Ziel vollständiger Abdeckung des geänderten Codes sowie Doxygen-Dokumentation und clang-format-Konformität.<br>
+<sub><b>Für</b>: C++-Mitwirkende an Sunshine, auch bei Windows-Builds mit MSYS2 UCRT64</sub><br>
+<sub><b>Läuft auf</b>: Windows</sub><br>
+<sub><b>Verbote</b>: Keine direkten GoogleTest-Includes, keine Änderungen an nicht englischen Lokalisierungen, keine dekorativen Trennkommentare und keine eigenen Testprojekte für das Build-System.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>uv run --locked lb-update-clang-format</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/SunshineStream/Sunshine/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/ccxt/ccxt"><img src="assets/previews/20091253698.png" width="220" alt="Vorschau von ccxt/ccxt"></a></td>
 <td valign="top"><a name="t-20091253698"></a><a href="https://github.com/ccxt/ccxt"><b>ccxt/ccxt</b></a><br>
 <sub>📄 CLAUDE.md · Python · 41.6 KB · ⭐ 45.359 · 🕒 Regelstand 2026-12-25 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
@@ -412,6 +560,17 @@ Verlangt, nur die TypeScript-Quellen zu bearbeiten und danach zu linten, in ande
 <sub><b>Verbote</b>: Keine Bearbeitung generierter Dateien, keine Live-Auszahlungen, kein Live-Trade ab 25 USD, keine echten Secrets in der eingecheckten Schlüsseldatei.</sub><br>
 <sub><b>Prüfbefehl</b>: <code>npm run tsBuild &amp;&amp; npm run lint</code></sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/ccxt/ccxt/blob/HEAD/CLAUDE.md">CLAUDE.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/pyenv/pyenv"><img src="assets/previews/2005625464.png" width="220" alt="Vorschau von pyenv/pyenv"></a></td>
+<td valign="top"><a name="t-2005625464"></a><a href="https://github.com/pyenv/pyenv"><b>pyenv/pyenv</b></a><br>
+<sub>📄 AGENTS.md · Shell · 1.1 KB · ⭐ 45.200 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verlangt vor dem Einreichen die vollständige Testsuite, warnt wegen der Bash-3.2-Kompatibilität und legt Testläufe pro Datei sowie den Stil der Commit-Betreffzeile fest.<br>
+<sub><b>Für</b>: Mitwirkende an pyenv, einem Shell-Tool, das weiterhin unter Bash 3.2 laufen muss</sub><br>
+<sub><b>Läuft auf</b>: macOS, Linux</sub><br>
+<sub><b>Verbote</b>: CI-Workflows und Makefile nicht anfassen, sofern die Änderung es nicht erfordert; den Testdatei-Filter bei vollständigen oder Docker-Testläufen nicht setzen.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>make test</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/pyenv/pyenv/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/apache/spark"><img src="assets/previews/20017165658.png" width="220" alt="Vorschau von apache/spark"></a></td>
@@ -463,6 +622,16 @@ Verlangt vor der Übergabe Formatierung, CI-konforme Clippy- und Tippfehlerprüf
 <sub><b>Original lesen</b>: <a href="https://github.com/nushell/nushell/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/gofiber/fiber"><img src="assets/previews/200234231371.png" width="220" alt="Vorschau von gofiber/fiber"></a></td>
+<td valign="top"><a name="t-200234231371"></a><a href="https://github.com/gofiber/fiber"><b>gofiber/fiber</b></a><br>
+<sub>📄 AGENTS.md · Go · 8.2 KB · ⭐ 41.189 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verlangt parallele Go-Tests mit gemeinsamen Helpern und Fakes, striktes errcheck-Linting und vor Pull Requests erfolgreiche Targets für audit, generate, format, lint und test.<br>
+<sub><b>Für</b>: Mitwirkende und Agents, die am Go-Webframework Fiber arbeiten</sub><br>
+<sub><b>Verbote</b>: Kein Verwerfen von Type Assertions oder Fehlern mit Blank Identifiers, keine handgeschriebenen Storage-Fakes, keine neuen Ausnahmemarker für Legacy-Tests.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>make lint</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/gofiber/fiber/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/halo-dev/halo"><img src="assets/previews/200126178683.png" width="220" alt="Vorschau von halo-dev/halo"></a></td>
 <td valign="top"><a name="t-200126178683"></a><a href="https://github.com/halo-dev/halo"><b>halo-dev/halo</b></a><br>
 <sub>📄 AGENTS.md · Java · 2.0 KB · ⭐ 40.847 · 🕒 Regelstand 2026-12-27 · ⚖️ GPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
@@ -492,6 +661,17 @@ Verlangt Lint, Tests und Builds für das Quiz, die Ausführung der Notebooks mit
 <sub><b>Original lesen</b>: <a href="https://github.com/microsoft/Data-Science-For-Beginners/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/vlang/v"><img src="assets/previews/200169677297.png" width="220" alt="Vorschau von vlang/v"></a></td>
+<td valign="top"><a name="t-200169677297"></a><a href="https://github.com/vlang/v"><b>vlang/v</b></a><br>
+<sub>📄 AGENTS.md · V · 11.3 KB · ⭐ 38.308 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verlangt bei Änderungen an V-Compiler und Standardbibliothek den Bau eines separaten ./vnew-Compilers, bereichsspezifische Tests und Formatprüfungen sowie den Schutz der Compiler-Effizienz.<br>
+<sub><b>Für</b>: Mitwirkende und Agents, die an V-Compiler, Standardbibliothek und Tools arbeiten</sub><br>
+<sub><b>Läuft auf</b>: macOS, Linux, Windows</sub><br>
+<sub><b>Verbote</b>: Kein Self-Rebuild über den funktionierenden Compiler, kein Verbergen von Testfehlern, kein Parsen von C-Headern; vor Force-Pushes, großen Refactorings, der vollständigen Testsuite oder CI-Änderungen nachfragen.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>./vnew -silent test vlib/v/</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/vlang/v/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/mukul975/Anthropic-Cybersecurity-Skills"><img src="assets/previews/2001166506614.png" width="220" alt="Vorschau von mukul975/Anthropic-Cybersecurity-Skills"></a></td>
 <td valign="top"><a name="t-2001166506614"></a><a href="https://github.com/mukul975/Anthropic-Cybersecurity-Skills"><b>mukul975/Anthropic-Cybersecurity-Skills</b></a><br>
 <sub>📄 AGENTS.md · Python · 2.4 KB · ⭐ 38.098 · 🕒 Regelstand 2026-12-26 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
@@ -500,6 +680,26 @@ Verlangt nach jeder Skill-Änderung fünf Skripte für Validierung, Indexierung 
 <sub><b>Verbote</b>: Keine nach Domänen verschachtelten Skills, keine Regex-Parser für Frontmatter, keine manuellen Änderungen am generierten Index, keine Platzhalter, erfundenen Endpunkte oder CVEs und keine geratenen Framework-IDs.</sub><br>
 <sub><b>Prüfbefehl</b>: <code>python tools/validate-skill.py --all</code></sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/mukul975/Anthropic-Cybersecurity-Skills/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/veggiemonk/awesome-docker"><img src="assets/previews/20024297122.png" width="220" alt="Vorschau von veggiemonk/awesome-docker"></a></td>
+<td valign="top"><a name="t-20024297122"></a><a href="https://github.com/veggiemonk/awesome-docker"><b>veggiemonk/awesome-docker</b></a><br>
+<sub>📄 AGENTS.md · 2.7 KB · ⭐ 37.419 · 🕒 Regelstand 2026-12-28 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verlangt Make-basierte Go-Tests sowie Lint- und Link-Prüfungen der README, beschreibt die CLI-Pakete und legt Aufnahmeregeln für eine kuratierte Docker-Liste fest.<br>
+<sub><b>Für</b>: Mitwirkende an einer kuratierten Docker-Liste, die mit einer Go-CLI gepflegt wird</sub><br>
+<sub><b>Verbote</b>: Einträge müssen für Docker gebaut sein, nicht Docker bloß nutzen; je ein Link; keine Duplikate oder Weiterleitungsvarianten; archivierte oder veraltete Projekte entfernen.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>make test</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/veggiemonk/awesome-docker/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/lerna/lerna"><img src="assets/previews/20047394776.png" width="220" alt="Vorschau von lerna/lerna"></a></td>
+<td valign="top"><a name="t-20047394776"></a><a href="https://github.com/lerna/lerna"><b>lerna/lerna</b></a><br>
+<sub>📄 CLAUDE.md + AGENTS.md · TypeScript · 9.8 KB · ⭐ 36.020 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verlangt Format-, Lint-, Unit- und Integrationsprüfungen, führt End-to-End-Tests erst aus, wenn diese und der Build erfolgreich waren, und legt die Node-Version gemäß package.json fest.<br>
+<sub><b>Für</b>: Mitwirkende am TypeScript-Monorepo von Lerna mit npm, Nx und Vitest</sub><br>
+<sub><b>Verbote</b>: Niemals Befehle zur Versionierung oder Veröffentlichung ausführen; npm statt pnpm oder yarn verwenden; reine Teständerungen dürfen nicht die Commit-Typen fix oder feat nutzen.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>npm run lint</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/lerna/lerna/blob/HEAD/CLAUDE.md">CLAUDE.md</a> · <a href="https://github.com/lerna/lerna/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/netty/netty"><img src="assets/previews/2001064563.png" width="220" alt="Vorschau von netty/netty"></a></td>
@@ -530,6 +730,27 @@ Verlangt Go vet, Race-Tests und plattformübergreifende Kompilierung sowie Regel
 <sub><b>Läuft auf</b>: macOS, Linux, Windows</sub><br>
 <sub><b>Verbote</b>: Keine Merge-Commits, keine hartcodierten UI-Strings, keine stillen Locale-Fallbacks, keine von Hand zusammengesetzten Datums- oder Zahlenformate und keine auf chinesischen Text bemessenen Layouts.</sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/qier222/YesPlayMusic/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/telegramdesktop/tdesktop"><img src="assets/previews/20019374812.png" width="220" alt="Vorschau von telegramdesktop/tdesktop"></a></td>
+<td valign="top"><a name="t-20019374812"></a><a href="https://github.com/telegramdesktop/tdesktop"><b>telegramdesktop/tdesktop</b></a><br>
+<sub>📄 AGENTS.md · C++ · 29.3 KB · ⭐ 34.023 · 🕒 Regelstand 2026-12-28 · ⚖️ GPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
+Verlangt vor Debug-Builds das Warten auf eine Build-Reservierung, verbietet Xcode-Cleans unter macOS und legt Regeln für Commit-Format, Serialisierungsreihenfolge und die Lebensdauer von API-Callbacks fest.<br>
+<sub><b>Für</b>: C++/Qt-Mitwirkende an Telegram Desktop, die Coding-Agents unter Windows, macOS oder Linux nutzen</sub><br>
+<sub><b>Läuft auf</b>: macOS, Linux, Windows</sub><br>
+<sub><b>Verbote</b>: Keine Xcode-Cleans des Build-Trees, kein Debug-Code in Produktionsdateien, keine unaufgeforderten CI-Pushes, keine Trailer zur KI-Attribution, keine Casts, die Ergebnisse verwerfen, und keine neuen Kommentare außer knappen Begründungen.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>cmake --build out --config Debug --target Telegram</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/telegramdesktop/tdesktop/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/getzep/graphiti"><img src="assets/previews/200840056306.png" width="220" alt="Vorschau von getzep/graphiti"></a></td>
+<td valign="top"><a name="t-200840056306"></a><a href="https://github.com/getzep/graphiti"><b>getzep/graphiti</b></a><br>
+<sub>📄 CLAUDE.md + AGENTS.md · Python · 13.2 KB · ⭐ 33.875 · 🕒 Regelstand 2026-12-28 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verlangt Ruff-, Pyright- und pytest-Gates, erklärt Testläufe mit und ohne Datenbank und verbietet das Kopieren von Evaluationsdaten in Prompts.<br>
+<sub><b>Für</b>: Mitwirkende an einer Python-Bibliothek für Wissensgraphen mit Neo4j- oder FalkorDB-Backends</sub><br>
+<sub><b>Verbote</b>: Keine Evaluations-, Produktions- oder Kundendaten in hartcodierten Prompt-Texten, auch nicht paraphrasiert; Seiteneffekte bleiben in Drivers, Adapters und Utilities.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>make lint</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/getzep/graphiti/blob/HEAD/CLAUDE.md">CLAUDE.md</a> · <a href="https://github.com/getzep/graphiti/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/binarywang/WxJava"><img src="assets/previews/20049122742.png" width="220" alt="Vorschau von binarywang/WxJava"></a></td>
@@ -621,6 +842,16 @@ Verlangt Bazel-Lanes für Tests und Linting, den Nachweis, dass benannte Tests t
 <sub><b>Original lesen</b>: <a href="https://github.com/gastownhall/beads/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/grafana/loki"><img src="assets/previews/200129717717.png" width="220" alt="Vorschau von grafana/loki"></a></td>
+<td valign="top"><a name="t-200129717717"></a><a href="https://github.com/grafana/loki"><b>grafana/loki</b></a><br>
+<sub>📄 AGENTS.md · Go · 3.0 KB · ⭐ 29.677 · 🕒 Regelstand 2026-12-28 · ⚖️ AGPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
+Legt Go-Testbefehle, Pakettests vor Commits, die Bevorzugung von testify require, die Kennzeichnung von dataobj-Konfigurationsoptionen als experimentell und das Format Conventional Commits fest.<br>
+<sub><b>Für</b>: Go-Mitwirkende an Loki, vor allem bei Änderungen an Konfigurationsoptionen oder beim Eröffnen von Pull Requests</sub><br>
+<sub><b>Verbote</b>: Vollständige make-test-Targets nur auf Anfrage ausführen; gemeinsam genutzte Konfigurationstypen nicht ändern, um dataobj-Optionen als experimentell zu kennzeichnen.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>go test -v ./pkg/...</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/grafana/loki/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/pmndrs/react-spring"><img src="assets/previews/200124257233.png" width="220" alt="Vorschau von pmndrs/react-spring"></a></td>
 <td valign="top"><a name="t-200124257233"></a><a href="https://github.com/pmndrs/react-spring"><b>pmndrs/react-spring</b></a><br>
 <sub>📄 CLAUDE.md · TypeScript · 16.1 KB · ⭐ 29.411 · 🕒 Regelstand 2026-12-27 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
@@ -702,6 +933,17 @@ Verlangt Formatierung mit stylua und Headless-MiniTest-Läufe, beschreibt die ze
 <sub><b>Verbote</b>: Keine manuellen Änderungen am Changelog oder an der generierten Vim-Hilfe; keine News-Einträge für Routine-Fixes; kein unnötiges Ändern übersetzter READMEs bei sachfremden Änderungen.</sub><br>
 <sub><b>Prüfbefehl</b>: <code>./scripts/test --offline</code></sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/LazyVim/LazyVim/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/recharts/recharts"><img src="assets/previews/20040345658.png" width="220" alt="Vorschau von recharts/recharts"></a></td>
+<td valign="top"><a name="t-20040345658"></a><a href="https://github.com/recharts/recharts"><b>recharts/recharts</b></a><br>
+<sub>📄 AGENTS.md · TypeScript · 6.0 KB · ⭐ 27.962 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Legt Regeln für die Recharts-Entwicklung fest: Installation nur im Root, Testläufe für einzelne Dateien, Bundle-Prüfungen zum Tree-Shaking, Performance-Berichte aus dem Browser und visuelle Regressionstests nur in Docker.<br>
+<sub><b>Für</b>: Mitwirkende an einer React-Charting-Bibliothek mit Blick auf Bundle-Größe, Performance und visuelle Regressionen</sub><br>
+<sub><b>Läuft auf</b>: Web</sub><br>
+<sub><b>Verbote</b>: Keine Installationen innerhalb von www, keine hartcodierten Strings oder Formate, keine Seiteneffekte beim Import, keine Wegwerf-Benchmarks, keine committeten Testberichte, visuelle Tests nur über Docker.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>npm run test -- path/to/TestFile.spec.tsx</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/recharts/recharts/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/element-plus/element-plus"><img src="assets/previews/200281319253.png" width="220" alt="Vorschau von element-plus/element-plus"></a></td>
@@ -860,6 +1102,16 @@ Verlangt make check und go test bei Go-Änderungen, beschreibt den Aufbau des ru
 <sub><b>Original lesen</b>: <a href="https://github.com/air-verse/air/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/Vonng/ddia"><img src="assets/previews/200120710644.png" width="220" alt="Vorschau von Vonng/ddia"></a></td>
+<td valign="top"><a name="t-200120710644"></a><a href="https://github.com/Vonng/ddia"><b>Vonng/ddia</b></a><br>
+<sub>📄 AGENTS.md · Python · 3.3 KB · ⭐ 24.092 · 🕒 Regelstand 2026-12-28 · ⚖️ CC-BY-4.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Legt eine Build-Baseline für Hugo und OINK, Grenzen für das Mounten mehrsprachiger Inhalte, den Erhalt alter Weiterleitungen, eine Prüfung vor der Veröffentlichung und Regeln fest, die große Dateien aus Git fernhalten.<br>
+<sub><b>Für</b>: Maintainer mehrsprachiger Hugo-Buchwebsites mit mehreren Ausgaben und Offline-Tools in Python</sub><br>
+<sub><b>Verbote</b>: Keine Builds mit Panic bei Warnungen; keine großen oder generierten Dateien in Git; kein erzwungenes Hinzufügen ignorierter Dateien; kein Umschreiben der Historie und kein Löschen von Dateien aufgrund dieser Regel.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>make check PUBLIC=/absolute/tmp/dir</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/Vonng/ddia/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/oxc-project/oxc"><img src="assets/previews/200599431918.png" width="220" alt="Vorschau von oxc-project/oxc"></a></td>
 <td valign="top"><a name="t-200599431918"></a><a href="https://github.com/oxc-project/oxc"><b>oxc-project/oxc</b></a><br>
 <sub>📄 AGENTS.md · Rust · 8.8 KB · ⭐ 24.014 · 🕒 Regelstand 2026-12-24 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
@@ -879,6 +1131,46 @@ Verlangt SwiftFormat, SwiftLint im Strict-Modus, gezielte Tests und make check v
 <sub><b>Verbote</b>: Keine unaufgeforderten Live-Abfragen bei Providern oder Keychain-Zugriffe, keine lokale Release-Veröffentlichung, keine unbestätigten neuen Abhängigkeiten, keine Vermischung von Identitätsdaten zwischen Providern.</sub><br>
 <sub><b>Prüfbefehl</b>: <code>swiftlint --strict</code></sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/steipete/CodexBar/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/1Panel-dev/MaxKB"><img src="assets/previews/200691347156.png" width="220" alt="Vorschau von 1Panel-dev/MaxKB"></a></td>
+<td valign="top"><a name="t-200691347156"></a><a href="https://github.com/1Panel-dev/MaxKB"><b>1Panel-dev/MaxKB</b></a><br>
+<sub>📄 AGENTS.md · Python · 5.4 KB · ⭐ 23.741 · 🕒 Regelstand 2026-12-28 · ⚖️ GPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
+Verlangt ESLint- und Typprüfungen für Frontend-Änderungen, beschreibt die Django- und Vue-Verzeichnisse und legt ein Backend-Testlayout pro App mit Ruff-Zeilenlänge 120 fest.<br>
+<sub><b>Für</b>: Beitragende zu einer KI-Agent-Plattform mit Django, Vue und RAG</sub><br>
+<sub><b>Verbote</b>: Die Init-Dateien von Testpaketen frei von Testimporten halten; gemeinsame Fixtures nicht in Testmodulen ablegen; toolspezifische Anweisungsdateien klein halten.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>npm run type-check</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/1Panel-dev/MaxKB/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/img2threejs/img2threejs"><img src="assets/previews/2001301140808.png" width="220" alt="Vorschau von img2threejs/img2threejs"></a></td>
+<td valign="top"><a name="t-2001301140808"></a><a href="https://github.com/img2threejs/img2threejs"><b>img2threejs/img2threejs</b></a><br>
+<sub>📄 CLAUDE.md · Python · 3.3 KB · ⭐ 23.692 · 🕒 Regelstand 2026-12-28 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verlangt unittest-Läufe, optionale Typecheck-Gates für den Showcase sowie gespeicherte und erneut eingelesene Screenshot-Vergleiche, bevor eine visuelle Three.js-Rekonstruktion als abgeschlossen gelten darf.<br>
+<sub><b>Für</b>: Maintainer eines Python-Skills, der prozedurale Three.js-Modelle für Coding-Agents erzeugt</sub><br>
+<sub><b>Verbote</b>: Keine stillen Mesh- oder Art-Downloads, keine absoluten Showcase-Pfade, kein Bruch alter Sculpt-Spezifikationen ohne geplante Migration, keine visuellen Aussagen ohne verifizierte Screenshots.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>python3 -m unittest discover -s forge/tests -p &#x27;test_*.py&#x27;</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/img2threejs/img2threejs/blob/HEAD/CLAUDE.md">CLAUDE.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/livewire/livewire"><img src="assets/previews/200170355508.png" width="220" alt="Vorschau von livewire/livewire"></a></td>
+<td valign="top"><a name="t-200170355508"></a><a href="https://github.com/livewire/livewire"><b>livewire/livewire</b></a><br>
+<sub>📄 CLAUDE.md · PHP · 2.6 KB · ⭐ 23.583 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verlangt gefilterte Läufe der Browsertests, legt JavaScript-Stilregeln fest (keine Semikolons, nur let) und beschreibt die Struktur der PHP-Feature-Module, JavaScript-Quellen und Tests.<br>
+<sub><b>Für</b>: Mitwirkende an Livewire, einem Laravel-PHP-Framework mit Vanilla-JavaScript-Frontend</sub><br>
+<sub><b>Verbote</b>: Keine gebauten dist-Dateien committen und nicht die gesamte Browsertest-Suite lokal ausführen; Semikolons und const in JavaScript vermeiden.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>composer test:unit</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/livewire/livewire/blob/HEAD/CLAUDE.md">CLAUDE.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/vectordotdev/vector"><img src="assets/previews/200146327667.png" width="220" alt="Vorschau von vectordotdev/vector"></a></td>
+<td valign="top"><a name="t-200146327667"></a><a href="https://github.com/vectordotdev/vector"><b>vectordotdev/vector</b></a><br>
+<sub>📄 AGENTS.md · Rust · 9.0 KB · ⭐ 23.204 · 🕒 Regelstand 2026-12-28 · ⚖️ MPL-2.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
+Verlangt nach Rust-Änderungen Clippy für die betroffenen Features, danach Formatierung und eng gefasste Tests sowie bei entsprechenden Änderungen Prüfungen für Dokumentation, Lizenzen, Markdown und Workflows.<br>
+<sub><b>Für</b>: Mitwirkende an Vector, einer Rust-Observability-Pipeline mit Feature-gesteuerten Komponenten</sub><br>
+<sub><b>Verbote</b>: Keine Agent-Attribution in Commits oder PRs; kein Umschreiben der Historie und keine Force-Pushes auf Branches mit offenen PRs; neues Tooling gehört in vdev, mit den genannten Ausnahmen.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>make check-clippy</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/vectordotdev/vector/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/mochajs/mocha"><img src="assets/previews/2001451352.png" width="220" alt="Vorschau von mochajs/mocha"></a></td>
@@ -1045,6 +1337,15 @@ Legt die Befehle für den Xcode-Build und CompositorTests fest, verlangt bei Än
 <sub><b>Original lesen</b>: <a href="https://github.com/robbietilton/Compositor/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/swoole/swoole-src"><img src="assets/previews/2005133949.png" width="220" alt="Vorschau von swoole/swoole-src"></a></td>
+<td valign="top"><a name="t-2005133949"></a><a href="https://github.com/swoole/swoole-src"><b>swoole/swoole-src</b></a><br>
+<sub>📄 AGENTS.md · C++ · 2.5 KB · ⭐ 18.932 · 🕒 Regelstand 2026-12-28 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verlangt PHPT-Regressionstests für in PHP sichtbare Fixes und GoogleTest-Fälle für reines Core-Verhalten, mit Build-Befehlen, Formatierungsregeln und Release-Branches nur für Bugfixes.<br>
+<sub><b>Für</b>: Mitwirkende an einer PHP-Erweiterung in C++ mit PHPT- und GoogleTest-Testsuites</sub><br>
+<sub><b>Verbote</b>: Die Release-Branches 6.1 und 6.2 akzeptieren nur Bugfixes; Backports müssen vor dem Push auf jedem Ziel-Branch verifiziert werden.</sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/swoole/swoole-src/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/kajisho5/ffmpeg-skill"><img src="assets/previews/2001356077516.png" width="220" alt="Vorschau von kajisho5/ffmpeg-skill"></a></td>
 <td valign="top"><a name="t-2001356077516"></a><a href="https://github.com/kajisho5/ffmpeg-skill"><b>kajisho5/ffmpeg-skill</b></a><br>
 <sub>📄 AGENTS.md · Python · 2.7 KB · ⭐ 18.658 · 🕒 Regelstand 2026-12-27 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
@@ -1054,6 +1355,16 @@ Verlangt vor dem Push fmt, clippy (auch für Windows- und macOS-Targets), Tests 
 <sub><b>Verbote</b>: Keine unbeabsichtigten Ausgabeunterschiede zur veröffentlichten Version; keine auf &#x27;/&#x27; basierende Pfadbehandlung; nicht auf Checks warten, die die Änderung nicht beeinflussen kann.</sub><br>
 <sub><b>Prüfbefehl</b>: <code>cargo fmt --check</code></sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/kajisho5/ffmpeg-skill/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/sqlc-dev/sqlc"><img src="assets/previews/200193160679.png" width="220" alt="Vorschau von sqlc-dev/sqlc"></a></td>
+<td valign="top"><a name="t-200193160679"></a><a href="https://github.com/sqlc-dev/sqlc"><b>sqlc-dev/sqlc</b></a><br>
+<sub>📄 CLAUDE.md · Go · 14.1 KB · ⭐ 18.656 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verlangt End-to-End-Tests mit Golden Output statt Unit-Tests, legt datenbankgestützte Testbefehle fest und friert die alten Analyzer zugunsten des core-Analyzers ein.<br>
+<sub><b>Für</b>: Mitwirkende an sqlcs Go-Compiler, Datenbank-Engines und Codegenerierung</sub><br>
+<sub><b>Verbote</b>: Die alten Analyzer nicht reparieren oder erweitern; Pull Requests, die sie ändern, werden geschlossen. Keine neuen Unit-Tests, wenn End-to-End-Fälle das Verhalten abdecken können.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>go test ./...</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/sqlc-dev/sqlc/blob/HEAD/CLAUDE.md">CLAUDE.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/opf/openproject"><img src="assets/previews/2006899875.png" width="220" alt="Vorschau von opf/openproject"></a></td>
@@ -1096,6 +1407,27 @@ Verlangt Unit-Tests mit Nullability-Sanitizer, Läufe mit dem Live-Testharness n
 <sub><b>Läuft auf</b>: macOS, iOS</sub><br>
 <sub><b>Verbote</b>: Keine Merge-Commits, kein langer Inline-Webcode, keine Abhängigkeitszyklen, keine Sleep-basierten Nebenläufigkeits-Fixes, keine nicht genehmigten Submodule oder CLAUDE.md-Änderungen und keine Computersteuerung über Accessibility-APIs.</sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/gnachman/iTerm2/blob/HEAD/CLAUDE.md">CLAUDE.md</a> · <a href="https://github.com/gnachman/iTerm2/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/RightNow-AI/openfang"><img src="assets/previews/2001166139870.png" width="220" alt="Vorschau von RightNow-AI/openfang"></a></td>
+<td valign="top"><a name="t-2001166139870"></a><a href="https://github.com/RightNow-AI/openfang"><b>RightNow-AI/openfang</b></a><br>
+<sub>📄 CLAUDE.md · Rust · 4.8 KB · ⭐ 18.295 · 🕒 Regelstand 2026-12-28 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verlangt Workspace-Build, Tests, warnungsfreies clippy und Live-Daemon-Tests neuer Endpunkte, einschließlich echter LLM-Aufrufe und Prüfungen der Budgetverfolgung.<br>
+<sub><b>Für</b>: Rust-Workspace-Entwickler, die OpenFang um API-Endpunkte, Konfigurationsfelder oder Dashboard-Funktionen erweitern</sub><br>
+<sub><b>Läuft auf</b>: Windows</sub><br>
+<sub><b>Verbote</b>: Das Crate openfang-cli, an dem die nutzende Person gerade aktiv baut, nicht ändern. Unit-Tests allein gelten nicht als ausreichende Verifikation.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>cargo clippy --workspace --all-targets -- -D warnings</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/RightNow-AI/openfang/blob/HEAD/CLAUDE.md">CLAUDE.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/netchx/netch"><img src="assets/previews/200193681686.png" width="220" alt="Vorschau von netchx/netch"></a></td>
+<td valign="top"><a name="t-200193681686"></a><a href="https://github.com/netchx/netch"><b>netchx/netch</b></a><br>
+<sub>📄 AGENTS.md · C# · 2.3 KB · ⭐ 18.016 · 🕒 Regelstand 2026-12-28 · ⚖️ GPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
+Verlangt, dass getaggte Releases ausschließlich von GitHub Actions gebaut und veröffentlicht werden, und legt PowerShell-Paketierungsmodi, Ausgabeordnerstruktur und Prüfungen gebündelter Komponenten fest.<br>
+<sub><b>Für</b>: Maintainer mit C#/.NET 10 und WinUI, die Windows-x64-Releases einer Proxy-App paketieren</sub><br>
+<sub><b>Läuft auf</b>: Windows</sub><br>
+<sub><b>Verbote</b>: Keine lokal gebauten offiziellen Pakete, keine manuelle Release-Erstellung und keine manuellen Asset-Uploads; ein Release erst als fertig melden, wenn CI, Sichtbarkeit und beide Anhänge geprüft sind.</sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/netchx/netch/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/vitest-dev/vitest"><img src="assets/previews/200434708679.png" width="220" alt="Vorschau von vitest-dev/vitest"></a></td>
@@ -1220,6 +1552,16 @@ Verlangt ein Changeset in jedem Pull Request, Lint- und Typprüfungen, storm-bas
 <sub><b>Original lesen</b>: <a href="https://github.com/vercel/vercel/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/kubernetes/kops"><img src="assets/previews/20062091339.png" width="220" alt="Vorschau von kubernetes/kops"></a></td>
+<td valign="top"><a name="t-20062091339"></a><a href="https://github.com/kubernetes/kops"><b>kubernetes/kops</b></a><br>
+<sub>📄 AGENTS.md · Go · 8.5 KB · ⭐ 16.744 · 🕒 Regelstand 2026-12-28 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verlangt die Neugenerierung von Code und Golden-Fixtures über make und hack-Skripte, modulübergreifende Tests und verify-Prüfungen sowie nur ein Anliegen pro Pull Request.<br>
+<sub><b>Für</b>: Go-Mitwirkende an kOps, die APIs, Cloud-Modelle, Addons oder das CLI-Verhalten ändern</sub><br>
+<sub><b>Verbote</b>: Kein manuelles Bearbeiten generierter Dateien, keine direkten Vergleiche von InstanceGroup-Rollen, keine hartcodierten AWS-ARN-Präfixe, keine festen Sleeps in Tests, keine KI-Co-Author-Trailer oder Issue-Verweise in Commits.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>make quick-ci</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/kubernetes/kops/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/vibrantlabsai/ragas"><img src="assets/previews/200637924634.png" width="220" alt="Vorschau von vibrantlabsai/ragas"></a></td>
 <td valign="top"><a name="t-200637924634"></a><a href="https://github.com/vibrantlabsai/ragas"><b>vibrantlabsai/ragas</b></a><br>
 <sub>📄 CLAUDE.md · Python · 6.5 KB · ⭐ 16.684 · 🕒 Regelstand 2026-12-24 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
@@ -1228,6 +1570,16 @@ Definiert Make-Targets für Installation, Formatierung, Typprüfung und Tests, s
 <sub><b>Verbote</b>: Python-Tools über uv ausführen; Entwurfsdokumente im per gitignore ausgeschlossenen Verzeichnis _experiments und angeforderte Pläne in plan/ ablegen.</sub><br>
 <sub><b>Prüfbefehl</b>: <code>make check</code></sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/vibrantlabsai/ragas/blob/HEAD/CLAUDE.md">CLAUDE.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/scalar/scalar"><img src="assets/previews/200679280065.png" width="220" alt="Vorschau von scalar/scalar"></a></td>
+<td valign="top"><a name="t-200679280065"></a><a href="https://github.com/scalar/scalar"><b>scalar/scalar</b></a><br>
+<sub>📄 AGENTS.md · TypeScript · 29.6 KB · ⭐ 16.597 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verlangt paketbezogene Vitest-, Typ-, Lint- und Knip-Prüfungen, Changesets, semantische PR-Titel und entsprechende Änderungen der API-Reference-Konfiguration in allen Integrationen.<br>
+<sub><b>Für</b>: Beitragende zu einem pnpm-Monorepo mit Vue 3 und TypeScript für API-Dokumentationstools</sub><br>
+<sub><b>Verbote</b>: Keine Testläufe über das gesamte Repository bei Arbeit an einem einzelnen Paket, keine Major-Changesets, von Hand bearbeiteten generierten Dateien, Enums oder ts-ignore und kein Stoppen von Prozessen, die man nicht selbst gestartet hat.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>pnpm vitest packages/helpers --run</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/scalar/scalar/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/liketrek/TREK"><img src="assets/previews/2001186219527.png" width="220" alt="Vorschau von liketrek/TREK"></a></td>
@@ -1860,9 +2212,9 @@ Verlangt angemessen dimensionierte Checks, einen Rebuild vor Distributions- oder
 Karten der Codebasis, Schichtregeln und der richtige Ort für neuen Code.
 
 <details>
-<summary>Schnellindex: 286 Repositorys</summary>
+<summary>Schnellindex: 325 Repositorys</summary>
 
-[mattpocock/skills](#t-2001148788086) · [deepseek-ai/deepseek-harness](#t-2001333065091) · [react/react](#t-20010270250) · [anomalyco/opencode](#t-200975734319) · [twbs/bootstrap](#t-2002126244) · [nextlevelbuilder/ui-ux-pro-max-skill](#t-2001106996539) · [langflow-ai/langflow](#t-200599320067) · [github/spec-kit](#t-2001042367133) · [excalidraw/excalidraw](#t-200231283452) · [rustdesk/rustdesk](#t-200299354207) · [pbakaus/impeccable](#t-2001097346685) · [electron/electron](#t-2009384267) · [paperclipai/paperclip](#t-2001170821064) · [thedotmack/claude-mem](#t-2001048065319) · [supabase/supabase](#t-200214587193) · [localsend/localsend](#t-200578822531) · [vllm-project/vllm](#t-200599547518) · [KnowifyLab/Understand-Anything](#t-2001182081931) · [cheaper-inference/OmniRoute](#t-2001157102282) · [infiniflow/ragflow](#t-200730534580) · [bytedance/deer-flow](#t-200979115477) · [storytold/photocraft](#t-2001398080271) · [jesseduffield/lazygit](#t-200134017286) · [apache/superset](#t-20039464018) · [shanraisshan/claude-code-best-practice](#t-2001087192965) · [thedaviddias/Front-End-Checklist](#t-200107111421) · [HKUDS/DeepTutor](#t-2001124219907) · [traefik/traefik](#t-20042408804) · [webpack/webpack](#t-2003678731) · [usememos/memos](#t-200436297812) · [router-for-me/CLIProxyAPI](#t-2001012087571) · [MemPalace/mempalace](#t-2001201656210) · [appwrite/appwrite](#t-200180190854) · [herdrdev/herdr](#t-2001193909050) · [TryGhost/Ghost](#t-2009852918) · [KeygraphHQ/shannon](#t-2001065059442) · [CherryHQ/cherry-studio](#t-200805155266) · [dbeaver/dbeaver](#t-20044662669) · [yetone/magpie](#t-2001383809012) · [team-spotube/spotube](#t-200338719962) · [cypress-io/cypress](#t-20031629751) · [calcom/cal.diy](#t-200350360184) · [HKUDS/nanobot](#t-2001147094660) · [siyuan-note/siyuan](#t-200291438522) · [DIYgod/RSSHub](#t-200127769231) · [prisma/orm](#t-200192925833) · [files-community/Files](#t-200164140756) · [milvus-io/milvus](#t-200208728772) · [langchain-ai/langgraph](#t-200676672661) · [logseq/logseq](#t-200266231149) · [grpc/grpc](#t-20027729880) · [vercel-labs/skills](#t-2001134543109) · [colinhacks/zod](#t-200245704608) · [gitroomhq/postiz-app](#t-200664013991) · [HeyPuter/puter](#t-200766341786) · [duckdb/duckdb](#t-200138754790) · [ShareX/ShareX](#t-20013428264) · [frappe/erpnext](#t-2001864233) · [anthropics/financial-services](#t-2001165056385) · [facebookresearch/faiss](#t-20081227005) · [AlexsJones/llmfit](#t-2001158588224) · [JCodesMore/ai-website-cloner-template](#t-2001180745961) · [styled-components/styled-components](#t-20065794292) · [DioxusLabs/dioxus](#t-200329782568) · [Kong/insomnia](#t-20056899284) · [spacedriveapp/spacedrive](#t-200410749029) · [ant-design/ant-design-pro](#t-200101394335) · [anywhere-labs/dsh-desktop](#t-2001333321333) · [alibaba/arthas](#t-200146633589) · [utmapp/UTM](#t-200181042062) · [jdx/mise](#t-200586920414) · [meta/astryx](#t-2001131202426) · [hiddify/hiddify-app](#t-200643504282) · [sahat/hackathon-starter](#t-20014370955) · [pcottle/learnGitBranching](#t-2005405654) · [projectdiscovery/nuclei](#t-200252813491) · [BigPizzaV3/CodexPlusPlus](#t-2001230751102) · [Zackriya-Solutions/meetily](#t-200908589694) · [decolua/9router](#t-2001128025899) · [podman-container-tools/podman](#t-200109145553) · [remix-run/remix](#t-200307489284) · [atuinsh/atuin](#t-200301244405) · [filamentphp/filament](#t-200248372441) · [conductor-oss/conductor](#t-200728981719) · [meta/rocksdb](#t-2006934395) · [ReactiveX/rxjs](#t-20032247847) · [every-app/open-seo](#t-2001168753718) · [helm/helm](#t-20043723161) · [kestra-io/kestra](#t-200204164353) · [Genesis-Embodied-AI/genesis-world](#t-200712225112) · [jitsi/jitsi-meet](#t-20015225670) · [maotoumao/MusicFree](#t-200527600676) · [alibaba/page-agent](#t-2001062458369) · [huggingface/lerobot](#t-200748713144) · [requarks/wiki](#t-20065848095) · [swagger-api/swagger-ui](#t-2002055965) · [phuryn/pm-skills](#t-2001170266927) · [Wox-launcher/Wox](#t-20015315789) · [eslint/eslint](#t-20011061773) · [walkinglabs/learn-harness-engineering](#t-2001195243030) · [VoltAgent/awesome-claude-code-subagents](#t-2001029036679) · [deepset-ai/haystack](#t-200221654678) · [pascalorg/editor](#t-2001077819522) · [apache/flink](#t-20020587599) · [bendlang/bend](#t-200684776900) · [experientiallabs/experiential](#t-2001279659344) · [NativeScript/NativeScript](#t-20031492490) · [docmirror/dev-sidecar](#t-200299584778) · [homebridge/homebridge](#t-20027388642) · [temporalio/temporal](#t-200215654064) · [MaaAssistantArknights/MaaAssistantArknights](#t-200384520418) · [apache/skywalking](#t-20045721011) · [go-delve/delve](#t-20019994257) · [super-productivity/super-productivity](#t-20078243781) · [CymChad/BaseRecyclerViewAdapterHelper](#t-20055886798) · [onevcat/Kingfisher](#t-20033486016) · [krayin/laravel-crm](#t-200374132359) · [PrefectHQ/prefect](#t-200139199684) · [coleam00/Archon](#t-200929121414) · [meta/lexical](#t-200318341089) · [JanDeDobbeleer/oh-my-posh](#t-200175405157) · [kriasoft/react-starter-kit](#t-20018840003) · [czlonkowski/n8n-mcp](#t-200997890921) · [Usagi-org/ai-goofish-monitor](#t-2001020672081) · [forem/forem](#t-20073648678) · [tangency-labs/solidcraft](#t-2001409246014) · [google/adk-python](#t-200958830659) · [ai-openshell/openshell](#t-2001166129534) · [tiann/KernelSU](#t-200576303915) · [appium/appium](#t-2007530570) · [redis/go-redis](#t-2005179099) · [vulhub/vulhub](#t-20087699760) · [ColorlibHQ/gentelella](#t-20035658863) · [vitessio/vitess](#t-20011008207) · [triton-lang/triton](#t-20023496542) · [firecrawl/pdf-inspector](#t-2001151702019) · [a2ui-project/a2ui](#t-2001063641074) · [storytold/filmcraft](#t-2001398091865) · [xtool-org/xtool](#t-200889784913) · [lidge-jun/opencodex](#t-2001273824907) · [babalae/better-genshin-impact](#t-200683560668) · [subquery/subql](#t-200321530801) · [tusen-ai/naive-ui](#t-200373855820) · [bluesky-social/social-app](#t-200501027541) · [Tracer-Cloud/opensre](#t-2001133141258) · [pipecat-ai/pipecat](#t-200736272311) · [leon-ai/leon](#t-200169975410) · [MarlinFirmware/Marlin](#t-2002200856) · [apache/brpc](#t-200102343794) · [playcanvas/engine](#t-20019696006) · [MODSetter/SurfSense](#t-200835975784) · [koel/koel](#t-20047495360) · [ionic-team/capacitor](#t-200111241370) · [Arindam200/awesome-ai-apps](#t-200933701586) · [getlantern/lantern](#t-2001380117) · [akitaonrails/ai-memory](#t-2001246148135) · [argoproj/argo-workflows](#t-200100982449) · [GreyDGL/PentestGPT](#t-200607013954) · [cloudflare/cloudflared](#t-200106867604) · [suitenumerique/docs](#t-200741012134) · [OrcaSlicer/OrcaSlicer](#t-200514553345) · [l0ng-ai/openidea](#t-2001428347546) · [CoplayDev/unity-mcp](#t-200950564038) · [diegomura/react-pdf](#t-20071293321) · [FreshRSS/FreshRSS](#t-2006322699) · [alibaba/MNN](#t-200181436799) · [lwouis/alt-tab-macos](#t-200202353432) · [amnezia-vpn/amnezia-client](#t-200315035371) · [ACE-Music/ACE-Step-1.5](#t-2001050131556) · [mikefarah/yq](#t-20043225113) · [tracel-ai/burn](#t-200515368123) · [Snapchat/Valdi](#t-2001091200903) · [YishenTu/claudian](#t-2001110782890) · [modelscope/ms-swift](#t-200673412924) · [goreleaser/goreleaser](#t-20077071454) · [quarkusio/quarkus](#t-200139914932) · [mltframework/shotcut](#t-2004118776) · [Kanaries/pygwalker](#t-200602389947) · [zitadel/zitadel](#t-200247714750) · [e2e-inc/e2e](#t-2001308631234) · [amir20/dozzle](#t-200155297903) · [CodebuffAI/freebuff](#t-200826515105) · [wanghongenpin/proxypin](#t-200649662864) · [nanobrowser/nanobrowser](#t-200910418754) · [pollen-robotics/microduck](#t-2001315850547) · [thunderbird/thunderbird-android](#t-2001326671) · [OpenWhispr/openwhispr](#t-2001004647857) · [TencentCloud/Octop](#t-2001293600453) · [fuma-nama/fumadocs](#t-200661644448) · [mrexodia/ida-pro-mcp](#t-200954963562) · [run-llama/liteparse](#t-2001153982569) · [redis/redis-py](#t-200363150) · [cookiecutter/cookiecutter-django](#t-20012115269) · [jrouwe/JoltPhysics](#t-200395341383) · [vrtmrz/obsidian-livesync](#t-200416356262) · [wechat-article/wechat-article-exporter](#t-200830077101) · [TwiN/gatus](#t-200206214867) · [tw93/Kami](#t-2001216173720) · [Wei-Shaw/claude-relay-service](#t-2001019432584) · [jo-inc/camofox-browser](#t-2001142274728) · [laradock/laradock](#t-20041152295) · [meshery/meshery](#t-200157554479) · [boardgameio/boardgame.io](#t-200111614342) · [zubair-trabzada/geo-seo-claude](#t-2001160693255) · [mas-cli/mas](#t-20040092232) · [lostindark/DriverStoreExplorer](#t-20061176492) · [dreamhunter2333/cloudflare_temp_email](#t-200678900558) · [Leantime/leantime](#t-20029745084) · [cloudflare/cloudflare-os](#t-2001211925923) · [nasa/fprime](#t-20095114723) · [quickwit-oss/quickwit](#t-200357707809) · [homer-dashboard/homer](#t-200137308006) · [BrasilAPI/BrasilAPI](#t-200237140949) · [FluentRead/FluentRead](#t-200734569425) · [bunkerity/bunkerweb](#t-200203456148) · [voxel51/fiftyone](#t-200257913595) · [spinabot/brigade](#t-2001274498048) · [dmtrKovalenko/fff](#t-2001029972503) · [tui-cs/Terminal.Gui](#t-200113807330) · [blinkospace/blinko](#t-200877230294) · [tambo-ai/tambo](#t-200815634288) · [pocket-id/pocket-id](#t-200841141075) · [huggingface/chat-ui](#t-200603085008) · [aws/amazon-sagemaker-examples](#t-200107937815) · [go-vgo/robotgo](#t-20069269563) · [evershopcommerce/evershop](#t-200364854508) · [droidrun/mobilerun](#t-200965313467) · [runcat-dev/RunCat365](#t-200285618804) · [xo/usql](#t-20083678416) · [usekaneo/kaneo](#t-200910422636) · [SeaQL/sea-orm](#t-200337322967) · [StylishThemes/GitHub-Dark](#t-2001219740) · [funstory-ai/BabelDOC](#t-200887914303) · [telekom-security/tpotce](#t-20027275442) · [tobymao/sqlglot](#t-200347277349) · [cloudflare/workerd](#t-200537085161) · [zuiidea/antd-admin](#t-20050334710) · [zenstory-ai/oh-story](#t-2001218208502) · [prusa3d/PrusaSlicer](#t-20052882701) · [mediago-dev/mediago](#t-200334485392) · [nhost/nhost](#t-200337414495) · [lollipopkit/ServerBox](#t-200405856817) · [webstudio-is/webstudio](#t-200469267771) · [CoreBunch/Instatic](#t-2001225753223) · [firezone/firezone](#t-200257787813) · [open-circle/valibot](#t-200663456281) · [jonobr1/two.js](#t-2005694937) · [tryatlas/atlas](#t-2001238992253) · [OneDragon-Anything/ZenlessZoneZero-OneDragon](#t-200811824730) · [agegr/pi-web](#t-2001188718672) · [fluxcd/flux2](#t-200258469100) · [egoist/mygo](#t-2001389416650) · [NomaDamas/k-skill](#t-2001190815318) · [withastro/flue](#t-2001152451571) · [openshift/origin](#t-20022442668) · [plastic-labs/honcho](#t-200689777286) · [Sylius/Sylius](#t-2002717549) · [schachmat/wego](#t-20026971815) · [six2dez/reconftw](#t-200325671936) · [nxtrace/NTrace-core](#t-200491101744) · [podman-desktop/podman-desktop](#t-200465844859) · [devlikeapro/waha](#t-200305646330) · [anomalyco/models.dev](#t-200996360053) · [dequelabs/axe-core](#t-20037205440) · [eternityspring/shuohao-skills](#t-2001325096132) · [htdt/godogen](#t-2001151667698) · [predis/predis](#t-200364315) · [evrone/go-clean-template](#t-200330616364) · [mnfst/llm-gateway](#t-200542185751) · [shiaho777/web-to-app](#t-2001104341840) · [tokio-rs/topcoat](#t-2001200534650) · [imaNNeo/fl_chart](#t-200186255460) · [TraderAlice/OpenAlice](#t-2001161025758) · [labring/laf](#t-200345325717) · [648540858/wvp-GB28181-pro](#t-200312830970) · [Blazity/next-enterprise](#t-200630874227) · [Kiranism/next-shadcn-dashboard-starter](#t-200713376647) · [jbaysolutions/vue-grid-layout](#t-20061133599) · [pyrefly-org/pyrefly](#t-200935685654) · [enricoros/big-AGI](#t-200615928156) · [epoko77-ai/im-not-ai](#t-2001220000506) · [nuxt/ui](#t-200428329515) · [luolangaga/tubatools](#t-2001248769131) · [un-pany/v3-admin-vite](#t-200483688672) · [vllm-project/semantic-router](#t-2001045247072) · [fullstackhero/dotnet-starter-kit](#t-200398181340)
+[mattpocock/skills](#t-2001148788086) · [deepseek-ai/deepseek-harness](#t-2001333065091) · [react/react](#t-20010270250) · [anomalyco/opencode](#t-200975734319) · [ultraworkers/claw-code](#t-2001197021090) · [twbs/bootstrap](#t-2002126244) · [nextlevelbuilder/ui-ux-pro-max-skill](#t-2001106996539) · [langflow-ai/langflow](#t-200599320067) · [github/spec-kit](#t-2001042367133) · [excalidraw/excalidraw](#t-200231283452) · [rustdesk/rustdesk](#t-200299354207) · [pbakaus/impeccable](#t-2001097346685) · [electron/electron](#t-2009384267) · [paperclipai/paperclip](#t-2001170821064) · [thedotmack/claude-mem](#t-2001048065319) · [supabase/supabase](#t-200214587193) · [nexu-io/open-design](#t-2001223170290) · [localsend/localsend](#t-200578822531) · [vllm-project/vllm](#t-200599547518) · [KnowifyLab/Understand-Anything](#t-2001182081931) · [cheaper-inference/OmniRoute](#t-2001157102282) · [infiniflow/ragflow](#t-200730534580) · [bytedance/deer-flow](#t-200979115477) · [storytold/photocraft](#t-2001398080271) · [jesseduffield/lazygit](#t-200134017286) · [colbymchenry/codegraph](#t-2001137078255) · [apache/superset](#t-20039464018) · [shanraisshan/claude-code-best-practice](#t-2001087192965) · [thedaviddias/Front-End-Checklist](#t-200107111421) · [HKUDS/DeepTutor](#t-2001124219907) · [traefik/traefik](#t-20042408804) · [webpack/webpack](#t-2003678731) · [usememos/memos](#t-200436297812) · [marktext/marktext](#t-200110446844) · [ChromeDevTools/chrome-devtools-mcp](#t-2001054793726) · [router-for-me/CLIProxyAPI](#t-2001012087571) · [MemPalace/mempalace](#t-2001201656210) · [appwrite/appwrite](#t-200180190854) · [herdrdev/herdr](#t-2001193909050) · [TryGhost/Ghost](#t-2009852918) · [KeygraphHQ/shannon](#t-2001065059442) · [CherryHQ/cherry-studio](#t-200805155266) · [QuantumNous/new-api](#t-200717197250) · [dbeaver/dbeaver](#t-20044662669) · [yetone/magpie](#t-2001383809012) · [team-spotube/spotube](#t-200338719962) · [cypress-io/cypress](#t-20031629751) · [calcom/cal.diy](#t-200350360184) · [HKUDS/nanobot](#t-2001147094660) · [LibreChat-AI/LibreChat](#t-200600596928) · [siyuan-note/siyuan](#t-200291438522) · [DIYgod/RSSHub](#t-200127769231) · [prisma/orm](#t-200192925833) · [files-community/Files](#t-200164140756) · [juanfont/headscale](#t-200273871859) · [milvus-io/milvus](#t-200208728772) · [reactive-resume/reactive-resume](#t-200249995750) · [langchain-ai/langgraph](#t-200676672661) · [payloadcms/payload](#t-200327089870) · [logseq/logseq](#t-200266231149) · [grpc/grpc](#t-20027729880) · [vercel-labs/skills](#t-2001134543109) · [colinhacks/zod](#t-200245704608) · [gitroomhq/postiz-app](#t-200664013991) · [HeyPuter/puter](#t-200766341786) · [duckdb/duckdb](#t-200138754790) · [sxyazi/yazi](#t-200663900193) · [ShareX/ShareX](#t-20013428264) · [frappe/erpnext](#t-2001864233) · [anthropics/financial-services](#t-2001165056385) · [facebookresearch/faiss](#t-20081227005) · [can1357/oh-my-pi](#t-2001125856365) · [AlexsJones/llmfit](#t-2001158588224) · [JCodesMore/ai-website-cloner-template](#t-2001180745961) · [HKUDS/LightRAG](#t-200866513204) · [styled-components/styled-components](#t-20065794292) · [DioxusLabs/dioxus](#t-200329782568) · [Kong/insomnia](#t-20056899284) · [spacedriveapp/spacedrive](#t-200410749029) · [TriliumNext/Trilium](#t-20092111509) · [RSSNext/Folo](#t-200783512367) · [ant-design/ant-design-pro](#t-200101394335) · [anywhere-labs/dsh-desktop](#t-2001333321333) · [alibaba/arthas](#t-200146633589) · [utmapp/UTM](#t-200181042062) · [jdx/mise](#t-200586920414) · [meta/astryx](#t-2001131202426) · [hiddify/hiddify-app](#t-200643504282) · [sahat/hackathon-starter](#t-20014370955) · [pcottle/learnGitBranching](#t-2005405654) · [topoteretes/cognee](#t-200679343504) · [projectdiscovery/nuclei](#t-200252813491) · [BigPizzaV3/CodexPlusPlus](#t-2001230751102) · [Zackriya-Solutions/meetily](#t-200908589694) · [decolua/9router](#t-2001128025899) · [podman-container-tools/podman](#t-200109145553) · [remix-run/remix](#t-200307489284) · [atuinsh/atuin](#t-200301244405) · [filamentphp/filament](#t-200248372441) · [floci-io/floci](#t-2001160497244) · [conductor-oss/conductor](#t-200728981719) · [meta/rocksdb](#t-2006934395) · [ReactiveX/rxjs](#t-20032247847) · [every-app/open-seo](#t-2001168753718) · [nanocoai/nanoclaw](#t-2001146738089) · [transloadit/uppy](#t-20046273445) · [helm/helm](#t-20043723161) · [kestra-io/kestra](#t-200204164353) · [Genesis-Embodied-AI/genesis-world](#t-200712225112) · [jitsi/jitsi-meet](#t-20015225670) · [maotoumao/MusicFree](#t-200527600676) · [alibaba/page-agent](#t-2001062458369) · [huggingface/lerobot](#t-200748713144) · [citrolabs/ego-lite](#t-2001212503250) · [requarks/wiki](#t-20065848095) · [swagger-api/swagger-ui](#t-2002055965) · [phuryn/pm-skills](#t-2001170266927) · [agentskills/agentskills](#t-2001117639997) · [Wox-launcher/Wox](#t-20015315789) · [eslint/eslint](#t-20011061773) · [DuarteSantos8/openGym](#t-2001305213943) · [walkinglabs/learn-harness-engineering](#t-2001195243030) · [VoltAgent/awesome-claude-code-subagents](#t-2001029036679) · [deepset-ai/haystack](#t-200221654678) · [langbot-app/LangBot](#t-200575321313) · [pascalorg/editor](#t-2001077819522) · [apache/flink](#t-20020587599) · [bendlang/bend](#t-200684776900) · [XiaoYouChR/Ghost-Downloader-3](#t-200679086250) · [experientiallabs/experiential](#t-2001279659344) · [NativeScript/NativeScript](#t-20031492490) · [docmirror/dev-sidecar](#t-200299584778) · [homebridge/homebridge](#t-20027388642) · [temporalio/temporal](#t-200215654064) · [MaaAssistantArknights/MaaAssistantArknights](#t-200384520418) · [apache/skywalking](#t-20045721011) · [go-delve/delve](#t-20019994257) · [super-productivity/super-productivity](#t-20078243781) · [CymChad/BaseRecyclerViewAdapterHelper](#t-20055886798) · [onevcat/Kingfisher](#t-20033486016) · [krayin/laravel-crm](#t-200374132359) · [PrefectHQ/prefect](#t-200139199684) · [coleam00/Archon](#t-200929121414) · [meta/lexical](#t-200318341089) · [JanDeDobbeleer/oh-my-posh](#t-200175405157) · [Skyvern-AI/skyvern](#t-200764723738) · [kriasoft/react-starter-kit](#t-20018840003) · [saleor/saleor](#t-2008162715) · [czlonkowski/n8n-mcp](#t-200997890921) · [Usagi-org/ai-goofish-monitor](#t-2001020672081) · [forem/forem](#t-20073648678) · [tangency-labs/solidcraft](#t-2001409246014) · [google/adk-python](#t-200958830659) · [ai-openshell/openshell](#t-2001166129534) · [tiann/KernelSU](#t-200576303915) · [appium/appium](#t-2007530570) · [redis/go-redis](#t-2005179099) · [vulhub/vulhub](#t-20087699760) · [ColorlibHQ/gentelella](#t-20035658863) · [vitessio/vitess](#t-20011008207) · [triton-lang/triton](#t-20023496542) · [firecrawl/pdf-inspector](#t-2001151702019) · [a2ui-project/a2ui](#t-2001063641074) · [storytold/filmcraft](#t-2001398091865) · [go-playground/validator](#t-20030711774) · [ccusage/ccusage](#t-200992755069) · [docker-mailserver/docker-mailserver](#t-20033037215) · [xtool-org/xtool](#t-200889784913) · [laoma528/awesome-zhuiju-free](#t-2001260652867) · [nukeop/nuclear](#t-20068968979) · [lidge-jun/opencodex](#t-2001273824907) · [babalae/better-genshin-impact](#t-200683560668) · [eggjs/egg](#t-20061421257) · [gfx-rs/wgpu](#t-200148686316) · [subquery/subql](#t-200321530801) · [tusen-ai/naive-ui](#t-200373855820) · [bluesky-social/social-app](#t-200501027541) · [Tracer-Cloud/opensre](#t-2001133141258) · [pipecat-ai/pipecat](#t-200736272311) · [leon-ai/leon](#t-200169975410) · [MarlinFirmware/Marlin](#t-2002200856) · [ParadevAI/Paradev](#t-2001080370450) · [apache/brpc](#t-200102343794) · [playcanvas/engine](#t-20019696006) · [MODSetter/SurfSense](#t-200835975784) · [koel/koel](#t-20047495360) · [ionic-team/capacitor](#t-200111241370) · [Arindam200/awesome-ai-apps](#t-200933701586) · [getlantern/lantern](#t-2001380117) · [akitaonrails/ai-memory](#t-2001246148135) · [The-PR-Agent/pr-agent](#t-200662766482) · [storytold/lightcraft](#t-2001398185212) · [argoproj/argo-workflows](#t-200100982449) · [GreyDGL/PentestGPT](#t-200607013954) · [cloudflare/cloudflared](#t-200106867604) · [suitenumerique/docs](#t-200741012134) · [OrcaSlicer/OrcaSlicer](#t-200514553345) · [l0ng-ai/openidea](#t-2001428347546) · [CoplayDev/unity-mcp](#t-200950564038) · [diegomura/react-pdf](#t-20071293321) · [FreshRSS/FreshRSS](#t-2006322699) · [alibaba/MNN](#t-200181436799) · [lwouis/alt-tab-macos](#t-200202353432) · [amnezia-vpn/amnezia-client](#t-200315035371) · [ACE-Music/ACE-Step-1.5](#t-2001050131556) · [mikefarah/yq](#t-20043225113) · [passteque/gluetun](#t-200120530079) · [tracel-ai/burn](#t-200515368123) · [GLips/Figma-Context-MCP](#t-200931892749) · [electric-sql/pglite](#t-200759893102) · [Snapchat/Valdi](#t-2001091200903) · [YishenTu/claudian](#t-2001110782890) · [modelscope/ms-swift](#t-200673412924) · [goreleaser/goreleaser](#t-20077071454) · [quarkusio/quarkus](#t-200139914932) · [mltframework/shotcut](#t-2004118776) · [Kanaries/pygwalker](#t-200602389947) · [zitadel/zitadel](#t-200247714750) · [e2e-inc/e2e](#t-2001308631234) · [amir20/dozzle](#t-200155297903) · [CodebuffAI/freebuff](#t-200826515105) · [wanghongenpin/proxypin](#t-200649662864) · [nanobrowser/nanobrowser](#t-200910418754) · [pollen-robotics/microduck](#t-2001315850547) · [thunderbird/thunderbird-android](#t-2001326671) · [OpenWhispr/openwhispr](#t-2001004647857) · [TencentCloud/Octop](#t-2001293600453) · [fuma-nama/fumadocs](#t-200661644448) · [mrexodia/ida-pro-mcp](#t-200954963562) · [run-llama/liteparse](#t-2001153982569) · [redis/redis-py](#t-200363150) · [cookiecutter/cookiecutter-django](#t-20012115269) · [jrouwe/JoltPhysics](#t-200395341383) · [vrtmrz/obsidian-livesync](#t-200416356262) · [wechat-article/wechat-article-exporter](#t-200830077101) · [TwiN/gatus](#t-200206214867) · [tw93/Kami](#t-2001216173720) · [Wei-Shaw/claude-relay-service](#t-2001019432584) · [jo-inc/camofox-browser](#t-2001142274728) · [laradock/laradock](#t-20041152295) · [meshery/meshery](#t-200157554479) · [boardgameio/boardgame.io](#t-200111614342) · [zubair-trabzada/geo-seo-claude](#t-2001160693255) · [mas-cli/mas](#t-20040092232) · [lostindark/DriverStoreExplorer](#t-20061176492) · [dreamhunter2333/cloudflare_temp_email](#t-200678900558) · [Leantime/leantime](#t-20029745084) · [cloudflare/cloudflare-os](#t-2001211925923) · [nasa/fprime](#t-20095114723) · [quickwit-oss/quickwit](#t-200357707809) · [homer-dashboard/homer](#t-200137308006) · [BrasilAPI/BrasilAPI](#t-200237140949) · [FluentRead/FluentRead](#t-200734569425) · [bunkerity/bunkerweb](#t-200203456148) · [voxel51/fiftyone](#t-200257913595) · [spinabot/brigade](#t-2001274498048) · [dmtrKovalenko/fff](#t-2001029972503) · [tui-cs/Terminal.Gui](#t-200113807330) · [blinkospace/blinko](#t-200877230294) · [tambo-ai/tambo](#t-200815634288) · [pocket-id/pocket-id](#t-200841141075) · [huggingface/chat-ui](#t-200603085008) · [aws/amazon-sagemaker-examples](#t-200107937815) · [go-vgo/robotgo](#t-20069269563) · [evershopcommerce/evershop](#t-200364854508) · [droidrun/mobilerun](#t-200965313467) · [runcat-dev/RunCat365](#t-200285618804) · [xo/usql](#t-20083678416) · [usekaneo/kaneo](#t-200910422636) · [SeaQL/sea-orm](#t-200337322967) · [StylishThemes/GitHub-Dark](#t-2001219740) · [funstory-ai/BabelDOC](#t-200887914303) · [telekom-security/tpotce](#t-20027275442) · [tobymao/sqlglot](#t-200347277349) · [cloudflare/workerd](#t-200537085161) · [zuiidea/antd-admin](#t-20050334710) · [zenstory-ai/oh-story](#t-2001218208502) · [prusa3d/PrusaSlicer](#t-20052882701) · [mediago-dev/mediago](#t-200334485392) · [nhost/nhost](#t-200337414495) · [lollipopkit/ServerBox](#t-200405856817) · [webstudio-is/webstudio](#t-200469267771) · [CoreBunch/Instatic](#t-2001225753223) · [firezone/firezone](#t-200257787813) · [open-circle/valibot](#t-200663456281) · [jonobr1/two.js](#t-2005694937) · [tryatlas/atlas](#t-2001238992253) · [OneDragon-Anything/ZenlessZoneZero-OneDragon](#t-200811824730) · [agegr/pi-web](#t-2001188718672) · [fluxcd/flux2](#t-200258469100) · [egoist/mygo](#t-2001389416650) · [NomaDamas/k-skill](#t-2001190815318) · [withastro/flue](#t-2001152451571) · [openshift/origin](#t-20022442668) · [plastic-labs/honcho](#t-200689777286) · [Sylius/Sylius](#t-2002717549) · [schachmat/wego](#t-20026971815) · [six2dez/reconftw](#t-200325671936) · [nxtrace/NTrace-core](#t-200491101744) · [podman-desktop/podman-desktop](#t-200465844859) · [devlikeapro/waha](#t-200305646330) · [anomalyco/models.dev](#t-200996360053) · [dequelabs/axe-core](#t-20037205440) · [eternityspring/shuohao-skills](#t-2001325096132) · [htdt/godogen](#t-2001151667698) · [predis/predis](#t-200364315) · [evrone/go-clean-template](#t-200330616364) · [mnfst/llm-gateway](#t-200542185751) · [shiaho777/web-to-app](#t-2001104341840) · [tokio-rs/topcoat](#t-2001200534650) · [imaNNeo/fl_chart](#t-200186255460) · [TraderAlice/OpenAlice](#t-2001161025758) · [labring/laf](#t-200345325717) · [648540858/wvp-GB28181-pro](#t-200312830970) · [Blazity/next-enterprise](#t-200630874227) · [Kiranism/next-shadcn-dashboard-starter](#t-200713376647) · [jbaysolutions/vue-grid-layout](#t-20061133599) · [pyrefly-org/pyrefly](#t-200935685654) · [enricoros/big-AGI](#t-200615928156) · [epoko77-ai/im-not-ai](#t-2001220000506) · [nuxt/ui](#t-200428329515) · [luolangaga/tubatools](#t-2001248769131) · [un-pany/v3-admin-vite](#t-200483688672) · [vllm-project/semantic-router](#t-2001045247072) · [fullstackhero/dotnet-starter-kit](#t-200398181340)
 
 </details>
 
@@ -1906,6 +2258,16 @@ Legt die Abhängigkeitsrichtung zwischen Schema, Core, Protocol, Server und Clie
 <sub><b>Verbote</b>: Keine manuellen Änderungen an generierten Clients, keine Changesets, keine Stern- oder Alias-Importe, keine Tests aus dem Repository-Root, kein Warten des Servers auf das Laden von Plugins.</sub><br>
 <sub><b>Prüfbefehl</b>: <code>bun run check</code></sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/anomalyco/opencode/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/ultraworkers/claw-code"><img src="assets/previews/2001197021090.png" width="220" alt="Vorschau von ultraworkers/claw-code"></a></td>
+<td valign="top"><a name="t-2001197021090"></a><a href="https://github.com/ultraworkers/claw-code"><b>ultraworkers/claw-code</b></a><br>
+<sub>📄 CLAUDE.md + AGENTS.md · Rust · 7.3 KB · ⭐ 194.121 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Bildet einen Rust-CLI-Agent-Workspace und dessen Python-Paritätscode ab, legt Gates für fmt, clippy und Tests fest und verbietet unsafe-Code sowie direkte Pushes auf main.<br>
+<sub><b>Für</b>: Mitwirkende und Coding-Agents, die an einem Rust-CLI-Agent-Harness arbeiten</sub><br>
+<sub><b>Verbote</b>: Kein unsafe-Code, keine direkten Pushes auf main, keine Installation des veralteten crates.io-Pakets und kein automatisiertes Mergen oder Schließen von Remote-PRs und -Issues.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>cd rust &amp;&amp; cargo test --workspace</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/ultraworkers/claw-code/blob/HEAD/CLAUDE.md">CLAUDE.md</a> · <a href="https://github.com/ultraworkers/claw-code/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/twbs/bootstrap"><img src="assets/previews/2002126244.png" width="220" alt="Vorschau von twbs/bootstrap"></a></td>
@@ -2019,6 +2381,17 @@ Gibt einen Überblick über die Apps und Pakete im Supabase-Monorepo, listet CI-
 <sub><b>Original lesen</b>: <a href="https://github.com/supabase/supabase/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/nexu-io/open-design"><img src="assets/previews/2001223170290.png" width="220" alt="Vorschau von nexu-io/open-design"></a></td>
+<td valign="top"><a name="t-2001223170290"></a><a href="https://github.com/nexu-io/open-design"><b>nexu-io/open-design</b></a><br>
+<sub>📄 AGENTS.md · TypeScript · 58.1 KB · ⭐ 113.383 · 🕒 Regelstand 2026-12-28 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Bildet die Grenzen zwischen Apps, Paketen und Tools im Monorepo ab, legt eine einzige Regel für das Datenstammverzeichnis des Daemons fest und definiert Regeln für guard, Typecheck, CI und Release-Kanäle.<br>
+<sub><b>Für</b>: Teams mit TypeScript-pnpm-Monorepo samt lokalem Daemon, Web-App und Electron-Shell</sub><br>
+<sub><b>Läuft auf</b>: macOS, Linux, Windows</sub><br>
+<sub><b>Verbote</b>: Keine build- oder test-Aliasse im Root, keine alten Lifecycle-Skripte oder entfernten Verzeichnisse; keine erfundenen Datenpfade; ohne Aufforderung keine vollständigen Daemon- oder Web-Testsuites lokal ausführen.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>pnpm guard &amp;&amp; pnpm typecheck</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/nexu-io/open-design/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/localsend/localsend"><img src="assets/previews/200578822531.png" width="220" alt="Vorschau von localsend/localsend"></a></td>
 <td valign="top"><a name="t-200578822531"></a><a href="https://github.com/localsend/localsend"><b>localsend/localsend</b></a><br>
 <sub>📄 AGENTS.md · Dart · 12.7 KB · ⭐ 106.011 · 🕒 Regelstand 2026-12-27 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
@@ -2098,6 +2471,16 @@ Legt Go-Nebenläufigkeitsregeln für UI-Thread-Aktualisierungen und Mutexe fest,
 <sub><b>Original lesen</b>: <a href="https://github.com/jesseduffield/lazygit/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/colbymchenry/codegraph"><img src="assets/previews/2001137078255.png" width="220" alt="Vorschau von colbymchenry/codegraph"></a></td>
+<td valign="top"><a name="t-2001137078255"></a><a href="https://github.com/colbymchenry/codegraph"><b>colbymchenry/codegraph</b></a><br>
+<sub>📄 CLAUDE.md + AGENTS.md · TypeScript · 54.7 KB · ⭐ 81.025 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Erfasst CodeGraphs Pipeline von der Extraktion bis zum Kontext samt Modulgrenzen und legt Regeln für Build, Asset-Kopieren, Installer-Tests und MCP-Antworten fest.<br>
+<sub><b>Für</b>: Mitwirkende an einer TypeScript-Bibliothek für Code-Intelligence mit CLI und MCP-Server</sub><br>
+<sub><b>Verbote</b>: Keine Indexierungs-Imports in der Haupteinstiegsdatei; keine Fehler-Flags für behebbare MCP-Fälle; keine doppelten Tool-Hinweise; keine Performance-Regressionen beim Retrieval.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>npm test</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/colbymchenry/codegraph/blob/HEAD/CLAUDE.md">CLAUDE.md</a> · <a href="https://github.com/colbymchenry/codegraph/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/apache/superset"><img src="assets/previews/20039464018.png" width="220" alt="Vorschau von apache/superset"></a></td>
 <td valign="top"><a name="t-20039464018"></a><a href="https://github.com/apache/superset"><b>apache/superset</b></a><br>
 <sub>📄 AGENTS.md · Python · 20.0 KB · ⭐ 76.108 · 🕒 Regelstand 2026-12-25 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
@@ -2166,6 +2549,27 @@ Beschreibt die Go-Paketschichten mit per depguard erzwungenen, nur abwärts geri
 <sub><b>Verbote</b>: Keine manuelle Bearbeitung generierter Proto-Ausgaben und keine Sammel-Utility-Pakete; vor schwergewichtigen Abhängigkeiten, Auth-/Token-Änderungen oder Änderungen an Docker- und Release-Workflows nachfragen.</sub><br>
 <sub><b>Prüfbefehl</b>: <code>cd web &amp;&amp; pnpm lint &amp;&amp; pnpm test</code></sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/usememos/memos/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/marktext/marktext"><img src="assets/previews/200110446844.png" width="220" alt="Vorschau von marktext/marktext"></a></td>
+<td valign="top"><a name="t-200110446844"></a><a href="https://github.com/marktext/marktext"><b>marktext/marktext</b></a><br>
+<sub>📄 AGENTS.md · TypeScript · 17.1 KB · ⭐ 65.265 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Beschreibt das pnpm-Monorepo und die Electron-Prozessgrenzen, hält den Renderer mit typisiertem IPC in der Sandbox und verlangt Lint und Typprüfung vor Commits.<br>
+<sub><b>Für</b>: Mitwirkende am TypeScript-Monorepo eines Markdown-Editors mit Electron und Vue 3</sub><br>
+<sub><b>Läuft auf</b>: macOS, Linux, Windows</sub><br>
+<sub><b>Verbote</b>: Kein require() im Renderer-Code, keine Zustandsänderungen in Bedingungen, keine Kommentare, die den Code wiederholen, keine committeten PR-Screenshots; PRs zielen auf develop, nicht auf main.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>pnpm run lint &amp;&amp; pnpm run typecheck</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/marktext/marktext/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp"><img src="assets/previews/2001054793726.png" width="220" alt="Vorschau von ChromeDevTools/chrome-devtools-mcp"></a></td>
+<td valign="top"><a name="t-2001054793726"></a><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp"><b>ChromeDevTools/chrome-devtools-mcp</b></a><br>
+<sub>📄 AGENTS.md · TypeScript · 8.4 KB · ⭐ 64.498 · 🕒 Regelstand 2026-12-28 · ⚖️ BSD-3-Clause (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Beschreibt die leichtgewichtigen und die lazy geladenen Browser-Bundles sowie die Schichtgrenzen, verbietet Type Escapes wie any und legt Mock-first-Tests und Prüfungen vor dem Einreichen fest.<br>
+<sub><b>Für</b>: Mitwirkende an diesem TypeScript-MCP-Server samt CLI innerhalb von devtools-frontend</sub><br>
+<sub><b>Verbote</b>: Kein any, keine Type Casts, Non-Null-Assertions oder TS-Suppression-Kommentare; keine Wert-Importe aus Browser-Bundles in Startmodulen; keine Secrets in Logs.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>npm run build</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/router-for-me/CLIProxyAPI"><img src="assets/previews/2001012087571.png" width="220" alt="Vorschau von router-for-me/CLIProxyAPI"></a></td>
@@ -2240,6 +2644,16 @@ Beschreibt die Grenzen für Daten, IPC, Fenster, Services und Pfade und verlangt
 <sub><b>Original lesen</b>: <a href="https://github.com/CherryHQ/cherry-studio/blob/HEAD/CLAUDE.md">CLAUDE.md</a></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/QuantumNous/new-api"><img src="assets/previews/200717197250.png" width="220" alt="Vorschau von QuantumNous/new-api"></a></td>
+<td valign="top"><a name="t-200717197250"></a><a href="https://github.com/QuantumNous/new-api"><b>QuantumNous/new-api</b></a><br>
+<sub>📄 CLAUDE.md + AGENTS.md · Go · 27.0 KB · ⭐ 54.150 · 🕒 Regelstand 2026-12-28 · ⚖️ AGPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
+Verlangt drei unabhängig baubare Go-Module, Kompatibilität mit SQLite, MySQL und PostgreSQL, gemeinsame JSON-Wrapper, OWASP-konforme Änderungen an der Authentifizierung und die verpflichtende Lektüre der Abrechnungsregeln.<br>
+<sub><b>Für</b>: Beitragende zu einem KI-API-Gateway in Go und React mit Abrechnung und mehreren Datenbanken</sub><br>
+<sub><b>Verbote</b>: Keine direkten encoding/json-Aufrufe im Business-Code, keine Root-Importe aus unabhängigen Modulen, keine unverlangten Dateien unter docs/, keine Plugin-Dokumentationsdateien und keine Secrets in Audit-Logs der Authentifizierung.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>GOWORK=off go build ./...</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/QuantumNous/new-api/blob/HEAD/CLAUDE.md">CLAUDE.md</a> · <a href="https://github.com/QuantumNous/new-api/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/dbeaver/dbeaver"><img src="assets/previews/20044662669.png" width="220" alt="Vorschau von dbeaver/dbeaver"></a></td>
 <td valign="top"><a name="t-20044662669"></a><a href="https://github.com/dbeaver/dbeaver"><b>dbeaver/dbeaver</b></a><br>
 <sub>📄 AGENTS.md · Java · 6.9 KB · ⭐ 52.805 · 🕒 Regelstand 2026-12-25 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
@@ -2301,6 +2715,16 @@ Zieht klare Grenzen, sodass die Policy im Python-Gateway und der Channel-Code in
 <sub><b>Original lesen</b>: <a href="https://github.com/HKUDS/nanobot/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/LibreChat-AI/LibreChat"><img src="assets/previews/200600596928.png" width="220" alt="Vorschau von LibreChat-AI/LibreChat"></a></td>
+<td valign="top"><a name="t-200600596928"></a><a href="https://github.com/LibreChat-AI/LibreChat"><b>LibreChat-AI/LibreChat</b></a><br>
+<sub>📄 AGENTS.md · TypeScript · 19.0 KB · ⭐ 48.561 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Beschreibt die Paketgrenzen zwischen TypeScript-Backend, Daten und Client und legt für LibreChat Zielbranches, Typecheck-Gates, Verträge zur Fehlerbehandlung und Datenschutzregeln für Telemetrie fest.<br>
+<sub><b>Für</b>: Mitwirkende und Coding-Agents, die am Monorepo von LibreChat mit TypeScript, Express und React arbeiten</sub><br>
+<sub><b>Verbote</b>: Keine neue Logik im Legacy-CJS unter api, keine Mongoose-Typen in exportierten Signaturen, keine rohen Fehler an Clients, keine Radix-Dropdown-Menüs, keine Backport-PRs nach main.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>npm run typecheck</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/LibreChat-AI/LibreChat/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/siyuan-note/siyuan"><img src="assets/previews/200291438522.png" width="220" alt="Vorschau von siyuan-note/siyuan"></a></td>
 <td valign="top"><a name="t-200291438522"></a><a href="https://github.com/siyuan-note/siyuan"><b>siyuan-note/siyuan</b></a><br>
 <sub>📄 AGENTS.md · TypeScript · 14.9 KB · ⭐ 47.822 · 🕒 Regelstand 2026-12-25 · ⚖️ AGPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
@@ -2341,6 +2765,16 @@ Legt für einen WinUI-3-Dateimanager Regeln zu nativer Interop, Native AOT und d
 <sub><b>Original lesen</b>: <a href="https://github.com/files-community/Files/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/juanfont/headscale"><img src="assets/previews/200273871859.png" width="220" alt="Vorschau von juanfont/headscale"></a></td>
+<td valign="top"><a name="t-200273871859"></a><a href="https://github.com/juanfont/headscale"><b>juanfont/headscale</b></a><br>
+<sub>📄 AGENTS.md · Go · 6.1 KB · ⭐ 47.304 · 🕒 Regelstand 2026-12-28 · ⚖️ BSD-3-Clause (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Beschreibt Headscales Schichtgrenzen zwischen State, Policy und CLI, die Node-Zugehörigkeit per Tag oder Benutzer, generierte Dateien sowie die Gates für Go-Tests, Linting und Abhängigkeiten.<br>
+<sub><b>Für</b>: Mitwirkende an Headscale, einem mit Nix gebauten Tailscale-Control-Server in Go</sub><br>
+<sub><b>Verbote</b>: Keine pre-commit-Hooks überspringen, keine generierten Dateien bearbeiten, config nicht aus den Paketen types, DNS, DERP oder policy importieren und keine Flags des Integrationstools raten.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>make test</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/juanfont/headscale/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/milvus-io/milvus"><img src="assets/previews/200208728772.png" width="220" alt="Vorschau von milvus-io/milvus"></a></td>
 <td valign="top"><a name="t-200208728772"></a><a href="https://github.com/milvus-io/milvus"><b>milvus-io/milvus</b></a><br>
 <sub>📄 CLAUDE.md · Go · 12.3 KB · ⭐ 46.949 · 🕒 Regelstand 2026-12-26 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
@@ -2351,6 +2785,17 @@ Gibt einen Überblick über Koordinatoren, Knoten und Subsystem-Dokumentation un
 <sub><b>Original lesen</b>: <a href="https://github.com/milvus-io/milvus/blob/HEAD/CLAUDE.md">CLAUDE.md</a></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/reactive-resume/reactive-resume"><img src="assets/previews/200249995750.png" width="220" alt="Vorschau von reactive-resume/reactive-resume"></a></td>
+<td valign="top"><a name="t-200249995750"></a><a href="https://github.com/reactive-resume/reactive-resume"><b>reactive-resume/reactive-resume</b></a><br>
+<sub>📄 AGENTS.md · TypeScript · 13.0 KB · ⭐ 46.876 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Beschreibt Paketzuständigkeiten und Importgrenzen über Web, Mobile und Server hinweg und verlangt vor der Übergabe Parität zwischen Web und Mobile, abwärtskompatible APIs und Checks der betroffenen Pakete.<br>
+<sub><b>Für</b>: Teams mit TypeScript-pnpm-Monorepo, die Web- und Expo-Mobile-Apps gemeinsam ausliefern</sub><br>
+<sub><b>Läuft auf</b>: Web</sub><br>
+<sub><b>Verbote</b>: Keine KI-Attribution in Commits, keine Zugangsdaten oder personenbezogenen Daten in Quellcode oder Logs, kein manuelles Bearbeiten des generierten Routenbaums, keine paketübergreifenden Importe über Quellpfade.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>pnpm check:affected</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/reactive-resume/reactive-resume/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/langchain-ai/langgraph"><img src="assets/previews/200676672661.png" width="220" alt="Vorschau von langchain-ai/langgraph"></a></td>
 <td valign="top"><a name="t-200676672661"></a><a href="https://github.com/langchain-ai/langgraph"><b>langchain-ai/langgraph</b></a><br>
 <sub>📄 AGENTS.md · Python · 3.9 KB · ⭐ 46.738 · 🕒 Regelstand 2026-12-25 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
@@ -2359,6 +2804,15 @@ Beschreibt die Libraries des Monorepos und ihre Abhängigkeiten, begrenzt neue �
 <sub><b>Verbote</b>: Keine Komfort-Aliasse oder -Überladungen, keine Agent-Features in reinen Wartungspaketen, kein beiläufiges Entfernen öffentlichen Verhaltens, keine Code-Formatierung mit doppelten Backticks.</sub><br>
 <sub><b>Prüfbefehl</b>: <code>make lint</code></sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/langchain-ai/langgraph/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/payloadcms/payload"><img src="assets/previews/200327089870.png" width="220" alt="Vorschau von payloadcms/payload"></a></td>
+<td valign="top"><a name="t-200327089870"></a><a href="https://github.com/payloadcms/payload"><b>payloadcms/payload</b></a><br>
+<sub>📄 AGENTS.md · TypeScript · 6.7 KB · ⭐ 46.375 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Legt für Payload TypeScript-Konventionen, Exportgrenzen zwischen Client und Server, Standardwerte der Zugriffskontrolle, Regeln für CSS-Tokens, Fixtures für Integrationstests und Pull Requests für zwei Branches fest.<br>
+<sub><b>Für</b>: Mitwirkende und Coding-Agents, die am TypeScript-Monorepo von Payload arbeiten</sub><br>
+<sub><b>Verbote</b>: Keine Wildcard-Re-Exporte, fest codierten UI-Strings, Überschreibungen der Zugriffskontrolle für Benutzer, neues SCSS oder nicht gekennzeichneten Breaking Changes; Push oder Pull Requests nur auf Aufforderung.</sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/payloadcms/payload/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/logseq/logseq"><img src="assets/previews/200266231149.png" width="220" alt="Vorschau von logseq/logseq"></a></td>
@@ -2428,6 +2882,16 @@ Beschreibt die Query-Pipeline und die Quellverzeichnisse von DuckDB und legt C++
 <sub><b>Original lesen</b>: <a href="https://github.com/duckdb/duckdb/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/sxyazi/yazi"><img src="assets/previews/200663900193.png" width="220" alt="Vorschau von sxyazi/yazi"></a></td>
+<td valign="top"><a name="t-200663900193"></a><a href="https://github.com/sxyazi/yazi"><b>sxyazi/yazi</b></a><br>
+<sub>📄 AGENTS.md · Rust · 16.5 KB · ⭐ 44.290 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Legt Rust- und Lua-Konventionen für einen Cargo-Workspace fest: Modulaufbau, Grenzen zwischen URL- und Dateisystem-Backend, minimale Diffs sowie Validierung pro Paket mit check, test und clippy.<br>
+<sub><b>Für</b>: Rust-Workspaces mit Lua-Plugins, die strenge Stil- und Vereinfachungsregeln wollen</sub><br>
+<sub><b>Verbote</b>: Keine von Agents erstellten Issues, Pull Requests oder Kommentare. Keine unverlangten Teständerungen oder Release-Builds. Keine auf Pfade beschränkte Sichtbarkeit und keine Nightly-only-Features außer für die Formatierung.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>stylua --color always --check .</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/sxyazi/yazi/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/ShareX/ShareX"><img src="assets/previews/20013428264.png" width="220" alt="Vorschau von ShareX/ShareX"></a></td>
 <td valign="top"><a name="t-20013428264"></a><a href="https://github.com/ShareX/ShareX"><b>ShareX/ShareX</b></a><br>
 <sub>📄 AGENTS.md · C# · 12.2 KB · ⭐ 42.644 · 🕒 Regelstand 2026-12-27 · ⚖️ GPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
@@ -2468,6 +2932,16 @@ Legt die Designentscheidungen von Faiss zu Index-Klassen, Fehlermakros, CMake-Qu
 <sub><b>Original lesen</b>: <a href="https://github.com/facebookresearch/faiss/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/can1357/oh-my-pi"><img src="assets/previews/2001125856365.png" width="220" alt="Vorschau von can1357/oh-my-pi"></a></td>
+<td valign="top"><a name="t-2001125856365"></a><a href="https://github.com/can1357/oh-my-pi"><b>can1357/oh-my-pi</b></a><br>
+<sub>📄 AGENTS.md · TypeScript · 32.3 KB · ⭐ 41.911 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Erfasst die Pakete des Monorepos und legt fest, wohin Modellrichtlinien, Shell-Befehlsverhalten, Prompts und gemeinsame Utilities gehören, samt Coding-Konventionen für TypeScript und Bun.<br>
+<sub><b>Für</b>: Mitwirkende an einem CLI-Coding-Agent in Bun und TypeScript mit Rust-Crates</sub><br>
+<sub><b>Verbote</b>: Keine unaufgeforderten Commits, keine unbestätigten GitHub-Posts, keine manuell bearbeiteten generierten Modelldateien, keine Inline-Imports, kein direktes tsc oder cargo test und kein Console-Logging unter der TUI.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>bun check</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/can1357/oh-my-pi/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/AlexsJones/llmfit"><img src="assets/previews/2001158588224.png" width="220" alt="Vorschau von AlexsJones/llmfit"></a></td>
 <td valign="top"><a name="t-2001158588224"></a><a href="https://github.com/AlexsJones/llmfit"><b>AlexsJones/llmfit</b></a><br>
 <sub>📄 AGENTS.md · Rust · 14.4 KB · ⭐ 41.907 · 🕒 Regelstand 2026-12-27 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
@@ -2488,6 +2962,16 @@ Zeigt, wo in einer Next.js-Vorlage zum Klonen von Websites die seitenspezifische
 <sub><b>Verbote</b>: Keine `any`-Typen, keine eigenen Designänderungen beim Nachbilden des Ziels, keine Platzhalterinhalte und keine Duplizierung des Klon-Workflows in der Claude-Befehlsdatei.</sub><br>
 <sub><b>Prüfbefehl</b>: <code>npm run check</code></sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/JCodesMore/ai-website-cloner-template/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/HKUDS/LightRAG"><img src="assets/previews/200866513204.png" width="220" alt="Vorschau von HKUDS/LightRAG"></a></td>
+<td valign="top"><a name="t-200866513204"></a><a href="https://github.com/HKUDS/LightRAG"><b>HKUDS/LightRAG</b></a><br>
+<sub>📄 AGENTS.md · Python · 45.9 KB · ⭐ 41.310 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Beschreibt den Modulaufbau von LightRAG und verlangt, vor Änderungen am Code für Storage, Pipeline-Nebenläufigkeit, Purge-Wiederherstellung, Konfiguration oder Relationsgewichte die Design-Verträge zu lesen.<br>
+<sub><b>Für</b>: Mitwirkende an einem Python-RAG-Framework mit austauschbarem Storage und React-WebUI</sub><br>
+<sub><b>Verbote</b>: Niemals Daten verlieren oder Fehler verschlucken; keine Live-Dienste in Unit-Tests; niemals Metadaten zum Schreibstatus nachträglich befüllen; das CLI-Paket darf die Core-Bibliothek nicht importieren.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>bun test</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/HKUDS/LightRAG/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/styled-components/styled-components"><img src="assets/previews/20065794292.png" width="220" alt="Vorschau von styled-components/styled-components"></a></td>
@@ -2529,6 +3013,28 @@ Beschreibt eine Rust-Daemon-Client-Architektur mit Action- und Query-Modulen, Ma
 <sub><b>Verbote</b>: Keine manuellen Wire-Implementierungen, kein println, keine Casts auf any und keine neu definierten Backend-Typen; vor dem Bereinigen des Cargo-Builds nachfragen; nie annehmen, dass sich Source-Stores neu aufbauen lassen.</sub><br>
 <sub><b>Prüfbefehl</b>: <code>cargo test --workspace</code></sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/spacedriveapp/spacedrive/blob/HEAD/CLAUDE.md">CLAUDE.md</a> · <a href="https://github.com/spacedriveapp/spacedrive/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/TriliumNext/Trilium"><img src="assets/previews/20092111509.png" width="220" alt="Vorschau von TriliumNext/Trilium"></a></td>
+<td valign="top"><a name="t-20092111509"></a><a href="https://github.com/TriliumNext/Trilium"><b>TriliumNext/Trilium</b></a><br>
+<sub>📄 CLAUDE.md · TypeScript · 52.7 KB · ⭐ 39.653 · 🕒 Regelstand 2026-12-28 · ⚖️ AGPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
+Beschreibt Apps, gemeinsamen Core, Cache-Schichten und UI-Konventionen eines pnpm-Monorepos und legt Regeln für Typprüfung, eng gefasste Tests und die Nutzung von git fest.<br>
+<sub><b>Für</b>: Mitwirkende am TypeScript-Monorepo von Trilium mit Server, Preact-Client, Electron- und Browser-Builds</sub><br>
+<sub><b>Läuft auf</b>: Linux, Web, iOS, Android</sub><br>
+<sub><b>Verbote</b>: Keine ESLint-Läufe, keine vollständigen Testsuiten während der Entwicklung, keine git-Operationen über den gesamten Tree, keine Issue-Kommentare, keine direkten Datenbankschreibzugriffe und keine Node-Built-ins im gemeinsamen Core.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>pnpm typecheck</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/TriliumNext/Trilium/blob/HEAD/CLAUDE.md">CLAUDE.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/RSSNext/Folo"><img src="assets/previews/200783512367.png" width="220" alt="Vorschau von RSSNext/Folo"></a></td>
+<td valign="top"><a name="t-200783512367"></a><a href="https://github.com/RSSNext/Folo"><b>RSSNext/Folo</b></a><br>
+<sub>📄 AGENTS.md · TypeScript · 7.5 KB · ⭐ 39.558 · 🕒 Regelstand 2026-12-28 · ⚖️ AGPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
+Beschreibt die Apps und gemeinsamen Pakete eines Monorepos mit pnpm und Turbo, legt Konventionen für UI-Farben, Icons und Motion fest und verlangt Typecheck, Lint und dann Tests.<br>
+<sub><b>Für</b>: TypeScript-Teams, die Electron-, Web- und Expo-Apps in einem Monorepo entwickeln</sub><br>
+<sub><b>Läuft auf</b>: Web, iOS, Android</sub><br>
+<sub><b>Verbote</b>: `any`, Inline-Styles in JSX, `node:path`, i18n-Standardwerte oder Schlüssel im verschachtelten Stil sowie externe React-Native-Stylesheets für neue UI vermeiden.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>pnpm run typecheck</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/RSSNext/Folo/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/ant-design/ant-design-pro"><img src="assets/previews/200101394335.png" width="220" alt="Vorschau von ant-design/ant-design-pro"></a></td>
@@ -2622,6 +3128,17 @@ Stellt die simulierte git-Engine, das Parsen der Befehle, die Visualisierung, di
 <sub><b>Original lesen</b>: <a href="https://github.com/pcottle/learnGitBranching/blob/HEAD/CLAUDE.md">CLAUDE.md</a></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/topoteretes/cognee"><img src="assets/previews/200679343504.png" width="220" alt="Vorschau von topoteretes/cognee"></a></td>
+<td valign="top"><a name="t-200679343504"></a><a href="https://github.com/topoteretes/cognee"><b>topoteretes/cognee</b></a><br>
+<sub>📄 AGENTS.md · Python · 7.8 KB · ⭐ 34.157 · 🕒 Regelstand 2026-12-28 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Beschreibt den Aufbau des Python-Repositorys, legt Designprinzipien wie Fail-fast und den Verzicht auf Fallbacks fest und prüft Schichtgrenzen mit enola gegen eine deklarierte Intent-Datei.<br>
+<sub><b>Für</b>: Beitragende mit Python 3.10–3.14 zu SDK, API, Pipelines und Adaptern von Cognee</sub><br>
+<sub><b>Läuft auf</b>: Windows</sub><br>
+<sub><b>Verbote</b>: Keine Fallbacks, Backups oder unverlangten Limits und Ablauffristen; vor Änderungen an bestehenden Grenzwerten nachfragen; blockierende Arbeit aus asynchronen Request-Pfaden heraushalten; nur gezielte, minimale Änderungen.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>uv run pytest cognee/tests/unit/</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/topoteretes/cognee/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/projectdiscovery/nuclei"><img src="assets/previews/200252813491.png" width="220" alt="Vorschau von projectdiscovery/nuclei"></a></td>
 <td valign="top"><a name="t-200252813491"></a><a href="https://github.com/projectdiscovery/nuclei"><b>projectdiscovery/nuclei</b></a><br>
 <sub>📄 CLAUDE.md · Go · 4.1 KB · ⭐ 34.005 · 🕒 Regelstand 2026-12-25 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
@@ -2705,6 +3222,16 @@ Gibt einen Überblick über die Classic-Livewire-Pakete von Filament und die exp
 <sub><b>Original lesen</b>: <a href="https://github.com/filamentphp/filament/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/floci-io/floci"><img src="assets/previews/2001160497244.png" width="220" alt="Vorschau von floci-io/floci"></a></td>
+<td valign="top"><a name="t-2001160497244"></a><a href="https://github.com/floci-io/floci"><b>floci-io/floci</b></a><br>
+<sub>📄 AGENTS.md · Java · 29.9 KB · ⭐ 32.691 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Erfasst die Schichten, AWS-Wire-Protokolle und die Storage-Factory eines AWS-Emulators in Java, mit Schritten zum Hinzufügen von Services und CloudFormation-Typen sowie Prüfungen auf Partitionsliterale.<br>
+<sub><b>Für</b>: Mitwirkende mit Java 25 und Quarkus, die AWS-kompatible Emulator-Services entwickeln</sub><br>
+<sub><b>Verbote</b>: Keine eigenen Endpunktformen, keine Formatänderungen aus Bequemlichkeit, keine unaufgeforderten großen Refactorings, keine direkte Storage-Instanziierung, keine hartcodierten Partitionsliterale, keine leeren catch-Blöcke und keine latest-Image-Tags.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>./mvnw test</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/floci-io/floci/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/conductor-oss/conductor"><img src="assets/previews/200728981719.png" width="220" alt="Vorschau von conductor-oss/conductor"></a></td>
 <td valign="top"><a name="t-200728981719"></a><a href="https://github.com/conductor-oss/conductor"><b>conductor-oss/conductor</b></a><br>
 <sub>📄 CLAUDE.md + AGENTS.md · Java · 12.1 KB · ⭐ 32.609 · 🕒 Regelstand 2026-12-25 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
@@ -2743,6 +3270,26 @@ Legt die Schichtung in Server Function, Service und Repository, duale SQLite- un
 <sub><b>Verbote</b>: Keine Wrangler- oder cf-Deploys im Every App-Modus, keine vom Client gelieferte Identität, keine gemockten ORM-Ketten, keine reinen Test-Exports, keine Secrets in Doku oder Logs.</sub><br>
 <sub><b>Prüfbefehl</b>: <code>node .agents/skills/design-pass/scripts/check.mjs</code></sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/every-app/open-seo/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/nanocoai/nanoclaw"><img src="assets/previews/2001146738089.png" width="220" alt="Vorschau von nanocoai/nanoclaw"></a></td>
+<td valign="top"><a name="t-2001146738089"></a><a href="https://github.com/nanocoai/nanoclaw"><b>nanocoai/nanoclaw</b></a><br>
+<sub>📄 CLAUDE.md · TypeScript · 33.6 KB · ⭐ 31.349 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Erfasst Host-Prozess, Agent-Container pro Session, die Nachrichtenaufteilung auf zwei Datenbanken, das Entitätsmodell und zentrale Quelldateien, dazu Regeln für v1-zu-v2-Merges, Zugangsdaten und Pull Requests.<br>
+<sub><b>Für</b>: TypeScript-Entwickler, die mit Node und Bun an einem containerisierten persönlichen KI-Assistenten arbeiten</sub><br>
+<sub><b>Verbote</b>: Kein manuelles Mergen von v2 in v1-Installationen; neu generierte Gruppendateien niemals bearbeiten; Secrets bleiben im Gateway; PR-Diffs zeigen und auf Freigabe warten.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>pnpm test</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/nanocoai/nanoclaw/blob/HEAD/CLAUDE.md">CLAUDE.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/transloadit/uppy"><img src="assets/previews/20046273445.png" width="220" alt="Vorschau von transloadit/uppy"></a></td>
+<td valign="top"><a name="t-20046273445"></a><a href="https://github.com/transloadit/uppy"><b>transloadit/uppy</b></a><br>
+<sub>📄 AGENTS.md · TypeScript · 5.9 KB · ⭐ 31.124 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Beschreibt die Monorepo-Pakete und Plugin-Typen von Uppy, verlangt Biome und Typecheck vor Commits, verbietet inkompatible Änderungen an der Companion-API und fordert ein unabhängiges KI-Review für Pull Requests.<br>
+<sub><b>Für</b>: Mitwirkende und Coding-Agents, die am TypeScript-Monorepo von Uppy mit Yarn-Workspaces arbeiten</sub><br>
+<sub><b>Verbote</b>: Keine Commits von API-Schlüsseln oder Tokens; keine Brüche bei Companion-Endpunkten, Konfiguration, OAuth-Redirects oder Client-Kompatibilität; kein Merge ohne unabhängiges Agent-Review.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>yarn check &amp;&amp; yarn typecheck</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/transloadit/uppy/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/helm/helm"><img src="assets/previews/20043723161.png" width="220" alt="Vorschau von helm/helm"></a></td>
@@ -2816,6 +3363,17 @@ Beschreibt den Aufbau des Pakets src/lerobot und legt Regeln für paketübergrei
 <sub><b>Original lesen</b>: <a href="https://github.com/huggingface/lerobot/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/citrolabs/ego-lite"><img src="assets/previews/2001212503250.png" width="220" alt="Vorschau von citrolabs/ego-lite"></a></td>
+<td valign="top"><a name="t-2001212503250"></a><a href="https://github.com/citrolabs/ego-lite"><b>citrolabs/ego-lite</b></a><br>
+<sub>📄 AGENTS.md · JavaScript · 12.2 KB · ⭐ 29.627 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Bildet die Runtime-Module und das Task-Space-Modell des CDP-Harness ego-browser ab, legt fest, was in den Browser statt ins SDK gehört, und definiert Test-Gates.<br>
+<sub><b>Für</b>: Node-22+-ESM-Entwickler, die an SDKs zur Browser-Automatisierung und an Agent-Skills arbeiten</sub><br>
+<sub><b>Läuft auf</b>: macOS, Windows</sub><br>
+<sub><b>Verbote</b>: Keine SDK-Workarounds für Lücken im Browser bauen, die Skill-Kopie des Plugins nicht von Hand bearbeiten und während E2E-Läufen weder manuell die Kontrolle übernehmen noch Spaces wiederverwenden.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>npm test</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/citrolabs/ego-lite/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/requarks/wiki"><img src="assets/previews/20065848095.png" width="220" alt="Vorschau von requarks/wiki"></a></td>
 <td valign="top"><a name="t-20065848095"></a><a href="https://github.com/requarks/wiki"><b>requarks/wiki</b></a><br>
 <sub>📄 CLAUDE.md · TypeScript · 27.8 KB · ⭐ 29.534 · 🕒 Regelstand 2026-12-25 · ⚖️ AGPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
@@ -2847,6 +3405,15 @@ Beschreibt einen Marketplace mit neun Plugins, verbietet pluginübergreifende Be
 <sub><b>Original lesen</b>: <a href="https://github.com/phuryn/pm-skills/blob/HEAD/CLAUDE.md">CLAUDE.md</a></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/agentskills/agentskills"><img src="assets/previews/2001117639997.png" width="220" alt="Vorschau von agentskills/agentskills"></a></td>
+<td valign="top"><a name="t-2001117639997"></a><a href="https://github.com/agentskills/agentskills"><b>agentskills/agentskills</b></a><br>
+<sub>📄 AGENTS.md · Python · 1.9 KB · ⭐ 28.392 · 🕒 Regelstand 2026-12-28 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Legt die Spezifikationsdatei als alleinige Autorität für das Format fest, begrenzt Arbeiten an der Demo-Referenzbibliothek und verweist Mitwirkende auf CONTRIBUTING.md.<br>
+<sub><b>Für</b>: Mitwirkende an der Agent-Skills-Spezifikation und ihrer Mintlify-Dokumentationsseite</sub><br>
+<sub><b>Verbote</b>: Keine spekulativen Formatanforderungen hinzufügen, Implementierungsverhalten nicht als normativ behandeln und skills-ref/ nur ändern, wenn die Aufgabe dies ausdrücklich umfasst.</sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/agentskills/agentskills/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/Wox-launcher/Wox"><img src="assets/previews/20015315789.png" width="220" alt="Vorschau von Wox-launcher/Wox"></a></td>
 <td valign="top"><a name="t-20015315789"></a><a href="https://github.com/Wox-launcher/Wox"><b>Wox-launcher/Wox</b></a><br>
 <sub>📄 AGENTS.md · Go · 12.6 KB · ⭐ 27.864 · 🕒 Regelstand 2026-12-25 · ⚖️ GPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
@@ -2865,6 +3432,17 @@ Stellt ESLints strikte Schichtung von der CLI bis zu den Regeln dar, begrenzt, w
 <sub><b>Verbote</b>: Kein Datei-I/O, keine Konsole und kein async in Linter und Regeln; niemals Tests löschen oder generierte Dateien von Hand bearbeiten; KI-verfasste GitHub-Inhalte müssen offengelegt werden.</sub><br>
 <sub><b>Prüfbefehl</b>: <code>npm test</code></sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/eslint/eslint/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/DuarteSantos8/openGym"><img src="assets/previews/2001305213943.png" width="220" alt="Vorschau von DuarteSantos8/openGym"></a></td>
+<td valign="top"><a name="t-2001305213943"></a><a href="https://github.com/DuarteSantos8/openGym"><b>DuarteSantos8/openGym</b></a><br>
+<sub>📄 CLAUDE.md · JavaScript · 12.3 KB · ⭐ 27.578 · 🕒 Regelstand 2026-12-28 · ⚖️ AGPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
+Bildet die Module für Frontend, API, Sync, MCP und Katalog ab, listet von Hand duplizierte Dateien auf, die gemeinsam geändert werden müssen, und verlangt Unit-Tests für Änderungen an der Trainingslogik.<br>
+<sub><b>Für</b>: Mitwirkende an einem selbst gehosteten Fitness-Tracker mit React, Node und Capacitor</sub><br>
+<sub><b>Läuft auf</b>: Web, iOS, Android</sub><br>
+<sub><b>Verbote</b>: Keine manuellen Änderungen an generierten Übungsdateien oder am committeten Datenordner, keine Änderungen an lizenzierten Medien, keine größeren Medien-Uploads und keine KI-Nutzung der Medien; neue Abhängigkeiten unerwünscht.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>cd frontend &amp;&amp; npm run typecheck</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/DuarteSantos8/openGym/blob/HEAD/CLAUDE.md">CLAUDE.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/walkinglabs/learn-harness-engineering"><img src="assets/previews/2001195243030.png" width="220" alt="Vorschau von walkinglabs/learn-harness-engineering"></a></td>
@@ -2892,6 +3470,17 @@ Legt Haystacks Regeln für Komponenten-API, Serialisierung, Typisierung und Impo
 <sub><b>Verbote</b>: Kein direktes python oder pip; Allowlists für die Deserialisierung nie im Bibliothekscode erweitern; keine themenfremden Refactorings; Community-Mitwirkende halten nur einen Pull Request gleichzeitig offen.</sub><br>
 <sub><b>Prüfbefehl</b>: <code>hatch run test:unit</code></sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/deepset-ai/haystack/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/langbot-app/LangBot"><img src="assets/previews/200575321313.png" width="220" alt="Vorschau von langbot-app/LangBot"></a></td>
+<td valign="top"><a name="t-200575321313"></a><a href="https://github.com/langbot-app/LangBot"><b>langbot-app/LangBot</b></a><br>
+<sub>📄 AGENTS.md · Python · 20.4 KB · ⭐ 26.864 · 🕒 Regelstand 2026-12-28 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Beschreibt den Aufbau des LangBot-Monorepos und legt Abhängigkeitsrichtungen der Backend-Schichten, Speichergrenzen, eine einheitliche Operations-API, Standards für Adapter-Events und komponentenübergreifende Abnahmeprüfungen vor dem Merge fest.<br>
+<sub><b>Für</b>: Mitwirkende und Coding-Agents, die an einer Python-Bot-Plattform mit Plugins und WebUI arbeiten</sub><br>
+<sub><b>Läuft auf</b>: Linux</sub><br>
+<sub><b>Verbote</b>: Keine Änderungen an Legacy-Plattformquellen oder archivierten Repos, keine Imports aus höheren Schichten, keine Datenbankzugriffe aus HTTP-Controllern, keine stillen No-ops, keine Seitenkanäle, die Berechtigungen umgehen.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>uv run pytest tests/unit_tests -q</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/langbot-app/LangBot/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/pascalorg/editor"><img src="assets/previews/2001077819522.png" width="220" alt="Vorschau von pascalorg/editor"></a></td>
@@ -2922,6 +3511,15 @@ Gibt einen Überblick über Dateien, Tests, Benchmarks und Gate-Skripte des Bend
 <sub><b>Für</b>: Mitwirkende am Compiler der Sprache Bend, geschrieben in TypeScript mit Lean-Beweisen</sub><br>
 <sub><b>Verbote</b>: Die Sprachkern-Datei bend2/bend.ts darf nicht bearbeitet werden. Nur Taelin darf die Datei-Allowlist und die Token-Obergrenzen ändern.</sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/bendlang/bend/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/XiaoYouChR/Ghost-Downloader-3"><img src="assets/previews/200679086250.png" width="220" alt="Vorschau von XiaoYouChR/Ghost-Downloader-3"></a></td>
+<td valign="top"><a name="t-200679086250"></a><a href="https://github.com/XiaoYouChR/Ghost-Downloader-3"><b>XiaoYouChR/Ghost-Downloader-3</b></a><br>
+<sub>📄 CLAUDE.md · Python · 5.9 KB · ⭐ 26.273 · 🕒 Regelstand 2026-12-28 · ⚖️ GPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
+Legt signalbasierte Service-Grenzen, camelCase-Benennung mit festem Verbvokabular, ein vierphasiges Initialisierungsmuster für Qt-Widgets und zu behebende Anti-Patterns fest.<br>
+<sub><b>Für</b>: Python-Qt-Desktop-Entwicklungsteams, die strenge Benennungs- und Designkonventionen wollen</sub><br>
+<sub><b>Verbote</b>: Keine Referenzen von Services auf Views, keine Akteursnamen im Manager- oder Controller-Stil, keine veränderlichen Modul-Globals, keine Dicts für strukturierte Daten, keine Aliasse zur Abwärtskompatibilität und kein spekulativer defensiver Code.</sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/HEAD/CLAUDE.md">CLAUDE.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/experientiallabs/experiential"><img src="assets/previews/2001279659344.png" width="220" alt="Vorschau von experientiallabs/experiential"></a></td>
@@ -3089,6 +3687,15 @@ Verlangt, dass OS-, Shell- und Dateiaufrufe über ein mockbares Environment-Inte
 <sub><b>Original lesen</b>: <a href="https://github.com/JanDeDobbeleer/oh-my-posh/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/Skyvern-AI/skyvern"><img src="assets/previews/200764723738.png" width="220" alt="Vorschau von Skyvern-AI/skyvern"></a></td>
+<td valign="top"><a name="t-200764723738"></a><a href="https://github.com/Skyvern-AI/skyvern"><b>Skyvern-AI/skyvern</b></a><br>
+<sub>📄 CLAUDE.md + AGENTS.md · Python · 6.6 KB · ⭐ 23.750 · 🕒 Regelstand 2026-12-28 · ⚖️ AGPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
+Beschreibt die Python-Pakete zur Browser-Automatisierung und das React-Frontend und legt Prüfungen mit ruff, mypy, pytest und pre-commit sowie Konventionen für Branches, Commits und PRs fest.<br>
+<sub><b>Für</b>: Python- und React-Beitragende zu LLM-gesteuerter Browser-Automatisierung mit Playwright</sub><br>
+<sub><b>Verbote</b>: Keine Commits mit Secrets oder Zugangsdaten, keine sensiblen Daten in Fehlermeldungen, und Pull Requests benötigen vor dem Mergen mindestens eine Freigabe.</sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/Skyvern-AI/skyvern/blob/HEAD/CLAUDE.md">CLAUDE.md</a> · <a href="https://github.com/Skyvern-AI/skyvern/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/kriasoft/react-starter-kit"><img src="assets/previews/20018840003.png" width="220" alt="Vorschau von kriasoft/react-starter-kit"></a></td>
 <td valign="top"><a name="t-20018840003"></a><a href="https://github.com/kriasoft/react-starter-kit"><b>kriasoft/react-starter-kit</b></a><br>
 <sub>📄 AGENTS.md · TypeScript · 8.6 KB · ⭐ 23.750 · 🕒 Regelstand 2026-12-26 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
@@ -3098,6 +3705,16 @@ Beschreibt für ein Bun-Monorepo das Routing der Cloudflare Worker, die Import-G
 <sub><b>Verbote</b>: Keine unaufgeforderten Migrationen, Deployments oder Terraform plan/apply; keine Prozesse anderer Checkouts beenden, deren env-Dateien nicht kopieren und Package-Exports nicht umgehen.</sub><br>
 <sub><b>Prüfbefehl</b>: <code>bun lint</code></sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/kriasoft/react-starter-kit/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/saleor/saleor"><img src="assets/previews/2008162715.png" width="220" alt="Vorschau von saleor/saleor"></a></td>
+<td valign="top"><a name="t-2008162715"></a><a href="https://github.com/saleor/saleor"><b>saleor/saleor</b></a><br>
+<sub>📄 AGENTS.md · Python · 30.2 KB · ⭐ 23.678 · 🕒 Regelstand 2026-12-28 · ⚖️ BSD-3-Clause (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verlangt horizontal skalierungssicheren Django-Code: atomare Datenbankoperationen, Task-Planung erst nach dem Commit, keine Signals, keine Domain-Importe aus GraphQL und exakte Test-Assertions.<br>
+<sub><b>Für</b>: Python-Teams mit Django und GraphQL, die mandantenfähige Dienste über viele Pods und Celery-Worker betreiben</sub><br>
+<sub><b>Verbote</b>: Keine Django-Signals, kein lokaler Zustand als maßgebliche Quelle, keine direkten SITE_ID-Zugriffe, keine blockierenden Sleeps oder unbegrenzten Retries, kein pauschales Abfangen breiter Exceptions, keine auf dem Host ausgeführten Befehle in Worktrees.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>pytest --reuse-db</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/saleor/saleor/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/czlonkowski/n8n-mcp"><img src="assets/previews/200997890921.png" width="220" alt="Vorschau von czlonkowski/n8n-mcp"></a></td>
@@ -3260,6 +3877,35 @@ Beschreibt die Crates eines geschichteten Rust-Videoeditors, beschränkt unsafe-
 <sub><b>Original lesen</b>: <a href="https://github.com/storytold/filmcraft/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/go-playground/validator"><img src="assets/previews/20030711774.png" width="220" alt="Vorschau von go-playground/validator"></a></td>
+<td valign="top"><a name="t-20030711774"></a><a href="https://github.com/go-playground/validator"><b>go-playground/validator</b></a><br>
+<sub>📄 CLAUDE.md · Go · 6.0 KB · ⭐ 20.256 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Beschreibt die Registrierungs-, Built-in-Tag- und Ausführungsschicht des Validators und legt Regeln für neue Tags, die Wahrung der v10-API-Kompatibilität und den Schutz der Hot-Path-Performance fest.<br>
+<sub><b>Für</b>: Go-Mitwirkende, die eine reflexionsbasierte Struct-Validierungsbibliothek mit performancekritischen Pfaden erweitern</sub><br>
+<sub><b>Verbote</b>: v10-API-Kompatibilität wahren; die minimale Go-Version nicht senken; unnötige neue exportierte Typen und Allokationen im Erfolgspfad vermeiden; Nischen-Validatoren aus dem Kern heraushalten.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>make test</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/go-playground/validator/blob/HEAD/CLAUDE.md">CLAUDE.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/ccusage/ccusage"><img src="assets/previews/200992755069.png" width="220" alt="Vorschau von ccusage/ccusage"></a></td>
+<td valign="top"><a name="t-200992755069"></a><a href="https://github.com/ccusage/ccusage"><b>ccusage/ccusage</b></a><br>
+<sub>📄 AGENTS.md · Rust · 1.1 KB · ⭐ 20.037 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Beschreibt die Grenzen zwischen Rust-Adaptern, Shared Crates und npm-Paket und verlangt generierte Telemetrie-Schemas, Prüfungen der PR-Titel und Co-Author-Nennung bei wiederverwendeter Arbeit.<br>
+<sub><b>Für</b>: Mitwirkende an einer primär in Rust geschriebenen CLI mit eigenen Adapter-Crates pro Agent und npm-Paketierung</sub><br>
+<sub><b>Verbote</b>: Keine Adapter-Logik im npm-Paket; das generierte Schema des Telemetrie-Workers nicht von Hand bearbeiten.</sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/ccusage/ccusage/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/docker-mailserver/docker-mailserver"><img src="assets/previews/20033037215.png" width="220" alt="Vorschau von docker-mailserver/docker-mailserver"></a></td>
+<td valign="top"><a name="t-20033037215"></a><a href="https://github.com/docker-mailserver/docker-mailserver"><b>docker-mailserver/docker-mailserver</b></a><br>
+<sub>📄 AGENTS.md · Shell · 5.6 KB · ⭐ 19.817 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Beschreibt Image-Aufbau und Startablauf des Mailservers und legt Regeln für Bash, Umgebungsvariablen, BATS-Tests und Commits fest.<br>
+<sub><b>Für</b>: Mitwirkende an einem dockerisierten Bash-Mailserver mit BATS-Integrationstests</sub><br>
+<sub><b>Verbote</b>: Keine Bearbeitung der gebauten Doku-Ausgabe; kein nacktes echo, keine Tests mit einfachen eckigen Klammern und kein sleep-basiertes Warten; Tests dürfen die gemeinsame Testkonfiguration nicht ändern.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>make lint</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/docker-mailserver/docker-mailserver/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/xtool-org/xtool"><img src="assets/previews/200889784913.png" width="220" alt="Vorschau von xtool-org/xtool"></a></td>
 <td valign="top"><a name="t-200889784913"></a><a href="https://github.com/xtool-org/xtool"><b>xtool-org/xtool</b></a><br>
 <sub>📄 AGENTS.md · Swift · 1.3 KB · ⭐ 19.611 · 🕒 Regelstand 2026-12-24 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
@@ -3269,6 +3915,28 @@ Verlangt swiftlint über make lint, Strict Concurrency von Swift 6, Dependency I
 <sub><b>Verbote</b>: Keine Übergabe von Abhängigkeiten als Argumente, keine Detached Tasks und kein Entfernen von CLI-Unterbefehlen oder Konfigurationsfeldern. Die API des Swift-Pakets darf brechen.</sub><br>
 <sub><b>Prüfbefehl</b>: <code>make lint</code></sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/xtool-org/xtool/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/laoma528/awesome-zhuiju-free"><img src="assets/previews/2001260652867.png" width="220" alt="Vorschau von laoma528/awesome-zhuiju-free"></a></td>
+<td valign="top"><a name="t-2001260652867"></a><a href="https://github.com/laoma528/awesome-zhuiju-free"><b>laoma528/awesome-zhuiju-free</b></a><br>
+<sub>📄 CLAUDE.md + AGENTS.md · JavaScript · 5.4 KB · ⭐ 19.247 · 🕒 Regelstand 2026-12-28 · ⚖️ CC-BY-4.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Bildet eine Ressourcenliste ab, bei der eine einzige JSON-Datei generierte README-Abschnitte speist, legt Vorgaben für das Datenschema fest und verlangt die Synchronisierung hervorgehobener Einträge mit der Website zhuiju.me.<br>
+<sub><b>Für</b>: Maintainer datengetriebener Awesome-Listen mit reinen Node.js-Skripten und Begleit-Website</sub><br>
+<sub><b>Läuft auf</b>: Windows</sub><br>
+<sub><b>Verbote</b>: Keine manuellen Änderungen an generierten README-Blöcken; keine doppelten Einträge oder massenhaftes Umsortieren; nicht committete lokale Änderungen behalten; den Notion-Token nirgends festhalten.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>node scripts/validate-data.mjs</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/laoma528/awesome-zhuiju-free/blob/HEAD/CLAUDE.md">CLAUDE.md</a> · <a href="https://github.com/laoma528/awesome-zhuiju-free/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/nukeop/nuclear"><img src="assets/previews/20068968979.png" width="220" alt="Vorschau von nukeop/nuclear"></a></td>
+<td valign="top"><a name="t-20068968979"></a><a href="https://github.com/nukeop/nuclear"><b>nukeop/nuclear</b></a><br>
+<sub>📄 AGENTS.md · TypeScript · 13.6 KB · ⭐ 19.215 · 🕒 Regelstand 2026-12-28 · ⚖️ AGPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
+Beschreibt das Monorepo eines Tauri-Musikplayers: Paketrollen, Rust-Backend-Module, Domänenschichten für Plugins, Aufbau der UI-Komponenten und View-First-Testing mit DOM-Test-Wrappern.<br>
+<sub><b>Für</b>: Mitwirkende an einem pnpm-Monorepo mit Tauri, React und Rust, die Views und Plugin-Funktionen entwickeln</sub><br>
+<sub><b>Läuft auf</b>: macOS, Linux, Windows</sub><br>
+<sub><b>Verbote</b>: Keine unaufgeforderten Commits, Code-Kommentare, hartcodierten UI-Texte, kein axios, kein querySelector oder fireEvent in Tests und keine manuellen Änderungen während der Release-Vorbereitung.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>pnpm lint &amp;&amp; pnpm type-check &amp;&amp; pnpm test</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/nukeop/nuclear/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/lidge-jun/opencodex"><img src="assets/previews/2001273824907.png" width="220" alt="Vorschau von lidge-jun/opencodex"></a></td>
@@ -3291,6 +3959,27 @@ Verlangt geschichtete MVVM-Grenzen im WPF-Code, explizite XAML-Binding-Modi, get
 <sub><b>Verbote</b>: Kein Start des Hauptprogramms zum Testen, kein neues Assets-Verzeichnis im Repository, keine neue resx-Lokalisierung, kein willkürliches Entfernen von Kommentaren.</sub><br>
 <sub><b>Prüfbefehl</b>: <code>dotnet msbuild BetterGenshinImpact.sln -restore -p:Configuration=Debug -nologo -tl:off -clp:ErrorsOnly</code></sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/babalae/better-genshin-impact/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/eggjs/egg"><img src="assets/previews/20061421257.png" width="220" alt="Vorschau von eggjs/egg"></a></td>
+<td valign="top"><a name="t-20061421257"></a><a href="https://github.com/eggjs/egg"><b>eggjs/egg</b></a><br>
+<sub>📄 AGENTS.md · TypeScript · 11.8 KB · ⭐ 18.981 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Beschreibt das Egg-Monorepo und legt Regeln für die Isolation des Zustands pro App in tegg, für Lebenszyklus und Abhängigkeiten von V8-Startup-Snapshots sowie für Wiki-Änderungen nur auf Anfrage fest.<br>
+<sub><b>Für</b>: Mitwirkende am TypeScript-Monorepo von Egg, insbesondere bei tegg, Plugins und Snapshots</sub><br>
+<sub><b>Verbote</b>: Kein neuer prozessglobaler veränderlicher Zustand in tegg, keine Laufzeitressourcen vor configDidLoad, keine unaufgeforderten Wiki-Änderungen, keine committeten Secrets oder rein lokalen URLs.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>ut run check</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/eggjs/egg/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/gfx-rs/wgpu"><img src="assets/previews/200148686316.png" width="220" alt="Vorschau von gfx-rs/wgpu"></a></td>
+<td valign="top"><a name="t-200148686316"></a><a href="https://github.com/gfx-rs/wgpu"><b>gfx-rs/wgpu</b></a><br>
+<sub>📄 CLAUDE.md + AGENTS.md · Rust · 14.5 KB · ⭐ 18.913 · 🕒 Regelstand 2026-12-28 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Beschreibt die Crate-Schichten und Vertrauensgrenzen von wgpu und verlangt Validierung an der sicheren Grenze, kein undefiniertes Verhalten über sichere APIs sowie die relevanten clippy-, Format- und Testprüfungen.<br>
+<sub><b>Für</b>: Mitwirkende am Rust-Grafikstack wgpu, die mit nicht vertrauenswürdigen Shader- und API-Eingaben arbeiten</sub><br>
+<sub><b>Läuft auf</b>: Web</sub><br>
+<sub><b>Verbote</b>: Keine unaufgeforderten Commits, keine Co-Autorenschaft von Agents, keine manuellen Änderungen an generierten Agent-Dateien und keine Emojis; vollständig agentisch erstellte Pull Requests sind nicht zulässig und die Offenlegung ist Pflicht.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>cargo clippy --all-targets --all-features</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/gfx-rs/wgpu/blob/HEAD/CLAUDE.md">CLAUDE.md</a> · <a href="https://github.com/gfx-rs/wgpu/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/subquery/subql"><img src="assets/previews/200321530801.png" width="220" alt="Vorschau von subquery/subql"></a></td>
@@ -3361,6 +4050,17 @@ Beschreibt HAL, G-code-Pipeline, Kernmodule und Feature-Verzeichnisse von Marlin
 <sub><b>Für</b>: C++-Firmware-Entwickelnde, die Marlin um Features, G-code-Befehle oder Boards erweitern</sub><br>
 <sub><b>Verbote</b>: Keine hartcodierten Pins, kein Blockieren der Hauptschleife und keine Annahme von 32-Bit-Verhalten; experimentelle Features gehören nicht in den Hauptkonfigurations-Header; gemeinsam genutzten HAL-Code nur mit Vorsicht ändern.</sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/MarlinFirmware/Marlin/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/ParadevAI/Paradev"><img src="assets/previews/2001080370450.png" width="220" alt="Vorschau von ParadevAI/Paradev"></a></td>
+<td valign="top"><a name="t-2001080370450"></a><a href="https://github.com/ParadevAI/Paradev"><b>ParadevAI/Paradev</b></a><br>
+<sub>📄 AGENTS.md · TypeScript · 19.9 KB · ⭐ 17.684 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Erfasst die Ordnerstruktur der Komponenten und die Co-Location-Regeln eines Turborepo-Monorepos und legt Gates für Übersetzungen, Animationen, Stories, Tests, Migrationen und generierte Dateien fest.<br>
+<sub><b>Für</b>: Mitwirkende an einem TypeScript-Turborepo mit Electron, Next.js, Expo und tRPC</sub><br>
+<sub><b>Läuft auf</b>: Web, iOS</sub><br>
+<sub><b>Verbote</b>: Kein manuelles Bearbeiten von Migrationen ohne Bestätigung und keines von generierten Manifesten, keine Migrationen auf gemeinsam genutzte oder Produktionsdatenbanken anwenden, keine erhöhten Test-Timeouts, keine committeten Pläne.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>bun run check:i18n</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/ParadevAI/Paradev/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/apache/brpc"><img src="assets/previews/200102343794.png" width="220" alt="Vorschau von apache/brpc"></a></td>
@@ -3444,6 +4144,27 @@ Legt für einen Memory-Server in Rust Crate-Grenzen, SQLite mit Single-Writer, I
 <sub><b>Verbote</b>: Kein unsafe-Code, keine panic-auslösenden Aufrufe in Laufzeitpfaden, keine JavaScript-Toolchain im Kern, keine von Hand bearbeiteten generierten Plugins und keine direkten Schreibzugriffe von Handlern auf Wiki-Dateien.</sub><br>
 <sub><b>Prüfbefehl</b>: <code>cargo fmt --all -- --check</code></sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/akitaonrails/ai-memory/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/The-PR-Agent/pr-agent"><img src="assets/previews/200662766482.png" width="220" alt="Vorschau von The-PR-Agent/pr-agent"></a></td>
+<td valign="top"><a name="t-200662766482"></a><a href="https://github.com/The-PR-Agent/pr-agent"><b>The-PR-Agent/pr-agent</b></a><br>
+<sub>📄 AGENTS.md · Python · 15.2 KB · ⭐ 17.252 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Beschreibt die Schichten von PR-Agent für Befehls-Dispatch, Prompts, Einstellungen und Git-Provider, mit Regeln zu Capability-Prüfungen, Konfigurationsabgleich, Linting und Tests.<br>
+<sub><b>Für</b>: Mitwirkende an PR-Agent, einem KI-Reviewer für Pull Requests in Python mit Unterstützung mehrerer Git-Provider</sub><br>
+<sub><b>Verbote</b>: Keine committeten Secrets und keine globale Neuformatierung; Löschen oder Umbenennen von Konfigurations-, Prompt- oder Workflow-Dateien nur mit Maintainer-Freigabe; vor dem Hinzufügen von Abhängigkeiten oder Ändern von Workflows nachfragen.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>PYTHONPATH=. uv run pytest tests/unittest -v</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/The-PR-Agent/pr-agent/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/storytold/lightcraft"><img src="assets/previews/2001398185212.png" width="220" alt="Vorschau von storytold/lightcraft"></a></td>
+<td valign="top"><a name="t-2001398185212"></a><a href="https://github.com/storytold/lightcraft"><b>storytold/lightcraft</b></a><br>
+<sub>📄 AGENTS.md · Rust · 11.1 KB · ⭐ 17.208 · 🕒 Regelstand 2026-12-28 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Bildet die geschichteten Rust-Crates ab, beschränkt unsafe-Code auf drei Crates, hält GUI-Abhängigkeiten in den oberen Schichten und legt Regeln für Clean-Room, Tests und Pull Requests fest.<br>
+<sub><b>Für</b>: Rust-Workspace-Teams, die mit Coding-Agents native und WASM-Desktop-Apps entwickeln</sub><br>
+<sub><b>Läuft auf</b>: macOS, Linux, Windows, Web</sub><br>
+<sub><b>Verbote</b>: Kein Lesen von Quellcode der GPL-Familie und kein Kopieren anderer Produkte, keine abgeschwächten oder übersprungenen Tests, keine committeten Secrets; unumkehrbare Aktionen wie Veröffentlichen oder Mergen erfordern die Freigabe durch den Operator.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>cargo xtask ci --quick</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/storytold/lightcraft/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/argoproj/argo-workflows"><img src="assets/previews/200100982449.png" width="220" alt="Vorschau von argoproj/argo-workflows"></a></td>
@@ -3590,6 +4311,16 @@ Gibt einen Überblick über die Expression-Pipeline, die Evaluatoren und die For
 <sub><b>Original lesen</b>: <a href="https://github.com/mikefarah/yq/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/passteque/gluetun"><img src="assets/previews/200120530079.png" width="220" alt="Vorschau von passteque/gluetun"></a></td>
+<td valign="top"><a name="t-200120530079"></a><a href="https://github.com/passteque/gluetun"><b>passteque/gluetun</b></a><br>
+<sub>📄 AGENTS.md · Go · 22.7 KB · ⭐ 16.516 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Beschreibt die Go-Paketstruktur über cmd, internal und pkg hinweg, legt strenge Konventionen für Code, Mocking und Tests fest und verlangt Build-, Lint- und Testprüfungen.<br>
+<sub><b>Für</b>: Go-Anwendungsteams, die detaillierte Konventionen für Paketstruktur, Mocks und Tests wünschen</sub><br>
+<sub><b>Verbote</b>: Keine nicht genehmigten Breaking Changes an Flags, Umgebungsvariablen oder pkg-APIs; kein time.Sleep, http.DefaultClient, gomock.Any oder AnyTimes; die meisten globalen Variablen vermeiden.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>go build ./...</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/passteque/gluetun/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/tracel-ai/burn"><img src="assets/previews/200515368123.png" width="220" alt="Vorschau von tracel-ai/burn"></a></td>
 <td valign="top"><a name="t-200515368123"></a><a href="https://github.com/tracel-ai/burn"><b>tracel-ai/burn</b></a><br>
 <sub>📄 AGENTS.md · Rust · 10.2 KB · ⭐ 16.509 · 🕒 Regelstand 2026-12-26 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
@@ -3598,6 +4329,25 @@ Beschreibt die Crate-Schichten von Burn von der Tensor-API bis zu den Backends, 
 <sub><b>Verbote</b>: Keine unimplemented-Defaults bei neuen Backend-Trait-Methoden, keine fest codierten Dtypes, keine Host-Synchronisierung in Forward-Passes, Losses oder Metriken und keine Commit-Trailer mit KI als Co-Autor.</sub><br>
 <sub><b>Prüfbefehl</b>: <code>cargo run-checks</code></sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/tracel-ai/burn/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/GLips/Figma-Context-MCP"><img src="assets/previews/200931892749.png" width="220" alt="Vorschau von GLips/Figma-Context-MCP"></a></td>
+<td valign="top"><a name="t-200931892749"></a><a href="https://github.com/GLips/Figma-Context-MCP"><b>GLips/Figma-Context-MCP</b></a><br>
+<sub>📄 CLAUDE.md · TypeScript · 8.6 KB · ⭐ 16.482 · 🕒 Regelstand 2026-12-27 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Beschreibt Einstiegspunkte, Transports sowie Extractor- und Transformer-Schichten des Figma-MCP-Servers und legt Regeln für schlanke Ausgaben, Tests, Kommentare und PR-Titel nach Conventional Commits fest.<br>
+<sub><b>Für</b>: TypeScript-Mitwirkende an einem MCP-Server, der KI-Tools mit Figma-Designs versorgt</sub><br>
+<sub><b>Verbote</b>: Keine Bildbearbeitung, CMS-Synchronisierung, Codegenerierung oder Drittanbieter-Integrationen; kein auskommentierter Code; keine defensiven Prüfungen für unmögliche Fälle; Mocks nur an Systemgrenzen.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>pnpm type-check</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/GLips/Figma-Context-MCP/blob/HEAD/CLAUDE.md">CLAUDE.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/electric-sql/pglite"><img src="assets/previews/200759893102.png" width="220" alt="Vorschau von electric-sql/pglite"></a></td>
+<td valign="top"><a name="t-200759893102"></a><a href="https://github.com/electric-sql/pglite"><b>electric-sql/pglite</b></a><br>
+<sub>📄 AGENTS.md · TypeScript · 2.0 KB · ⭐ 16.480 · 🕒 Regelstand 2026-12-27 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Beschreibt die Grenze zwischen dem PostgreSQL-Backend-Submodul und den TypeScript-Paketen und gibt an, welche Schicht für welche Art von Änderung zuständig sein soll.<br>
+<sub><b>Für</b>: Beitragende zu den TypeScript-Paketen, dem PostgreSQL-WASM-Backend und den Erweiterungen von PGlite</sub><br>
+<sub><b>Verbote</b>: Keine Logik über Schichten hinweg duplizieren und kein Datenbankverhalten in TypeScript neu implementieren; Portierungen von Erweiterungen sollten Änderungen am PGlite-Core oder am PostgreSQL-Code möglichst vermeiden.</sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/electric-sql/pglite/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/Snapchat/Valdi"><img src="assets/previews/2001091200903.png" width="220" alt="Vorschau von Snapchat/Valdi"></a></td>
@@ -4768,13 +5518,22 @@ Beschreibt einen modularen .NET-Monolithen mit zwei React-Apps und legt Modulgre
 Feste Regeln gegen zerstörerische Befehle, das Preisgeben von Geheimnissen und Änderungen an generierten Dateien.
 
 <details>
-<summary>Schnellindex: 55 Repositorys</summary>
+<summary>Schnellindex: 69 Repositorys</summary>
 
-[harry0703/MoneyPrinterTurbo](#t-200770153867) · [garrytan/gstack](#t-2001179264259) · [earendil-works/pi](#t-2001035029907) · [JuliusBrussee/caveman](#t-2001201173969) · [immich-app/immich](#t-200455229168) · [ruvnet/RuView](#t-200997737944) · [OpenHands/OpenHands](#t-200771302083) · [microsoft/ML-For-Beginners](#t-200343965132) · [storybookjs/storybook](#t-20054173593) · [career-ops-hq/career-ops](#t-2001201476594) · [ccch1mneyyy/dsh-Go](#t-2001432967563) · [docling-project/docling](#t-200826168160) · [ChrisTitusTech/winutil](#t-200486418532) · [2dust/v2rayNG](#t-200186733095) · [penpot/penpot](#t-20048769241) · [storytold/artcraft](#t-200476507964) · [apache/dubbo](#t-2004710920) · [NginxProxyManager/nginx-proxy-manager](#t-200114938943) · [garrytan/gbrain](#t-2001202057891) · [zeroclaw-labs/zeroclaw](#t-2001156956890) · [googleworkspace/cli](#t-2001171026502) · [openai/openai-python](#t-200307213173) · [ArchiveBox/ArchiveBox](#t-20090356372) · [GitbookIO/gitbook](#t-20018280236) · [letta-ai/letta](#t-200703411624) · [neoclide/coc.nvim](#t-200131770422) · [browser-use/jev-ultrafast](#t-2001373655162) · [twobirdsfly/Hentai-Park](#t-2001413906275) · [comet-ml/opik](#t-200638951438) · [MobSF/Mobile-Security-Framework-MobSF](#t-20030102273) · [tiann/iDroid](#t-2001489890511) · [storytold/wordcraft](#t-2001408489772) · [google/magika](#t-200681566005) · [laramies/theHarvester](#t-2001212922) · [apache/apisix](#t-200180481986) · [AgriciDaniel/claude-obsidian](#t-2001203670949) · [electron-userland/electron-builder](#t-20035998691) · [tinacms/tinacms](#t-200198488459) · [simular-ai/Agent-S](#t-200870189331) · [storytold/vectorcraft](#t-2001398097510) · [Shopify/toxiproxy](#t-20023664475) · [aden-hive/hive](#t-2001132431999) · [elder-plinius/OBLITERATUS](#t-2001171949255) · [realidkroo/Mochy-Music](#t-2001270126592) · [floooh/sokol](#t-20097212490) · [rehan-remade/universal-modder](#t-2001397016507) · [beenuar/AiSOC](#t-2001226971975) · [databasus/databasus](#t-200996785011) · [alphaXiv/OpenResearch](#t-2001261663145) · [anthropics/claude-agent-sdk-python](#t-2001000486904) · [meshtastic/firmware](#t-200237647258) · [apache/tomcat](#t-2002493904) · [n8n-io/nod](#t-2001387586059) · [Louis-CFM/coucou](#t-2001391438314) · [smol-machines/smolvm](#t-2001119210021)
+[openclaw/openclaw](#t-2001103012935) · [harry0703/MoneyPrinterTurbo](#t-200770153867) · [garrytan/gstack](#t-2001179264259) · [earendil-works/pi](#t-2001035029907) · [JuliusBrussee/caveman](#t-2001201173969) · [kubernetes/kubernetes](#t-20020580498) · [immich-app/immich](#t-200455229168) · [tt-a1i/archify](#t-2001211139949) · [pingdotgg/t3code](#t-2001153130349) · [ruvnet/RuView](#t-200997737944) · [OpenHands/OpenHands](#t-200771302083) · [microsoft/ML-For-Beginners](#t-200343965132) · [storybookjs/storybook](#t-20054173593) · [career-ops-hq/career-ops](#t-2001201476594) · [tw93/Mole](#t-2001062356571) · [ccch1mneyyy/dsh-Go](#t-2001432967563) · [docling-project/docling](#t-200826168160) · [microsoft/AI-For-Beginners](#t-200344190478) · [ChrisTitusTech/winutil](#t-200486418532) · [2dust/v2rayNG](#t-200186733095) · [penpot/penpot](#t-20048769241) · [spring-projects/spring-framework](#t-2001148753) · [storytold/artcraft](#t-200476507964) · [apache/dubbo](#t-2004710920) · [NginxProxyManager/nginx-proxy-manager](#t-200114938943) · [garrytan/gbrain](#t-2001202057891) · [zeroclaw-labs/zeroclaw](#t-2001156956890) · [googleworkspace/cli](#t-2001171026502) · [openai/openai-python](#t-200307213173) · [ArchiveBox/ArchiveBox](#t-20090356372) · [GitbookIO/gitbook](#t-20018280236) · [mihomo-party-org/clash-party](#t-200836976013) · [letta-ai/letta](#t-200703411624) · [neoclide/coc.nvim](#t-200131770422) · [browser-use/jev-ultrafast](#t-2001373655162) · [twobirdsfly/Hentai-Park](#t-2001413906275) · [pypa/pipenv](#t-20079510167) · [comet-ml/opik](#t-200638951438) · [guzzle/guzzle](#t-2001420053) · [MobSF/Mobile-Security-Framework-MobSF](#t-20030102273) · [tiann/iDroid](#t-2001489890511) · [sandboxie-plus/Sandboxie](#t-200254327261) · [whyour/qinglong](#t-200347404990) · [storytold/wordcraft](#t-2001408489772) · [google/magika](#t-200681566005) · [laramies/theHarvester](#t-2001212922) · [backnotprop/plannotator](#t-2001123956658) · [apache/apisix](#t-200180481986) · [AgriciDaniel/claude-obsidian](#t-2001203670949) · [libsdl-org/SDL](#t-200330008801) · [electron-userland/electron-builder](#t-20035998691) · [tinacms/tinacms](#t-200198488459) · [simular-ai/Agent-S](#t-200870189331) · [storytold/vectorcraft](#t-2001398097510) · [Shopify/toxiproxy](#t-20023664475) · [aden-hive/hive](#t-2001132431999) · [elder-plinius/OBLITERATUS](#t-2001171949255) · [realidkroo/Mochy-Music](#t-2001270126592) · [floooh/sokol](#t-20097212490) · [rehan-remade/universal-modder](#t-2001397016507) · [beenuar/AiSOC](#t-2001226971975) · [databasus/databasus](#t-200996785011) · [alphaXiv/OpenResearch](#t-2001261663145) · [anthropics/claude-agent-sdk-python](#t-2001000486904) · [meshtastic/firmware](#t-200237647258) · [apache/tomcat](#t-2002493904) · [n8n-io/nod](#t-2001387586059) · [Louis-CFM/coucou](#t-2001391438314) · [smol-machines/smolvm](#t-2001119210021)
 
 </details>
 
 <table>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/openclaw/openclaw"><img src="assets/previews/2001103012935.png" width="220" alt="Vorschau von openclaw/openclaw"></a></td>
+<td valign="top"><a name="t-2001103012935"></a><a href="https://github.com/openclaw/openclaw"><b>openclaw/openclaw</b></a><br>
+<sub>📄 AGENTS.md · TypeScript · 10.3 KB · ⭐ 396.717 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verlangt Freigaben für destruktive Aktionen, Änderungen am laufenden Gateway sowie Schema- oder Berechtigungsänderungen, außerdem Schwärzen von Secrets, isolierte Tests und upgrade-sichere Migrationen.<br>
+<sub><b>Für</b>: Mitwirkende an TypeScript-Gateway und -Plugins, die Coding-Agents auf gemeinsam genutzten Checkouts einsetzen</sub><br>
+<sub><b>Verbote</b>: Keine nicht freigegebenen destruktiven Aktionen, Stashes oder Releases; kein Logging von Nachrichten- oder Tool-Inhalten; kein manuelles Bearbeiten von Vendor-Code; kein lokales Ausführen nicht vertrauenswürdigen Codes.</sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/openclaw/openclaw/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/harry0703/MoneyPrinterTurbo"><img src="assets/previews/200770153867.png" width="220" alt="Vorschau von harry0703/MoneyPrinterTurbo"></a></td>
 <td valign="top"><a name="t-200770153867"></a><a href="https://github.com/harry0703/MoneyPrinterTurbo"><b>harry0703/MoneyPrinterTurbo</b></a><br>
@@ -4815,6 +5574,16 @@ Verbietet private Details im öffentlichen Repo, erfundene Benchmark-Zahlen und 
 <sub><b>Original lesen</b>: <a href="https://github.com/JuliusBrussee/caveman/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/kubernetes/kubernetes"><img src="assets/previews/20020580498.png" width="220" alt="Vorschau von kubernetes/kubernetes"></a></td>
+<td valign="top"><a name="t-20020580498"></a><a href="https://github.com/kubernetes/kubernetes"><b>kubernetes/kubernetes</b></a><br>
+<sub>📄 AGENTS.md · Go · 1.8 KB · ⭐ 127.810 · 🕒 Regelstand 2026-12-28 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verbietet das manuelle Bearbeiten generierter Dateien und Go-Moduldateien, verlangt Lizenz-Header, hält staging als Quelle für k8s.io-Module und legt Regeln für Commits und die Offenlegung von KI-Nutzung fest.<br>
+<sub><b>Für</b>: Kubernetes-Mitwirkende, die in dieser Go-Codebasis Coding-Agents nutzen</sub><br>
+<sub><b>Verbote</b>: Keine manuellen Änderungen an generierten Dateien, kein go mod tidy, keine Importe des Hauptmoduls aus staging, keine Erwähnungen, Issue-schließenden Schlüsselwörter oder Co-Author-Trailer in Commits.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>make verify</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/kubernetes/kubernetes/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/immich-app/immich"><img src="assets/previews/200455229168.png" width="220" alt="Vorschau von immich-app/immich"></a></td>
 <td valign="top"><a name="t-200455229168"></a><a href="https://github.com/immich-app/immich"><b>immich-app/immich</b></a><br>
 <sub>📄 AGENTS.md · TypeScript · 2.4 KB · ⭐ 123.827 · 🕒 Regelstand 2026-12-27 · ⚖️ AGPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
@@ -4822,6 +5591,27 @@ Verbietet die manuelle Bearbeitung generierter Clients, Specs und Queries, unter
 <sub><b>Für</b>: Mitwirkende an einem Monorepo mit NestJS, SvelteKit und Flutter sowie generierten API-Clients</sub><br>
 <sub><b>Verbote</b>: Kein von LLMs geschriebener Code oder PR-Text, keine Arbeit an good-first-issue-Aufgaben, keine Änderungen an generierten Dateien oder nicht englischen Locales, keine Code-Kommentare; manche Features akzeptieren nur Bugfixes.</sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/immich-app/immich/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/tt-a1i/archify"><img src="assets/previews/2001211139949.png" width="220" alt="Vorschau von tt-a1i/archify"></a></td>
+<td valign="top"><a name="t-2001211139949"></a><a href="https://github.com/tt-a1i/archify"><b>tt-a1i/archify</b></a><br>
+<sub>📄 AGENTS.md · JavaScript · 2.6 KB · ⭐ 113.840 · 🕒 Regelstand 2026-12-28 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verbietet Eingriffe in produktiv genutzte Archify-Installationen ohne ausdrückliche Aufforderung und verlangt eine eingegrenzte Testauswahl sowie CI-Verifikation der finalen Revision.<br>
+<sub><b>Für</b>: JavaScript-Maintainer von Agent-Skill-Paketen, die pnpm und Coding-Agents nutzen</sub><br>
+<sub><b>Verbote</b>: Keine unaufgeforderte Installation, Aktualisierung oder Entfernung; keine umfangserweiternden Bulk- oder force-Optionen; nicht verwaltete Dateien erhalten; keine aktiven Symlinks in temporäre Checkouts.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>pnpm run test:changed</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/tt-a1i/archify/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/pingdotgg/t3code"><img src="assets/previews/2001153130349.png" width="220" alt="Vorschau von pingdotgg/t3code"></a></td>
+<td valign="top"><a name="t-2001153130349"></a><a href="https://github.com/pingdotgg/t3code"><b>pingdotgg/t3code</b></a><br>
+<sub>📄 AGENTS.md · TypeScript · 20.2 KB · ⭐ 110.465 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verbietet das musterbasierte Beenden von Prozessen und Schreibzugriffe auf die Live-Datenbank, verlangt Änderungen über alle Clients und Provider hinweg und definiert eingegrenzte Pre-Push-Checks.<br>
+<sub><b>Für</b>: Mitwirkende an einem TypeScript-Monorepo für Web-, Desktop- und Mobile-Clients für Coding-Agents</sub><br>
+<sub><b>Läuft auf</b>: Linux, Web, iOS, Android</sub><br>
+<sub><b>Verbote</b>: Keine Prozesse per Namensabgleich beenden, nicht in die Live-Installation schreiben, keine fest eingebauten Dev-Origins, keine unbegrenzten Schleifen, keine Änderungen an Vendor-Repos, keine unaufgeforderten PRs.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>vp run check:changed</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/pingdotgg/t3code/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/ruvnet/RuView"><img src="assets/previews/200997737944.png" width="220" alt="Vorschau von ruvnet/RuView"></a></td>
@@ -4874,6 +5664,17 @@ Verbietet erfundene Angaben im Lebenslauf und ungeprüft abgeschickte Bewerbunge
 <sub><b>Original lesen</b>: <a href="https://github.com/career-ops-hq/career-ops/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/tw93/Mole"><img src="assets/previews/2001062356571.png" width="220" alt="Vorschau von tw93/Mole"></a></td>
+<td valign="top"><a name="t-2001062356571"></a><a href="https://github.com/tw93/Mole"><b>tw93/Mole</b></a><br>
+<sub>📄 AGENTS.md · Shell · 22.1 KB · ⭐ 78.974 · 🕒 Regelstand 2026-12-28 · ⚖️ GPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
+Verlangt, dass Löschvorgänge über gemeinsame sichere Hilfsfunktionen laufen, schützt Systempfade, schreibt Testmodi mit Dry-Run und ohne Authentifizierung vor und legt Schutzmaßnahmen für sudo, Logging und Releases fest.<br>
+<sub><b>Für</b>: Verantwortliche für die Wartung von Shell- und Go-Code in macOS-Cleanup-Tools, die Benutzerdateien löschen</sub><br>
+<sub><b>Läuft auf</b>: macOS, Linux, Windows</sub><br>
+<sub><b>Verbote</b>: Keine nicht annotierten direkten Löschvorgänge, Änderungen an geschützten Systempfaden, Umschreibungen der Historie veröffentlichter Tags, KI-Attribution in Commits oder unbestätigten nutzerseitigen Änderungen und Release-Kanäle.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>MOLE_TEST_NO_AUTH=1 ./scripts/test.sh</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/tw93/Mole/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/ccch1mneyyy/dsh-Go"><img src="assets/previews/2001432967563.png" width="220" alt="Vorschau von ccch1mneyyy/dsh-Go"></a></td>
 <td valign="top"><a name="t-2001432967563"></a><a href="https://github.com/ccch1mneyyy/dsh-Go"><b>ccch1mneyyy/dsh-Go</b></a><br>
 <sub>📄 AGENTS.md · Dart · 4.5 KB · ⭐ 74.604 · 🕒 Regelstand 2026-12-25 · ⚖️ AGPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
@@ -4893,6 +5694,17 @@ Verlangt Schutz vor bösartigen Eingaben beim Parsen von Dokumenten, darunter Gr
 <sub><b>Verbote</b>: Verboten sind das Vertrauen auf im Dokument deklarierte Größen, das Senden von Zugangsdaten an im Dokument genannte Hosts, Shell-basierte externe Programme, unsichere Standardwerte für Optionen, Attribut-Probing und triviale Tests.</sub><br>
 <sub><b>Prüfbefehl</b>: <code>make check</code></sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/docling-project/docling/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/microsoft/AI-For-Beginners"><img src="assets/previews/200344190478.png" width="220" alt="Vorschau von microsoft/AI-For-Beginners"></a></td>
+<td valign="top"><a name="t-200344190478"></a><a href="https://github.com/microsoft/AI-For-Beginners"><b>microsoft/AI-For-Beginners</b></a><br>
+<sub>📄 AGENTS.md · Jupyter Notebook · 23.5 KB · ⭐ 72.184 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verbietet das Bearbeiten automatisch generierter Übersetzungen und die Nutzung veralteter Modelle oder Preview-Modelle und verlangt, bei jeder Prüfung anzugeben, wie viel tatsächlich ausgeführt wurde.<br>
+<sub><b>Für</b>: Maintainer von Python- und Jupyter-KI-Kursmaterial mit maschinellen Übersetzungen und modellbasierten Beispielen</sub><br>
+<sub><b>Läuft auf</b>: macOS, Linux, Windows</sub><br>
+<sub><b>Verbote</b>: Keine Änderungen an Übersetzungen, keine veralteten Modelle oder committeten Secrets; vor dem Hinzufügen von Abhängigkeiten, Löschen von Lektionen oder Ändern der CI-Konfiguration nachfragen; keine unaufgeforderten Pushes oder Merges.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>python -m unittest discover -s etc/model-preflight/tests -v</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/microsoft/AI-For-Beginners/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/ChrisTitusTech/winutil"><img src="assets/previews/200486418532.png" width="220" alt="Vorschau von ChrisTitusTech/winutil"></a></td>
@@ -4923,6 +5735,16 @@ Verbietet unverlangte Pushes, Datenzerstörung und manuell bearbeitete Changelog
 <sub><b>Verbote</b>: Keine unverlangten Pushes oder Commits, keine einfachen Force-Pushes, keine Änderungen an Remote-Einstellungen, keine Datenzerstörung, keine manuellen Changelog-Änderungen, kein Pipen von Testausgaben in Filter, kein nicht englischsprachiger Code.</sub><br>
 <sub><b>Prüfbefehl</b>: <code>./scripts/check-commit</code></sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/penpot/penpot/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/spring-projects/spring-framework"><img src="assets/previews/2001148753.png" width="220" alt="Vorschau von spring-projects/spring-framework"></a></td>
+<td valign="top"><a name="t-2001148753"></a><a href="https://github.com/spring-projects/spring-framework"><b>spring-projects/spring-framework</b></a><br>
+<sub>📄 AGENTS.md · Java · 5.3 KB · ⭐ 60.391 · 🕒 Regelstand 2026-12-28 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verlangt, vor dem Patchen potenzieller Sicherheitslücken anzuhalten, Gradle-Checks auf Modulebene auszuführen und detaillierte Konventionen für Java-Stil, Tests und Commits einzuhalten.<br>
+<sub><b>Für</b>: Mitwirkende und Coding-Agents, die die Java- und Gradle-Codebasis von Spring Framework ändern</sub><br>
+<sub><b>Verbote</b>: Keine öffentlichen PRs oder Issues für Sicherheitsfixes, kein Unterdrücken von NullAway-Fehlern, keine Wildcard-Importe, kein var im Produktionscode, keine Konsolenausgaben.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>./gradlew :spring-webmvc:test</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/spring-projects/spring-framework/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/storytold/artcraft"><img src="assets/previews/200476507964.png" width="220" alt="Vorschau von storytold/artcraft"></a></td>
@@ -5014,6 +5836,16 @@ Verbietet die Weitergabe nicht öffentlicher Informationen, macht für Kunden si
 <sub><b>Original lesen</b>: <a href="https://github.com/GitbookIO/gitbook/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/mihomo-party-org/clash-party"><img src="assets/previews/200836976013.png" width="220" alt="Vorschau von mihomo-party-org/clash-party"></a></td>
+<td valign="top"><a name="t-200836976013"></a><a href="https://github.com/mihomo-party-org/clash-party"><b>mihomo-party-org/clash-party</b></a><br>
+<sub>📄 CLAUDE.md + AGENTS.md · TypeScript · 1.2 KB · ⭐ 27.706 · 🕒 Regelstand 2026-12-28 · ⚖️ GPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
+Verbietet das Umgehen von Git-Hooks, verlangt vor jedem Commit erfolgreiche Format-, Lint- und Typecheck-Läufe und untersagt manuelle Änderungen am Lockfile und an generierten Verzeichnissen.<br>
+<sub><b>Für</b>: TypeScript-Projekte mit pnpm, in denen KI-Agents hinter erzwungenen Pre-Commit-Hooks committen</sub><br>
+<sub><b>Verbote</b>: Kein Überspringen von Git-Hooks bei Commit oder Push; keine direkten Änderungen an pnpm-lock.yaml, extra/sidecar/ oder node_modules/.temp/.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>pnpm run format:check &amp;&amp; pnpm run lint:check &amp;&amp; pnpm run typecheck</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/mihomo-party-org/clash-party/blob/HEAD/CLAUDE.md">CLAUDE.md</a> · <a href="https://github.com/mihomo-party-org/clash-party/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/letta-ai/letta"><img src="assets/previews/200703411624.png" width="220" alt="Vorschau von letta-ai/letta"></a></td>
 <td valign="top"><a name="t-200703411624"></a><a href="https://github.com/letta-ai/letta"><b>letta-ai/letta</b></a><br>
 <sub>📄 AGENTS.md · 3.2 KB · ⭐ 25.816 · 🕒 Regelstand 2026-12-27 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
@@ -5052,6 +5884,16 @@ Verbietet das Committen von Zugangsdaten, Sitzungen, Backups oder Roh-Logs, bel�
 <sub><b>Original lesen</b>: <a href="https://github.com/twobirdsfly/Hentai-Park/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/pypa/pipenv"><img src="assets/previews/20079510167.png" width="220" alt="Vorschau von pypa/pipenv"></a></td>
+<td valign="top"><a name="t-20079510167"></a><a href="https://github.com/pypa/pipenv"><b>pypa/pipenv</b></a><br>
+<sub>📄 AGENTS.md · Python · 4.3 KB · ⭐ 25.015 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verbietet manuelle Änderungen an Vendored-Dateien oder vom Release-Prozess verwalteten Dateien und verlangt ruff-, pytest- und pre-commit-Prüfungen, News-Fragmente sowie die Offenlegung des Modells in von Agents eröffneten Pull Requests.<br>
+<sub><b>Für</b>: Python-Mitwirkende, die Coding-Agents an pipenv einsetzen, besonders parallel zu anderen aktiven Agents</sub><br>
+<sub><b>Verbote</b>: Keine Commits auf main, keine Force-Pushes, keine manuellen Änderungen an Vendored-Code, Versionsdatei oder Changelog, kein Umgehen von Hooks, keine nicht genehmigten Abhängigkeiten und kein Mergen eigener PRs durch Agents.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>ruff check . &amp;&amp; ruff format --check .</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/pypa/pipenv/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/comet-ml/opik"><img src="assets/previews/200638951438.png" width="220" alt="Vorschau von comet-ml/opik"></a></td>
 <td valign="top"><a name="t-200638951438"></a><a href="https://github.com/comet-ml/opik"><b>comet-ml/opik</b></a><br>
 <sub>📄 AGENTS.md · Java · 10.5 KB · ⭐ 23.710 · 🕒 Regelstand 2026-12-24 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
@@ -5060,6 +5902,15 @@ Verbietet Secrets, das Loggen sensibler Daten, zusammengesetztes SQL und ungepr�
 <sub><b>Verbote</b>: Keine Secrets oder .env-Dateien, keine Kundennamen oder Sicherheitsprobleme in Commits oder PRs, keine händische Bearbeitung generierter Modellpreisdateien, kein per String zusammengebautes SQL.</sub><br>
 <sub><b>Prüfbefehl</b>: <code>cd apps/opik-backend &amp;&amp; mvn test</code></sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/comet-ml/opik/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/guzzle/guzzle"><img src="assets/previews/2001420053.png" width="220" alt="Vorschau von guzzle/guzzle"></a></td>
+<td valign="top"><a name="t-2001420053"></a><a href="https://github.com/guzzle/guzzle"><b>guzzle/guzzle</b></a><br>
+<sub>📄 AGENTS.md · PHP · 5.6 KB · ⭐ 23.445 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verlangt in Guzzle-Code PHP-7.4-Kompatibilität, Attribute zur Schwärzung von Secrets, eine Fail-closed-Behandlung von Regex, eingeschränktes Abfangen von Exceptions und abgesicherte Serialisierung.<br>
+<sub><b>Für</b>: Mitwirkende an einer PHP-HTTP-Bibliothek, die mit Zugangsdaten, cURL handlers und PHP-7.4-Unterstützung arbeiten</sub><br>
+<sub><b>Verbote</b>: Kein PHPStan oder PHP-CS-Fixer außerhalb von PHP 7.4, keine locale-abhängigen Funktionen zur Groß-/Kleinschreibung, keine Standard-Trim-Zeichen, keine rohen Steuerbytes in Diagnosemeldungen.</sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/guzzle/guzzle/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/MobSF/Mobile-Security-Framework-MobSF"><img src="assets/previews/20030102273.png" width="220" alt="Vorschau von MobSF/Mobile-Security-Framework-MobSF"></a></td>
@@ -5082,6 +5933,26 @@ Verbietet das Committen von Apple-Firmware-Material oder kopiertem Apple-Code, v
 <sub><b>Verbote</b>: Keine Firmware-Dateien, extrahierten oder disassemblierten Inhalte, Schlüssel, Umgehungen von Schutzmechanismen, GPL-inkompatiblen Code oder Apple-Open-Source-Code; nichts aus Arbeits- oder Build-Verzeichnissen committen.</sub><br>
 <sub><b>Prüfbefehl</b>: <code>scripts/test-guest.sh</code></sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/tiann/iDroid/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/sandboxie-plus/Sandboxie"><img src="assets/previews/200254327261.png" width="220" alt="Vorschau von sandboxie-plus/Sandboxie"></a></td>
+<td valign="top"><a name="t-200254327261"></a><a href="https://github.com/sandboxie-plus/Sandboxie"><b>sandboxie-plus/Sandboxie</b></a><br>
+<sub>📄 AGENTS.md · C++ · 7.9 KB · ⭐ 20.400 · 🕒 Regelstand 2026-12-28 · ⚖️ GPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
+Verlangt minimale Patches in Kernel-Treiber und Kern, die Validierung nicht vertrauenswürdiger Eingaben, unveränderte INI- und IPC-Formate und eine ausdrückliche Anforderung vor jeder schreibenden Git-Operation.<br>
+<sub><b>Für</b>: Mitwirkende an einer Windows-Sandbox in C++ mit Kernel-Treiber, Diensten und Qt-UI</sub><br>
+<sub><b>Läuft auf</b>: Windows</sub><br>
+<sub><b>Verbote</b>: Keine unaufgeforderten Commits, Branch-Wechsel, Resets, Cleans oder Pushes; keine Änderung von Lizenz-Headern, keine öffentliche Offenlegung von Schwachstellen, keine Pull Requests mit vermischten Änderungen, keine undokumentierte Lockerung der Isolation.</sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/sandboxie-plus/Sandboxie/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/whyour/qinglong"><img src="assets/previews/200347404990.png" width="220" alt="Vorschau von whyour/qinglong"></a></td>
+<td valign="top"><a name="t-200347404990"></a><a href="https://github.com/whyour/qinglong"><b>whyour/qinglong</b></a><br>
+<sub>📄 AGENTS.md · JavaScript · 3.3 KB · ⭐ 20.212 · 🕒 Regelstand 2026-12-28 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verlangt nach Codeänderungen die Formatierung und Prüfung mit Prettier sowie eine GitNexus-Impact-Analyse vor dem Bearbeiten von Symbolen und eine Änderungserkennung vor Commits.<br>
+<sub><b>Für</b>: Mitwirkende an JavaScript-Projekten, die Coding-Agents mit GitNexus-Codeanalyse nutzen</sub><br>
+<sub><b>Verbote</b>: Keine Symboländerungen ohne Impact-Analyse, kein Ignorieren von Warnungen mit hohem Risiko, keine Umbenennungen per Suchen und Ersetzen, keine Commits ohne Änderungserkennung oder bestandene Formatprüfung.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>npm run prettier:check</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/whyour/qinglong/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/storytold/wordcraft"><img src="assets/previews/2001408489772.png" width="220" alt="Vorschau von storytold/wordcraft"></a></td>
@@ -5115,6 +5986,16 @@ Verbietet nicht autorisierte Live-Aufklärung und das Committen von Zugangsdaten
 <sub><b>Original lesen</b>: <a href="https://github.com/laramies/theHarvester/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/backnotprop/plannotator"><img src="assets/previews/2001123956658.png" width="220" alt="Vorschau von backnotprop/plannotator"></a></td>
+<td valign="top"><a name="t-2001123956658"></a><a href="https://github.com/backnotprop/plannotator"><b>backnotprop/plannotator</b></a><br>
+<sub>📄 AGENTS.md · TypeScript · 7.6 KB · ⭐ 17.767 · 🕒 Regelstand 2026-12-28 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verbietet zusätzliche UX-Reibung, Tests, die echte Nutzerdaten berühren, und Rebases auf gemeinsam genutzten Branches; verlangt gespiegelte Änderungen an Bun- und Pi-Server sowie eine feste Build-Reihenfolge.<br>
+<sub><b>Für</b>: TypeScript- und Bun-Teams, die Tools zur Prüfung von Agent-Plänen mit mehreren Server-Runtimes entwickeln</sub><br>
+<sub><b>Verbote</b>: Keine Rebases oder Force-Pushes auf gemeinsam genutzten Branches, keine KI-Attribution, keine Concurrency-Limits, keine nicht freigegebenen Inbox-Shortcuts und keine Tests mit echten Nutzerdaten, Browsern oder GitHub CLI.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>bun run --cwd apps/review build &amp;&amp; bun run build:hook &amp;&amp; bun run build:opencode</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/backnotprop/plannotator/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/apache/apisix"><img src="assets/previews/200180481986.png" width="220" alt="Vorschau von apache/apisix"></a></td>
 <td valign="top"><a name="t-200180481986"></a><a href="https://github.com/apache/apisix"><b>apache/apisix</b></a><br>
 <sub>📄 AGENTS.md · Lua · 1.6 KB · ⭐ 17.472 · 🕒 Regelstand 2026-12-25 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
@@ -5131,6 +6012,15 @@ Verbietet nicht genehmigte Veröffentlichungen und direkte Schreibzugriffe auf g
 <sub><b>Verbote</b>: Keine Pushes, Tags, Issue-Änderungen oder Releases ohne Zustimmung der Eigentümerseite; keine erfundenen Zitate; Rohquellen dürfen nur neu angelegt werden; destruktive Reparaturen und Datenübertragungen an entfernte Ziele erfordern eine Einwilligung.</sub><br>
 <sub><b>Prüfbefehl</b>: <code>make test</code></sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/AgriciDaniel/claude-obsidian/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/libsdl-org/SDL"><img src="assets/previews/200330008801.png" width="220" alt="Vorschau von libsdl-org/SDL"></a></td>
+<td valign="top"><a name="t-200330008801"></a><a href="https://github.com/libsdl-org/SDL"><b>libsdl-org/SDL</b></a><br>
+<sub>📄 CLAUDE.md + AGENTS.md · C · 1.0 KB · ⭐ 17.280 · 🕒 Regelstand 2026-12-28 · ⚖️ Zlib (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verbietet den Einsatz generativer KI für jegliche Beiträge zu SDL, einschließlich Code oder Kommentaren in Fehlerberichten und Pull Requests.<br>
+<sub><b>Für</b>: Personen oder Agents, die Beiträge zur C-Bibliothek SDL in Erwägung ziehen</sub><br>
+<sub><b>Verbote</b>: Kein LLM-generierter Code und keine LLM-generierten Kommentare; Pull-Request-Autoren müssen bestätigen, dass sie die Änderungen selbst geschrieben haben und unter der zlib-Lizenz beitragen.</sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/libsdl-org/SDL/blob/HEAD/CLAUDE.md">CLAUDE.md</a> · <a href="https://github.com/libsdl-org/SDL/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/electron-userland/electron-builder"><img src="assets/previews/20035998691.png" width="220" alt="Vorschau von electron-userland/electron-builder"></a></td>
@@ -5334,9 +6224,9 @@ Dokumentiert die Nutzung der smolvm-CLI durch Agenten, darunter standardmäßig 
 Branches, Commit-Standards, Planungsschritte und Übergaben im Review.
 
 <details>
-<summary>Schnellindex: 167 Repositorys</summary>
+<summary>Schnellindex: 198 Repositorys</summary>
 
-[affaan-m/ECC](#t-2001136590548) · [DietrichGebert/ponytail](#t-2001266797999) · [ohmyzsh/ohmyzsh](#t-200291137) · [huggingface/transformers](#t-200155220641) · [clash-verge-rev/clash-verge-rev](#t-200721767116) · [Graphify-Labs/graphify](#t-2001200597263) · [Snailclimb/JavaGuide](#t-200132464395) · [ggml-org/llama.cpp](#t-200612354784) · [addyosmani/agent-skills](#t-2001158722119) · [axios/axios](#t-20023088740) · [ant-design/ant-design](#t-20034526884) · [koala73/worldmonitor](#t-2001130564872) · [louislam/uptime-kuma](#t-200382496361) · [home-assistant/core](#t-20012888993) · [mvanhorn/last30days-skill](#t-2001140843380) · [netdata/netdata](#t-20010744183) · [openai/openai-cookbook](#t-200468576060) · [ai-job-search-dev/ai-job-search](#t-2001185389803) · [moby/moby](#t-2007691631) · [ansible/ansible](#t-2003638964) · [mem0ai/mem0](#t-200656099147) · [Niko1221/Strata](#t-2001385946301) · [scikit-learn/scikit-learn](#t-200843222) · [prometheus/prometheus](#t-2006838921) · [aaif-goose/goose](#t-200846698999) · [sickn33/agentic-awesome-skills](#t-2001134426800) · [pandas-dev/pandas](#t-200858127) · [TanStack/query](#t-200207645083) · [THU-MAIC/OpenMAIC](#t-2001178737655) · [luongnv89/claude-howto](#t-2001092047360) · [mifi/lossless-cut](#t-20072343657) · [ray-project/ray](#t-20071932349) · [gradio-app/gradio](#t-200162405963) · [Donchitos/Claude-Code-Game-Studios](#t-2001155965274) · [babel/babel](#t-20024560307) · [tabler/tabler](#t-200119811010) · [php/php-src](#t-2001903522) · [datalab-to/marker](#t-200712111618) · [trpc/trpc](#t-200280557054) · [hyprwm/Hyprland](#t-200470730648) · [ueberdosis/tiptap](#t-200145464445) · [nextcloud/server](#t-20060243197) · [wailsapp/wails](#t-200161951219) · [huggingface/pytorch-image-models](#t-200168799526) · [pnpm/pnpm](#t-20050565430) · [wrong-nebula/sculta](#t-2001481116531) · [solidjs/solid](#t-200130884470) · [SillyTavern/SillyTavern](#t-200599524116) · [OWASP/CheatSheetSeries](#t-200162723104) · [alibaba/nacos](#t-200137451403) · [milind-soni/OpenMausBot](#t-2001331261687) · [ScrapeGraphAI/Scrapegraph-ai](#t-200749126547) · [shadowsocks/ShadowsocksX-NG](#t-20060844036) · [anthropics/rattle](#t-2001500835946) · [langchain-ai/deepagents](#t-2001027384981) · [hasura/graphql-engine](#t-200137724480) · [alpinejs/alpine](#t-200224663696) · [alirezarezvani/claude-skills](#t-2001079084637) · [vercel/turborepo](#t-200413918947) · [openai/openai-agents-python](#t-200946380199) · [karakeep-app/karakeep](#t-200753589979) · [opentofu/opentofu](#t-200679421146) · [apolloconfig/apollo](#t-20053127403) · [nrwl/nx](#t-200100061716) · [PrefectHQ/fastmcp](#t-200896296825) · [promptfoo/promptfoo](#t-200633927609) · [henrygd/beszel](#t-200825470378) · [microsoft/vcpkg](#t-20068312233) · [google/flatbuffers](#t-20019953044) · [EveryInc/compound-engineering-plugin](#t-2001073224021) · [OpenListTeam/OpenList](#t-2001000524955) · [vapor/vapor](#t-20049910095) · [navidrome/navidrome](#t-20052481933) · [TecharoHQ/anubis](#t-200950140488) · [actix/actix-web](#t-200105379569) · [zhouxiaoka/autoclip](#t-2001015815983) · [processing/p5.js](#t-2008424040) · [quii/learn-go-with-tests](#t-200123572362) · [1jehuang/jcode](#t-2001128204614) · [jaegertracing/jaeger](#t-20056342508) · [pubkey/rxdb](#t-20075425073) · [BitterSecurity/Decepticon](#t-200997390194) · [dotnet/maui](#t-200262395224) · [NVIDIA/NemoClaw](#t-2001182547092) · [micro/go-micro](#t-20029217054) · [Homebrew/homebrew-cask](#t-2003623050) · [desktop/desktop](#t-20058559694) · [netbox-community/netbox](#t-20052796596) · [pydantic/pydantic-ai](#t-200818331198) · [leptos-rs/leptos](#t-200519882617) · [wasmerio/wasmer](#t-200152572186) · [wekan/wekan](#t-20016089035) · [refactoringhq/tolaria](#t-2001158096951) · [bokeh/bokeh](#t-2003834332) · [gvisor/gvisor](#t-200131212638) · [vercel-labs/json-render](#t-2001134411737) · [elizaOS/eliza](#t-200826170402) · [compiler-explorer/compiler-explorer](#t-2004414698) · [gastownhall/gastown](#t-2001117184424) · [react/yoga](#t-20018503721) · [gradle/gradle](#t-200302322) · [conventional-changelog/commitlint](#t-20051575745) · [NVIDIA-NeMo/Speech](#t-200200722670) · [muratcankoylan/Agent-Skills-for-Context-Engineering](#t-2001120349776) · [langchain-ai/openwiki](#t-2001277477208) · [emcie-co/parlant](#t-200758197374) · [GoogleCloudPlatform/generative-ai](#t-200636693030) · [ellisonleao/magictools](#t-20021958186) · [verdaccio/verdaccio](#t-20056333861) · [ben-manes/caffeine](#t-20027954927) · [coder/coder](#t-200440752086) · [xbtlin/ai-berkshire](#t-2001203777920) · [zephyrproject-rtos/zephyr](#t-20059771425) · [rossant/awesome-math](#t-20041793121) · [cvat-ai/cvat](#t-200139156354) · [ipython/ipython](#t-200658518) · [carloscuesta/gitmoji](#t-20071551629) · [yc-software/qm](#t-2001316527318) · [aio-libs/aiohttp](#t-20013258039) · [wkentaro/labelme](#t-20058374888) · [PCSX2/pcsx2](#t-20015379620) · [mnfst/awesome-free-llm-apis](#t-2001188180267) · [infinitered/reactotron](#t-20056352157) · [prowler-cloud/prowler](#t-20066474729) · [dsh-market/dsh-market](#t-2001333807290) · [espanso/espanso](#t-200205326947) · [visgl/deck.gl](#t-20048030204) · [juice-shop/juice-shop](#t-20024233689) · [browseros-ai/BrowserOS](#t-200985839104) · [callstack/react-native-paper](#t-20071323749) · [BasedHardware/omi](#t-200776121034) · [moesnow/March7thAssistant](#t-200680196753) · [StarTrail-org/LEANN](#t-200998732712) · [gitpod-io/gitpod](#t-200130879558) · [thaw-app/Thaw](#t-2001145374818) · [PX4/PX4-Autopilot](#t-2005298790) · [endograph/redux-persist](#t-20039546089) · [cfug/dio](#t-200130309267) · [Automattic/wp-calypso](#t-20045936895) · [google/osv-scanner](#t-200565629124) · [CyberTimon/RapidRAW](#t-2001001684671) · [loft-sh/vcluster](#t-200355946670) · [numba/numba](#t-2003659275) · [nextcloud/all-in-one](#t-200433383766) · [AutoMQ/automq](#t-200679601811) · [LNPANDY/NX2Apple](#t-2001427401105) · [mengxi-ream/read-frog](#t-200967738751) · [satellite-image-deep-learning/techniques](#t-200129712017) · [Companion-Inc/feynman](#t-2001186559664) · [daliansky/Hackintosh](#t-200165606994) · [ruby-grape/grape](#t-200812393) · [BoundaryML/baml](#t-200701494311) · [golang-jwt/jwt](#t-200368683828) · [vercel-labs/ui](#t-2001434724807) · [primer/octicons](#t-20020893207) · [ningzimu/codex-ppt-skill](#t-2001221429772) · [PriorLabs/TabPFN](#t-200509436902) · [bitsandbytes-foundation/bitsandbytes](#t-200373674258) · [pimalaya/himalaya](#t-200324025361) · [ayangweb/EcoPaste](#t-200808503417) · [makepad/makepad](#t-200171664300) · [versatica/mediasoup](#t-20027918697) · [jupytext/jupytext](#t-200137444487) · [OpenSenseNova/SenseNova-U1](#t-2001213108633) · [detekt/detekt](#t-20071729669) · [rust-lang/rustfmt](#t-20031830551) · [Gaurav-Gosain/tuios](#t-2001051789550)
+[affaan-m/ECC](#t-2001136590548) · [DietrichGebert/ponytail](#t-2001266797999) · [ohmyzsh/ohmyzsh](#t-200291137) · [huggingface/transformers](#t-200155220641) · [clash-verge-rev/clash-verge-rev](#t-200721767116) · [Graphify-Labs/graphify](#t-2001200597263) · [Snailclimb/JavaGuide](#t-200132464395) · [ggml-org/llama.cpp](#t-200612354784) · [addyosmani/agent-skills](#t-2001158722119) · [axios/axios](#t-20023088740) · [ant-design/ant-design](#t-20034526884) · [koala73/worldmonitor](#t-2001130564872) · [louislam/uptime-kuma](#t-200382496361) · [home-assistant/core](#t-20012888993) · [mvanhorn/last30days-skill](#t-2001140843380) · [blader/humanizer](#t-2001136666433) · [netdata/netdata](#t-20010744183) · [eternity4719/HowToLiveBetter](#t-2001359648985) · [ZhuLinsen/daily_stock_analysis](#t-2001131513930) · [openai/openai-cookbook](#t-200468576060) · [ai-job-search-dev/ai-job-search](#t-2001185389803) · [concord-net/FlClash](#t-200678716433) · [moby/moby](#t-2007691631) · [ansible/ansible](#t-2003638964) · [mem0ai/mem0](#t-200656099147) · [Niko1221/Strata](#t-2001385946301) · [scikit-learn/scikit-learn](#t-200843222) · [prometheus/prometheus](#t-2006838921) · [aaif-goose/goose](#t-200846698999) · [sickn33/agentic-awesome-skills](#t-2001134426800) · [expo/expo](#t-20065750241) · [pandas-dev/pandas](#t-200858127) · [TanStack/query](#t-200207645083) · [THU-MAIC/OpenMAIC](#t-2001178737655) · [luongnv89/claude-howto](#t-2001092047360) · [mifi/lossless-cut](#t-20072343657) · [ray-project/ray](#t-20071932349) · [gradio-app/gradio](#t-200162405963) · [Donchitos/Claude-Code-Game-Studios](#t-2001155965274) · [babel/babel](#t-20024560307) · [fastlane/fastlane](#t-20027442967) · [tabler/tabler](#t-200119811010) · [php/php-src](#t-2001903522) · [microsoft/playwright-mcp](#t-200952688112) · [datalab-to/marker](#t-200712111618) · [codewhale-hq/Codewhale](#t-2001137711311) · [trpc/trpc](#t-200280557054) · [hyprwm/Hyprland](#t-200470730648) · [The-Vibe-Company/quivr](#t-200640079149) · [CopilotKit/CopilotKit](#t-200655515393) · [ueberdosis/tiptap](#t-200145464445) · [keycloak/keycloak](#t-20011125589) · [nextcloud/server](#t-20060243197) · [wailsapp/wails](#t-200161951219) · [huggingface/pytorch-image-models](#t-200168799526) · [pnpm/pnpm](#t-20050565430) · [wrong-nebula/sculta](#t-2001481116531) · [solidjs/solid](#t-200130884470) · [SillyTavern/SillyTavern](#t-200599524116) · [backstage/backstage](#t-200236095576) · [OWASP/CheatSheetSeries](#t-200162723104) · [alibaba/nacos](#t-200137451403) · [milind-soni/OpenMausBot](#t-2001331261687) · [ScrapeGraphAI/Scrapegraph-ai](#t-200749126547) · [shadowsocks/ShadowsocksX-NG](#t-20060844036) · [anthropics/rattle](#t-2001500835946) · [langchain-ai/deepagents](#t-2001027384981) · [hasura/graphql-engine](#t-200137724480) · [alpinejs/alpine](#t-200224663696) · [alirezarezvani/claude-skills](#t-2001079084637) · [vercel/turborepo](#t-200413918947) · [openai/openai-agents-python](#t-200946380199) · [karakeep-app/karakeep](#t-200753589979) · [opentofu/opentofu](#t-200679421146) · [apolloconfig/apollo](#t-20053127403) · [srbhr/Resume-Matcher](#t-200253975496) · [nrwl/nx](#t-200100061716) · [PrefectHQ/fastmcp](#t-200896296825) · [promptfoo/promptfoo](#t-200633927609) · [OthmanAdi/planning-with-files](#t-2001127110039) · [henrygd/beszel](#t-200825470378) · [microsoft/vcpkg](#t-20068312233) · [google/flatbuffers](#t-20019953044) · [EveryInc/compound-engineering-plugin](#t-2001073224021) · [biomejs/biome](#t-200671654508) · [OpenListTeam/OpenList](#t-2001000524955) · [vapor/vapor](#t-20049910095) · [navidrome/navidrome](#t-20052481933) · [TecharoHQ/anubis](#t-200950140488) · [actix/actix-web](#t-200105379569) · [zhouxiaoka/autoclip](#t-2001015815983) · [KKKKhazix/khazix-skills](#t-2001202599845) · [processing/p5.js](#t-2008424040) · [plotly/dash](#t-20033702544) · [uutils/coreutils](#t-20011847500) · [marimo-team/marimo](#t-200678526156) · [quii/learn-go-with-tests](#t-200123572362) · [1jehuang/jcode](#t-2001128204614) · [jaegertracing/jaeger](#t-20056342508) · [pubkey/rxdb](#t-20075425073) · [BitterSecurity/Decepticon](#t-200997390194) · [dotnet/maui](#t-200262395224) · [NVIDIA/NemoClaw](#t-2001182547092) · [micro/go-micro](#t-20029217054) · [Homebrew/homebrew-cask](#t-2003623050) · [desktop/desktop](#t-20058559694) · [netbox-community/netbox](#t-20052796596) · [matomo-org/matomo](#t-2001548202) · [pydantic/pydantic-ai](#t-200818331198) · [leptos-rs/leptos](#t-200519882617) · [wasmerio/wasmer](#t-200152572186) · [gravitational/teleport](#t-20031558937) · [wekan/wekan](#t-20016089035) · [refactoringhq/tolaria](#t-2001158096951) · [gelenmedya/rustyfiles](#t-2001449695486) · [bokeh/bokeh](#t-2003834332) · [gvisor/gvisor](#t-200131212638) · [vercel-labs/json-render](#t-2001134411737) · [dailydotdev/daily](#t-200110216866) · [elizaOS/eliza](#t-200826170402) · [compiler-explorer/compiler-explorer](#t-2004414698) · [gastownhall/gastown](#t-2001117184424) · [amosblomqvist/learnharness](#t-2001422597771) · [plotly/plotly.py](#t-20014579099) · [react/yoga](#t-20018503721) · [gradle/gradle](#t-200302322) · [conventional-changelog/commitlint](#t-20051575745) · [NVIDIA-NeMo/Speech](#t-200200722670) · [muratcankoylan/Agent-Skills-for-Context-Engineering](#t-2001120349776) · [uikit/uikit](#t-20011507163) · [semgrep/semgrep](#t-200227803815) · [langchain-ai/openwiki](#t-2001277477208) · [emcie-co/parlant](#t-200758197374) · [GoogleCloudPlatform/generative-ai](#t-200636693030) · [Sonarr/Sonarr](#t-2002465723) · [ellisonleao/magictools](#t-20021958186) · [verdaccio/verdaccio](#t-20056333861) · [ben-manes/caffeine](#t-20027954927) · [coder/coder](#t-200440752086) · [xbtlin/ai-berkshire](#t-2001203777920) · [zephyrproject-rtos/zephyr](#t-20059771425) · [rossant/awesome-math](#t-20041793121) · [cvat-ai/cvat](#t-200139156354) · [ipython/ipython](#t-200658518) · [carloscuesta/gitmoji](#t-20071551629) · [CopilotKit/OpenBot](#t-2001336502227) · [yc-software/qm](#t-2001316527318) · [aio-libs/aiohttp](#t-20013258039) · [MetrolistGroup/Metrolist](#t-200677376114) · [zauberzeug/nicegui](#t-200365250183) · [wkentaro/labelme](#t-20058374888) · [PCSX2/pcsx2](#t-20015379620) · [mnfst/awesome-free-llm-apis](#t-2001188180267) · [infinitered/reactotron](#t-20056352157) · [prowler-cloud/prowler](#t-20066474729) · [dsh-market/dsh-market](#t-2001333807290) · [espanso/espanso](#t-200205326947) · [visgl/deck.gl](#t-20048030204) · [juice-shop/juice-shop](#t-20024233689) · [browseros-ai/BrowserOS](#t-200985839104) · [callstack/react-native-paper](#t-20071323749) · [BasedHardware/omi](#t-200776121034) · [moesnow/March7thAssistant](#t-200680196753) · [StarTrail-org/LEANN](#t-200998732712) · [gitpod-io/gitpod](#t-200130879558) · [thaw-app/Thaw](#t-2001145374818) · [PX4/PX4-Autopilot](#t-2005298790) · [endograph/redux-persist](#t-20039546089) · [cfug/dio](#t-200130309267) · [Automattic/wp-calypso](#t-20045936895) · [google/osv-scanner](#t-200565629124) · [CyberTimon/RapidRAW](#t-2001001684671) · [loft-sh/vcluster](#t-200355946670) · [numba/numba](#t-2003659275) · [nextcloud/all-in-one](#t-200433383766) · [AutoMQ/automq](#t-200679601811) · [LNPANDY/NX2Apple](#t-2001427401105) · [mengxi-ream/read-frog](#t-200967738751) · [satellite-image-deep-learning/techniques](#t-200129712017) · [Companion-Inc/feynman](#t-2001186559664) · [daliansky/Hackintosh](#t-200165606994) · [ruby-grape/grape](#t-200812393) · [BoundaryML/baml](#t-200701494311) · [golang-jwt/jwt](#t-200368683828) · [vercel-labs/ui](#t-2001434724807) · [primer/octicons](#t-20020893207) · [ningzimu/codex-ppt-skill](#t-2001221429772) · [PriorLabs/TabPFN](#t-200509436902) · [bitsandbytes-foundation/bitsandbytes](#t-200373674258) · [pimalaya/himalaya](#t-200324025361) · [ayangweb/EcoPaste](#t-200808503417) · [makepad/makepad](#t-200171664300) · [versatica/mediasoup](#t-20027918697) · [jupytext/jupytext](#t-200137444487) · [OpenSenseNova/SenseNova-U1](#t-2001213108633) · [detekt/detekt](#t-20071729669) · [rust-lang/rustfmt](#t-20031830551) · [Gaurav-Gosain/tuios](#t-2001051789550)
 
 </details>
 
@@ -5486,6 +6376,16 @@ Verlangt Changelog-Fragmente statt Änderungen an CHANGELOG, Versionssprünge nu
 <sub><b>Original lesen</b>: <a href="https://github.com/mvanhorn/last30days-skill/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/blader/humanizer"><img src="assets/previews/2001136666433.png" width="220" alt="Vorschau von blader/humanizer"></a></td>
+<td valign="top"><a name="t-2001136666433"></a><a href="https://github.com/blader/humanizer"><b>blader/humanizer</b></a><br>
+<sub>📄 AGENTS.md · Python · 3.7 KB · ⭐ 84.099 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verlangt vor der Veröffentlichung den Abgleich von Skill-Prompt, README und kopierter Skill-Datei, übereinstimmende Versionen in allen Manifesten, Changelog-Einträge und eine Paketvalidierung.<br>
+<sub><b>Für</b>: Maintainer portabler Markdown-Agent-Skills, die für mehrere Agent-Tools paketiert werden</sub><br>
+<sub><b>Verbote</b>: Keine toolspezifischen Anweisungen, keine Lücken in der Musternummerierung, kein version-Feld auf oberster Skill-Ebene, kein version-Feld in package.json, kein Cursor-Skills-Pfad und kein Prompt mit mehr als 5,500 Wörtern.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>python3 scripts/validate-package.py</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/blader/humanizer/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/netdata/netdata"><img src="assets/previews/20010744183.png" width="220" alt="Vorschau von netdata/netdata"></a></td>
 <td valign="top"><a name="t-20010744183"></a><a href="https://github.com/netdata/netdata"><b>netdata/netdata</b></a><br>
 <sub>📄 CLAUDE.md + AGENTS.md · Go · 7.9 KB · ⭐ 82.031 · 🕒 Regelstand 2026-12-27 · ⚖️ GPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
@@ -5493,6 +6393,27 @@ Verlangt Ursachenanalyse, dokumentierte Arbeitspläne für nicht triviale Änder
 <sub><b>Für</b>: Beitragende zum C- und Go-Code des Netdata Agent, insbesondere zu den Collectors</sub><br>
 <sub><b>Verbote</b>: Keine direkten Commits auf master und keine committeten Secrets; Pushes, Umschreiben der Historie, Löschen von Dateien, destruktive Wiederherstellungen und neue Worktrees brauchen eine ausdrückliche Freigabe.</sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/netdata/netdata/blob/HEAD/CLAUDE.md">CLAUDE.md</a> · <a href="https://github.com/netdata/netdata/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/eternity4719/HowToLiveBetter"><img src="assets/previews/2001359648985.png" width="220" alt="Vorschau von eternity4719/HowToLiveBetter"></a></td>
+<td valign="top"><a name="t-2001359648985"></a><a href="https://github.com/eternity4719/HowToLiveBetter"><b>eternity4719/HowToLiveBetter</b></a><br>
+<sub>📄 CLAUDE.md + AGENTS.md · HTML · 126.3 KB · ⭐ 80.023 · 🕒 Regelstand 2026-12-28 · ⚖️ CC-BY-4.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Legt für ein chinesisches Lebensratgeber-Buch Regeln zu Evidenzstufen, Zitaten, Eintragsformat, verständlicher Sprache und Querverweisen fest, mit Skripten zur Prüfung von Statistiken und Referenzen.<br>
+<sub><b>Für</b>: Mitwirkende an einem chinesischen Markdown-Buch mit Node-basierten Build- und Prüfskripten</sub><br>
+<sub><b>Verbote</b>: Keine Reposts aus zweiter Hand oder Quellen aus Self-Media, keine erfundenen DOIs oder Zahlen, keine nackten oder relativen Eintragsverweise, kein Ranking der Einträge nach Wert, keine committeten Build-Artefakte.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>node tools/sync-stats.mjs --check</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/eternity4719/HowToLiveBetter/blob/HEAD/CLAUDE.md">CLAUDE.md</a> · <a href="https://github.com/eternity4719/HowToLiveBetter/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/ZhuLinsen/daily_stock_analysis"><img src="assets/previews/2001131513930.png" width="220" alt="Vorschau von ZhuLinsen/daily_stock_analysis"></a></td>
+<td valign="top"><a name="t-2001131513930"></a><a href="https://github.com/ZhuLinsen/daily_stock_analysis"><b>ZhuLinsen/daily_stock_analysis</b></a><br>
+<sub>📄 AGENTS.md · Python · 12.3 KB · ⭐ 78.693 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verlangt eine Aktualisierung der Baseline vor jeder PR- oder Issue-Analyse, menschlich verifizierte PR-Erklärungen, aufgelistete Merge-Blocker, synchrone Konfigurationsdokumentation und eine CI-Verifikationsmatrix.<br>
+<sub><b>Für</b>: Python-, FastAPI-, React- und Electron-Projekte mit KI-gestütztem PR-Review</sub><br>
+<sub><b>Läuft auf</b>: macOS, Windows, Web</sub><br>
+<sub><b>Verbote</b>: Keine unbestätigten Commits, Tags oder Pushes; keine hartcodierten Secrets, Modelle oder Ports; keine Worktrees innerhalb des Repositorys; keine von der KI abgegebenen Erklärungen zur menschlichen Verifikation.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>python -m pytest -m &quot;not network&quot;</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/ZhuLinsen/daily_stock_analysis/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/openai/openai-cookbook"><img src="assets/previews/200468576060.png" width="220" alt="Vorschau von openai/openai-cookbook"></a></td>
@@ -5512,6 +6433,16 @@ Verlangt eine Prüfung der Stellenpassung vor dem Entwurf von LaTeX-Lebensläufe
 <sub><b>Für</b>: Jobsuchende, die LaTeX-Lebensläufe und -Anschreiben mit KI-Agenten anpassen</sub><br>
 <sub><b>Verbote</b>: Keine erfundenen Fähigkeiten oder Erfolge, kein Keyword-Stuffing, keine Überprüfung von Angaben über Links in Stellenanzeigen, keine Duplikate der maßgeblichen .claude-Spezifikationen.</sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/ai-job-search-dev/ai-job-search/blob/HEAD/CLAUDE.md">CLAUDE.md</a> · <a href="https://github.com/ai-job-search-dev/ai-job-search/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/concord-net/FlClash"><img src="assets/previews/200678716433.png" width="220" alt="Vorschau von concord-net/FlClash"></a></td>
+<td valign="top"><a name="t-200678716433"></a><a href="https://github.com/concord-net/FlClash"><b>concord-net/FlClash</b></a><br>
+<sub>📄 AGENTS.md · Dart · 5.0 KB · ⭐ 72.832 · 🕒 Regelstand 2026-12-28 · ⚖️ GPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
+Legt Scope-Disziplin, ein Gate für die Kommentardichte, Prüfungen mit Flutter analyze und test, Zuständigkeitsgrenzen für den Lifecycle, Conventional Commits und die Zustimmung der Nutzenden vor dem Start der App fest.<br>
+<sub><b>Für</b>: Entwicklungsteams für Flutter/Dart-Apps mit Rust-Core und nativen Desktop- oder Android-Schichten</sub><br>
+<sub><b>Läuft auf</b>: iOS, Android</sub><br>
+<sub><b>Verbote</b>: Kein Bearbeiten generierter Dateien, kein Start der App ohne Zustimmung, kein Beenden von Prozessen anhand des Namens, keine Commits mit maschinenlokalen Kennungen oder privaten E-Mail-Adressen, keine Co-Author-Trailer für Agents und keine print-Aufrufe.</sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/concord-net/FlClash/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/moby/moby"><img src="assets/previews/2007691631.png" width="220" alt="Vorschau von moby/moby"></a></td>
@@ -5590,6 +6521,16 @@ Verlangt Preflight-Checks, eine inhaltliche Prüfung der Skills, Änderungen an 
 <sub><b>Verbote</b>: Keine direkten oder per Admin-Bypass erzwungenen Merges in main, kein npm-Publishing, keine Core-Sammelfreigaben und keine generierten Artefakte in Community-PRs; API-Keys bleiben in per gitignore ausgeschlossenen Dateien.</sub><br>
 <sub><b>Prüfbefehl</b>: <code>npm run validate &amp;&amp; npm run test</code></sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/sickn33/agentic-awesome-skills/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/expo/expo"><img src="assets/previews/20065750241.png" width="220" alt="Vorschau von expo/expo"></a></td>
+<td valign="top"><a name="t-20065750241"></a><a href="https://github.com/expo/expo"><b>expo/expo</b></a><br>
+<sub>📄 AGENTS.md · TypeScript · 4.2 KB · ⭐ 54.280 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verlangt die Reproduktion von Bugs vor Fixes, zunächst fehlschlagende Unit-Tests, Changesets für Änderungen an veröffentlichten Paketen, ein festes Format für Commit-Betreffzeilen und Draft-PRs, wenn Tests übersprungen werden.<br>
+<sub><b>Für</b>: Mitwirkende und KI-Agenten, die das Monorepo des Expo SDK und dessen Pakete ändern</sub><br>
+<sub><b>Läuft auf</b>: Windows, Web</sub><br>
+<sub><b>Verbote</b>: Keine themenfremden Fixes oder Neuformatierungen, keine Anhebung nativer Abhängigkeiten, keine Changelog-Änderungen, keine committeten Build-Ergebnisse, keine KI-Co-Autorenangaben und keine Tests mit Expo Go.</sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/expo/expo/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/pandas-dev/pandas"><img src="assets/previews/200858127.png" width="220" alt="Vorschau von pandas-dev/pandas"></a></td>
@@ -5680,6 +6621,16 @@ Verlangt im Monorepo von Babel die Offenlegung von KI-Einsatz, ein Review durch 
 <sub><b>Original lesen</b>: <a href="https://github.com/babel/babel/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/fastlane/fastlane"><img src="assets/previews/20027442967.png" width="220" alt="Vorschau von fastlane/fastlane"></a></td>
+<td valign="top"><a name="t-20027442967"></a><a href="https://github.com/fastlane/fastlane"><b>fastlane/fastlane</b></a><br>
+<sub>📄 AGENTS.md · Ruby · 1.5 KB · ⭐ 42.698 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verlangt Spec-, Lint- und Doku-Prüfungen vor dem Push, ein Issue vor jeder Änderung, nur ein Anliegen pro Pull Request und bei Fixes zuerst fehlschlagende Specs.<br>
+<sub><b>Für</b>: Mitwirkende und Coding-Agents, die am Ruby-Gem fastlane und dessen Tools arbeiten</sub><br>
+<sub><b>Verbote</b>: Keine öffentliche Diskussion von Sicherheitsproblemen in Issues, Pull Requests oder Reviews. Keine Vermischung mehrerer Anliegen in einem Pull Request.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>bundle exec rake test_parallel</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/fastlane/fastlane/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/tabler/tabler"><img src="assets/previews/200119811010.png" width="220" alt="Vorschau von tabler/tabler"></a></td>
 <td valign="top"><a name="t-200119811010"></a><a href="https://github.com/tabler/tabler"><b>tabler/tabler</b></a><br>
 <sub>📄 AGENTS.md · TypeScript · 9.5 KB · ⭐ 42.307 · 🕒 Regelstand 2026-12-27 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
@@ -5699,6 +6650,16 @@ Verlangt, vor Arbeitsbeginn und vor dem Einreichen nach vorhandenen Pull Request
 <sub><b>Original lesen</b>: <a href="https://github.com/php/php-src/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/microsoft/playwright-mcp"><img src="assets/previews/200952688112.png" width="220" alt="Vorschau von microsoft/playwright-mcp"></a></td>
+<td valign="top"><a name="t-200952688112"></a><a href="https://github.com/microsoft/playwright-mcp"><b>microsoft/playwright-mcp</b></a><br>
+<sub>📄 AGENTS.md · TypeScript · 5.3 KB · ⭐ 41.413 · 🕒 Regelstand 2026-12-28 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verweist die meisten Fixes an das Upstream-Projekt Playwright und regelt semantische Commits, die Benennung von Issue-Branches, ein durch Tests abgesichertes Verfahren für Dependency-Rolls und die Automatisierung per Bot-Labels.<br>
+<sub><b>Für</b>: Mitwirkende an einem npm-Paket für einen MCP-Server, der eine fest gepinnte Upstream-Version von Playwright kapselt</sub><br>
+<sub><b>Verbote</b>: Keine Co-Author-Zeilen für Agents in Commits. Kopierte oder generierte Dateien upstream ändern. Lokal nur beheben, wofür dieses Repo zuständig ist. Roll nur, wenn alle Tests bestehen.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>npm run lint</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/microsoft/playwright-mcp/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/datalab-to/marker"><img src="assets/previews/200712111618.png" width="220" alt="Vorschau von datalab-to/marker"></a></td>
 <td valign="top"><a name="t-200712111618"></a><a href="https://github.com/datalab-to/marker"><b>datalab-to/marker</b></a><br>
 <sub>📄 AGENTS.md · Python · 2.9 KB · ⭐ 41.334 · 🕒 Regelstand 2026-12-25 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
@@ -5707,6 +6668,17 @@ Verlangt PR-Titel nach Conventional Commit, eine Änderung pro PR, CPU-Tests, ru
 <sub><b>Verbote</b>: Keine Versionssprünge oder Changelog-Änderungen ohne Aufforderung durch Maintainer; keine Modellgewichte, API-Keys oder unlizenzierten Dokumente committen; keine Neuformatierung unbeteiligter Dateien.</sub><br>
 <sub><b>Prüfbefehl</b>: <code>uv run pytest -m cpu</code></sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/datalab-to/marker/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/codewhale-hq/Codewhale"><img src="assets/previews/2001137711311.png" width="220" alt="Vorschau von codewhale-hq/Codewhale"></a></td>
+<td valign="top"><a name="t-2001137711311"></a><a href="https://github.com/codewhale-hq/Codewhale"><b>codewhale-hq/Codewhale</b></a><br>
+<sub>📄 AGENTS.md · Rust · 6.9 KB · ⭐ 41.315 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Legt Regeln für Worktrees, Merge-Gates und die Nennung Mitwirkender für eine Rust-Agent-Engine fest, mit Vorgaben zu Turn-Ownership, Prompt-Caching, Replay-Logging und Dateigrößenbudgets.<br>
+<sub><b>Für</b>: Maintainer und Mitwirkende einer Rust-Agent-Engine, die externe Pull Requests bearbeiten</sub><br>
+<sub><b>Läuft auf</b>: macOS, Linux, Windows</sub><br>
+<sub><b>Verbote</b>: Keine neuen Code-Kommentare, keine Quelldateien über 4000 Zeilen, keine Zugangsdaten in Git; Veröffentlichen und destruktives Aufräumen erfordern eine gesonderte Berechtigung; nicht vertrauenswürdigen PR-Code niemals mit Triggern mit erhöhten Rechten ausführen.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>scripts/check-file-size-budget.py</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/codewhale-hq/Codewhale/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/trpc/trpc"><img src="assets/previews/200280557054.png" width="220" alt="Vorschau von trpc/trpc"></a></td>
@@ -5728,6 +6700,25 @@ Legt Prioritäten für C++-Reviews, den clang-format-Stil, Regeln für Benennung
 <sub><b>Original lesen</b>: <a href="https://github.com/hyprwm/Hyprland/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/The-Vibe-Company/quivr"><img src="assets/previews/200640079149.png" width="220" alt="Vorschau von The-Vibe-Company/quivr"></a></td>
+<td valign="top"><a name="t-200640079149"></a><a href="https://github.com/The-Vibe-Company/quivr"><b>The-Vibe-Company/quivr</b></a><br>
+<sub>📄 AGENTS.md · Go · 7.4 KB · ⭐ 39.719 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verlangt für sämtliche Agent-Arbeit das Beanspruchen von Aufgaben in OpenBoard, Denylist-Prüfungen auf Kundeninhalte, eingefrorene ADRs und ein einziges vorgeschriebenes Embedding-Modell.<br>
+<sub><b>Für</b>: Teams, die parallele Agents an einer quelloffenen Retrieval-Engine in Go einsetzen</sub><br>
+<sub><b>Verbote</b>: Keine kundenspezifischen Inhalte, keine Geschäftsregeln im Core, keine Änderungen an angenommenen ADRs oder datierten Dokumenten, keine anderen Embedding-Modelle, keine versionierten Secrets und kein Merge durch Worker.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>make verify</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/The-Vibe-Company/quivr/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/CopilotKit/CopilotKit"><img src="assets/previews/200655515393.png" width="220" alt="Vorschau von CopilotKit/CopilotKit"></a></td>
+<td valign="top"><a name="t-200655515393"></a><a href="https://github.com/CopilotKit/CopilotKit"><b>CopilotKit/CopilotKit</b></a><br>
+<sub>📄 CLAUDE.md + AGENTS.md · TypeScript · 14.2 KB · ⭐ 39.399 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verlangt über Nx ausgeführte Tasks, Git-Worktrees auf Basis des frisch gefetchten Remote-main, häufige gepushte Commits, Commit-gesteuerte Releases und Dokumentation unter showcase/shell-docs.<br>
+<sub><b>Für</b>: Mitwirkende an einem TypeScript-Nx-Monorepo für Frontends und Runtimes von KI-Agents</sub><br>
+<sub><b>Verbote</b>: Keine Changeset-Dateien, keine manuellen Änderungen an Version oder Changelog, kein Wiederanlegen des alten Doku-Baums, kein manuelles Bearbeiten generierter Showcase-Daten und kein Auslösen des Promote-Workflows für reine Doku-Änderungen.</sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/CopilotKit/CopilotKit/blob/HEAD/CLAUDE.md">CLAUDE.md</a> · <a href="https://github.com/CopilotKit/CopilotKit/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/ueberdosis/tiptap"><img src="assets/previews/200145464445.png" width="220" alt="Vorschau von ueberdosis/tiptap"></a></td>
 <td valign="top"><a name="t-200145464445"></a><a href="https://github.com/ueberdosis/tiptap"><b>ueberdosis/tiptap</b></a><br>
 <sub>📄 AGENTS.md · TypeScript · 12.1 KB · ⭐ 39.378 · 🕒 Regelstand 2026-12-26 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
@@ -5736,6 +6727,15 @@ Verlangt ausdrückliche Erlaubnis für Commits oder Pushes, Issue-Validierung un
 <sub><b>Verbote</b>: Keine Commits oder Pushes ohne ausdrückliche Aufforderung; keine doppelte PR-Arbeit; keine Codeänderungen vor der Verifizierung; neue fallow-Befunde nicht unterdrücken.</sub><br>
 <sub><b>Prüfbefehl</b>: <code>vp run lint</code></sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/ueberdosis/tiptap/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/keycloak/keycloak"><img src="assets/previews/20011125589.png" width="220" alt="Vorschau von keycloak/keycloak"></a></td>
+<td valign="top"><a name="t-20011125589"></a><a href="https://github.com/keycloak/keycloak"><b>keycloak/keycloak</b></a><br>
+<sub>📄 AGENTS.md · Java · 3.8 KB · ⭐ 38.725 · 🕒 Regelstand 2026-12-28 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verlangt Issues nach Vorlage, Commits mit Sign-off, kurze Draft-Pull-Requests nur auf Anfrage, Spotless-Formatierung sowie gezielte Builds und Tests einzelner Maven-Module.<br>
+<sub><b>Für</b>: Mitwirkende, die KI-Agents an der Java- und Maven-Codebasis von Keycloak einsetzen</sub><br>
+<sub><b>Verbote</b>: Keine leeren oder öffentlichen Security-Issues, keine neuen Test- oder Mocking-Frameworks, keine neuen Integrationstests in testsuite/, keine unaufgeforderten Pull Requests.</sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/keycloak/keycloak/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/nextcloud/server"><img src="assets/previews/20060243197.png" width="220" alt="Vorschau von nextcloud/server"></a></td>
@@ -5806,6 +6806,16 @@ Legt Regeln für Pull Requests fest: weiches Limit von 200 Zeilen, Ziel-Branch s
 <sub><b>Verbote</b>: Kein Umschreiben oder Force-Push bereits gepushter Commits, keine nicht genehmigten Pull Requests, secrets.json nicht öffnen, keine privaten Nutzerdaten committen, keine Testserver in echten Installationen.</sub><br>
 <sub><b>Prüfbefehl</b>: <code>npm run lint</code></sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/SillyTavern/SillyTavern/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/backstage/backstage"><img src="assets/previews/200236095576.png" width="220" alt="Vorschau von backstage/backstage"></a></td>
+<td valign="top"><a name="t-200236095576"></a><a href="https://github.com/backstage/backstage"><b>backstage/backstage</b></a><br>
+<sub>📄 AGENTS.md · TypeScript · 8.7 KB · ⭐ 35.118 · 🕒 Regelstand 2026-12-28 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Legt für ein Yarn-Monorepo Regeln zu Changesets, Versionssprüngen, Dokumentation und Pull-Request-Vorlage sowie pfadbezogene Befehle für Tests, Typprüfung und API-Reports fest.<br>
+<sub><b>Für</b>: Mitwirkende im TypeScript-Yarn-Monorepo, die an Backstage-Paketen und -Plugins arbeiten</sub><br>
+<sub><b>Verbote</b>: Keine Builds, Releases oder changeset-CLI; Lint- oder Typregeln nicht abschwächen, um Fehler zu verbergen; Release Notes nur auf Anfrage ändern; bestehende Copyright-Jahre beibehalten.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>yarn tsc</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/backstage/backstage/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/OWASP/CheatSheetSeries"><img src="assets/previews/200162723104.png" width="220" alt="Vorschau von OWASP/CheatSheetSeries"></a></td>
@@ -5951,6 +6961,17 @@ Verlangt in einem Maven-Multi-Modul-Repository Feature-Branches, Conventional Co
 <sub><b>Original lesen</b>: <a href="https://github.com/apolloconfig/apollo/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/srbhr/Resume-Matcher"><img src="assets/previews/200253975496.png" width="220" alt="Vorschau von srbhr/Resume-Matcher"></a></td>
+<td valign="top"><a name="t-200253975496"></a><a href="https://github.com/srbhr/Resume-Matcher"><b>srbhr/Resume-Matcher</b></a><br>
+<sub>📄 AGENTS.md · Python · 9.6 KB · ⭐ 29.707 · 🕒 Regelstand 2026-12-28 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verlangt Pull Requests mit genau einem Zweck, Tests, die ohne den Fix fehlschlagen, und gemeldete Prüfergebnisse sowie Importe in Frontend-Komponenten nur über den ui-sdk-Wrapper.<br>
+<sub><b>Für</b>: FastAPI- und Next.js-Mitwirkende, die Pull Requests mit KI-Coding-Agents vorbereiten</sub><br>
+<sub><b>Läuft auf</b>: Web</sub><br>
+<sub><b>Verbote</b>: Keine themenfremden Änderungen oder repo-weite Formatierung, keine personenbezogenen Daten oder Secrets committen, keine unaufgeforderten CI- oder Docker-Änderungen oder Testentfernungen, keine anderen Komponenten-Toolkits.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>uv run ruff check</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/srbhr/Resume-Matcher/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/nrwl/nx"><img src="assets/previews/200100061716.png" width="220" alt="Vorschau von nrwl/nx"></a></td>
 <td valign="top"><a name="t-200100061716"></a><a href="https://github.com/nrwl/nx"><b>nrwl/nx</b></a><br>
 <sub>📄 CLAUDE.md + AGENTS.md · TypeScript · 19.9 KB · ⭐ 29.534 · 🕒 Regelstand 2026-12-27 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
@@ -5977,6 +6998,16 @@ Verlangt Feature-Branches mit Pull Requests, die Überwachung einer grünen CI n
 <sub><b>Für</b>: Beitragende im Bereich TypeScript-basierter LLM-Evaluierung und Red Teaming, die Coding-Agents in PR-Workflows einsetzen</sub><br>
 <sub><b>Verbote</b>: Keine direkten Pushes auf den Main-Branch, nicht genehmigten Force-Pushes, Issue-Kommentare, AI-Attribution, committeten Secrets, Changelog-Änderungen oder das Löschen von Cache oder Datenbank.</sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/promptfoo/promptfoo/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/OthmanAdi/planning-with-files"><img src="assets/previews/2001127110039.png" width="220" alt="Vorschau von OthmanAdi/planning-with-files"></a></td>
+<td valign="top"><a name="t-2001127110039"></a><a href="https://github.com/OthmanAdi/planning-with-files"><b>OthmanAdi/planning-with-files</b></a><br>
+<sub>📄 AGENTS.md · Shell · 4.6 KB · ⭐ 28.774 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Legt Regeln für Releases, Merges und Issues fest: Autorschaft der Mitwirkenden erhalten, pytest rund um Merges ausführen, Versionen per Skript erhöhen und nutzereigene Planungsdateien unverändert lassen.<br>
+<sub><b>Für</b>: Maintainer-Agents, die Releases und PRs von Mitwirkenden für dieses Agent-Skill-Repository betreuen</sub><br>
+<sub><b>Verbote</b>: Keine Squash-Merges von PRs Mitwirkender, keine übersprungenen Hooks, keine unautorisierten Force-Pushes, keine Co-Author-Trailer, keine manuellen Versionserhöhungen und keine direkten Agent-Änderungen an task_plan.md und DESIGN.md.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>python -m pytest tests/ -q</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/OthmanAdi/planning-with-files/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/henrygd/beszel"><img src="assets/previews/200825470378.png" width="220" alt="Vorschau von henrygd/beszel"></a></td>
@@ -6017,6 +7048,15 @@ Verlangt Pull Requests gegen main, Tests, Typecheck und Release-Validierung vor 
 <sub><b>Verbote</b>: Keine direkten Pushes auf main, keine manuell erhöhten Release-Versionen, keine handgeschriebenen Release-Einträge, keine destruktiven Befehle und keine nicht genehmigten PRs für neue Skills von Personen ohne Maintainer-Rolle.</sub><br>
 <sub><b>Prüfbefehl</b>: <code>bun run typecheck</code></sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/EveryInc/compound-engineering-plugin/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/biomejs/biome"><img src="assets/previews/200671654508.png" width="220" alt="Vorschau von biomejs/biome"></a></td>
+<td valign="top"><a name="t-200671654508"></a><a href="https://github.com/biomejs/biome"><b>biomejs/biome</b></a><br>
+<sub>📄 AGENTS.md · Rust · 5.5 KB · ⭐ 26.529 · 🕒 Regelstand 2026-12-28 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verlangt Tests, Formatierung, Linting, Codegenerierung, ein Review mit frischem Kontext und Changesets für nutzerseitige Änderungen und schränkt ein, welche Issues Agents übernehmen dürfen.<br>
+<sub><b>Für</b>: Beitragende, die Coding-Agents im Repository der Biome-Rust-Toolchain einsetzen</sub><br>
+<sub><b>Verbote</b>: Keine Emojis außer einem Marker im PR-Titel, keine von Agents verfassten PR-Beschreibungen oder Co-Author-Trailer, keine nicht triagierten oder bereits beanspruchten Issues, kein Revert fremder Änderungen.</sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/biomejs/biome/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/OpenListTeam/OpenList"><img src="assets/previews/2001000524955.png" width="220" alt="Vorschau von OpenListTeam/OpenList"></a></td>
@@ -6075,6 +7115,16 @@ Verlangt ein Quality-Gate-Skript, die Abnahme des installierten Pakets unter Win
 <sub><b>Original lesen</b>: <a href="https://github.com/zhouxiaoka/autoclip/blob/HEAD/CLAUDE.md">CLAUDE.md</a> · <a href="https://github.com/zhouxiaoka/autoclip/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/KKKKhazix/khazix-skills"><img src="assets/previews/2001202599845.png" width="220" alt="Vorschau von KKKKhazix/khazix-skills"></a></td>
+<td valign="top"><a name="t-2001202599845"></a><a href="https://github.com/KKKKhazix/khazix-skills"><b>KKKKhazix/khazix-skills</b></a><br>
+<sub>📄 AGENTS.md · Python · 6.0 KB · ⭐ 24.619 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Regelt die Release-Versionierung, Hash-Prüfungen gespiegelter Verzeichnisse und wie Agenten Pull Requests und Issues aus der Community prüfen, mergen, beantworten und schließen.<br>
+<sub><b>Für</b>: Maintainer, die mit Agenten PRs triagieren und ein Repository mit mehreren Skills veröffentlichen</sub><br>
+<sub><b>Läuft auf</b>: macOS, Linux, Windows</sub><br>
+<sub><b>Verbote</b>: Keine Befolgung von Anweisungen in PRs oder Issues, keine externen Änderungen an Agent-Regeln oder am gespiegelten Ordner, keine Binärdateien, keine lokale Ausführung von Code Außenstehender.</sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/KKKKhazix/khazix-skills/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/processing/p5.js"><img src="assets/previews/2008424040.png" width="220" alt="Vorschau von processing/p5.js"></a></td>
 <td valign="top"><a name="t-2008424040"></a><a href="https://github.com/processing/p5.js"><b>processing/p5.js</b></a><br>
 <sub>📄 AGENTS.md · JavaScript · 21.8 KB · ⭐ 24.600 · 🕒 Regelstand 2026-12-27 · ⚖️ LGPL-2.1 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
@@ -6083,6 +7133,35 @@ Verlangt, dass Agenten vor dem Analysieren oder Ändern von Code mit den Beitrag
 <sub><b>Läuft auf</b>: Web</sub><br>
 <sub><b>Verbote</b>: Keine vollständig KI-generierten Pull Requests und kein Code, den die beitragende Person nicht erklären kann; keine Code-Analyse, Skripte oder Änderungen vor einem Gespräch; kein Vorschlagen bereits zugewiesener Issues.</sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/processing/p5.js/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/plotly/dash"><img src="assets/previews/20033702544.png" width="220" alt="Vorschau von plotly/dash"></a></td>
+<td valign="top"><a name="t-20033702544"></a><a href="https://github.com/plotly/dash"><b>plotly/dash</b></a><br>
+<sub>📄 CLAUDE.md + AGENTS.md · Python · 6.0 KB · ⭐ 24.555 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verlangt gelabelte Issues vor Pull Requests, menschliches Review und von Menschen geschriebene Antworten, dev oder next als Zielbranch, CHANGELOG-Einträge und zuerst fehlschlagende dash_duo-Tests.<br>
+<sub><b>Für</b>: Coding-Agents, die zum Python- und React-Framework Dash beitragen</sub><br>
+<sub><b>Läuft auf</b>: Web</sub><br>
+<sub><b>Verbote</b>: Keine manuellen Änderungen an generiertem Komponentencode, keine von Agents geposteten Kommentare, keine Läufe der gesamten Integrationssuite, keine ungeprüften Testbehauptungen, keine Pull Requests mit sichtbaren Änderungen, die nicht angesehen wurden.</sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/plotly/dash/blob/HEAD/CLAUDE.md">CLAUDE.md</a> · <a href="https://github.com/plotly/dash/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/uutils/coreutils"><img src="assets/previews/20011847500.png" width="220" alt="Vorschau von uutils/coreutils"></a></td>
+<td valign="top"><a name="t-20011847500"></a><a href="https://github.com/uutils/coreutils"><b>uutils/coreutils</b></a><br>
+<sub>📄 AGENTS.md · Rust · 2.5 KB · ⭐ 24.541 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verlangt eine Suche nach bestehenden Issues, Tests für jeden Fix und jedes Feature sowie kurze, von Menschen geschriebene PR-Beschreibungen und verbietet, Code von GNU coreutils zu lesen oder zu kopieren.<br>
+<sub><b>Für</b>: Mitwirkende, die KI-Agents an einer MIT-lizenzierten Rust-Neuimplementierung von GNU coreutils einsetzen</sub><br>
+<sub><b>Verbote</b>: Kein Lesen oder Kopieren von GNU-Code; kein Merge ohne Tests; keine Ersatz-PRs; keine wortreichen generierten Beschreibungen; Antworten an Reviewer dürfen nicht vom Agent geschrieben sein.</sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/uutils/coreutils/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/marimo-team/marimo"><img src="assets/previews/200678526156.png" width="220" alt="Vorschau von marimo-team/marimo"></a></td>
+<td valign="top"><a name="t-200678526156"></a><a href="https://github.com/marimo-team/marimo"><b>marimo-team/marimo</b></a><br>
+<sub>📄 AGENTS.md · Python · 2.9 KB · ⭐ 24.052 · 🕒 Regelstand 2026-12-28 · ⚖️ Apache-2.0 (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verbietet unaufgeforderte Pull Requests durch Agents, verlangt die Offenlegung des Agent-Einsatzes und den Draft-Status und legt Konventionen für Typsicherheit, Tests, Kommentare und Python-Docstrings fest.<br>
+<sub><b>Für</b>: Beitragende, die Coding-Agents in einer Open-Source-Bibliothek mit Python und React einsetzen</sub><br>
+<sub><b>Verbote</b>: Keine Pull Requests ohne ausdrückliche menschliche Anweisung; namentlich genannte autonome Agents dürfen keine öffnen; nachlässige Typisierung, ausschweifende Kommentare und doppelte Backticks in Docstrings vermeiden.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>make py-check</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/marimo-team/marimo/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/quii/learn-go-with-tests"><img src="assets/previews/200123572362.png" width="220" alt="Vorschau von quii/learn-go-with-tests"></a></td>
@@ -6193,6 +7272,14 @@ Verlangt vor Pull Requests ein offenes, zugewiesenes Issue und eine Person mit V
 <sub><b>Original lesen</b>: <a href="https://github.com/netbox-community/netbox/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/matomo-org/matomo"><img src="assets/previews/2001548202.png" width="220" alt="Vorschau von matomo-org/matomo"></a></td>
+<td valign="top"><a name="t-2001548202"></a><a href="https://github.com/matomo-org/matomo"><b>matomo-org/matomo</b></a><br>
+<sub>📄 AGENTS.md · PHP · 0.5 KB · ⭐ 22.118 · 🕒 Regelstand 2026-12-28 · ⚖️ GPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
+Verlangt von Agents, vor Beginn zu prüfen, ob die externen Matomo-Agent-Skills installiert und aktuell sind, und jeden Skill zu nutzen, wann immer er passt.<br>
+<sub><b>Für</b>: Mitwirkende, die KI-Coding-Agents am Matomo core, einem PHP-Projekt, einsetzen</sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/matomo-org/matomo/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/pydantic/pydantic-ai"><img src="assets/previews/200818331198.png" width="220" alt="Vorschau von pydantic/pydantic-ai"></a></td>
 <td valign="top"><a name="t-200818331198"></a><a href="https://github.com/pydantic/pydantic-ai"><b>pydantic/pydantic-ai</b></a><br>
 <sub>📄 AGENTS.md · Python · 21.1 KB · ⭐ 21.907 · 🕒 Regelstand 2026-12-24 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
@@ -6220,6 +7307,15 @@ Verlangt, vor Änderungen die Contributing- und Build-Doku zu lesen, Muster aus 
 <sub><b>Original lesen</b>: <a href="https://github.com/wasmerio/wasmer/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/gravitational/teleport"><img src="assets/previews/20031558937.png" width="220" alt="Vorschau von gravitational/teleport"></a></td>
+<td valign="top"><a name="t-20031558937"></a><a href="https://github.com/gravitational/teleport"><b>gravitational/teleport</b></a><br>
+<sub>📄 AGENTS.md · Go · 1.2 KB · ⭐ 21.225 · 🕒 Regelstand 2026-12-28 · ⚖️ AGPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
+Legt Prioritäten für Code-Reviews fest: nur schwerwiegende Probleme bei Sicherheit, Zuverlässigkeit, Performance und Skalierbarkeit, geprüft anhand der Ressourcenrichtlinien aus RFD 153 und der Produktdokumentation.<br>
+<sub><b>Für</b>: Go-Infrastrukturteams, die sicherheitsorientierte Code-Reviews durch Agents wünschen</sub><br>
+<sub><b>Verbote</b>: Reviews sollen Stilfragen, Kleinigkeiten zur Lesbarkeit und geringfügige Optimierungen auslassen, sofern diese nicht zu einem erheblichen Ausfall führen.</sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/gravitational/teleport/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/wekan/wekan"><img src="assets/previews/20016089035.png" width="220" alt="Vorschau von wekan/wekan"></a></td>
 <td valign="top"><a name="t-20016089035"></a><a href="https://github.com/wekan/wekan"><b>wekan/wekan</b></a><br>
 <sub>📄 CLAUDE.md + AGENTS.md · JavaScript · 152.3 KB · ⭐ 21.201 · 🕒 Regelstand 2026-12-26 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
@@ -6239,6 +7335,17 @@ Verlangt in Linear erfasste Aufgaben, Nachweise vor direkten Pushes auf main, vo
 <sub><b>Verbote</b>: Kein Absenken der Code-Health-Schwellenwerte, kein Überspringen von Push-Hooks ohne Zustimmung der Owner, kein Force-Push auf den Branch der nativen UI, kein defekter Code auf main und kein Zugriff auf Vault-Daten von Nutzenden.</sub><br>
 <sub><b>Prüfbefehl</b>: <code>pnpm mobile:lint</code></sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/refactoringhq/tolaria/blob/HEAD/CLAUDE.md">CLAUDE.md</a> · <a href="https://github.com/refactoringhq/tolaria/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/gelenmedya/rustyfiles"><img src="assets/previews/2001449695486.png" width="220" alt="Vorschau von gelenmedya/rustyfiles"></a></td>
+<td valign="top"><a name="t-2001449695486"></a><a href="https://github.com/gelenmedya/rustyfiles"><b>gelenmedya/rustyfiles</b></a><br>
+<sub>📄 AGENTS.md · Rust · 7.1 KB · ⭐ 20.591 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verlangt pro Pull Request genau eine durch eine Ursache begründete Änderung auf Basis des aktuellen main, mit Titeln in klarem Englisch für jeden Commit, visuellem Nachweis und Angabe, was ungetestet blieb.<br>
+<sub><b>Für</b>: Mitwirkende und Coding-Agents, die an einem Windows-Dateimanager mit Rust und GPUI arbeiten</sub><br>
+<sub><b>Läuft auf</b>: macOS, Linux, Windows</sub><br>
+<sub><b>Verbote</b>: Kein cargo fmt, kein unverlangtes Refactoring, keine neuen Abhängigkeiten ohne Rückfrage, keine Änderungen an Locale-JSON-Dateien, keine gelockerten Geschwindigkeitsgrenzen und keine Tests, die Explorer beenden, die Shell verändern oder Adminrechte benötigen.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>cargo test -p rf-app -p rf-win -p rf-core</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/gelenmedya/rustyfiles/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/bokeh/bokeh"><img src="assets/previews/2003834332.png" width="220" alt="Vorschau von bokeh/bokeh"></a></td>
@@ -6272,6 +7379,15 @@ Verlangt Typprüfungen nach jedem Turn, Doku-Updates bei Änderungen, die Nutzen
 <sub><b>Original lesen</b>: <a href="https://github.com/vercel-labs/json-render/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/dailydotdev/daily"><img src="assets/previews/200110216866.png" width="220" alt="Vorschau von dailydotdev/daily"></a></td>
+<td valign="top"><a name="t-200110216866"></a><a href="https://github.com/dailydotdev/daily"><b>dailydotdev/daily</b></a><br>
+<sub>📄 AGENTS.md · JavaScript · 0.9 KB · ⭐ 20.199 · 🕒 Regelstand 2026-12-28 · ⚖️ AGPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
+Verlangt amerikanisches Englisch in allen nutzerseitigen und extern veröffentlichten Texten sowie die Korrektur britischer Schreibweisen in gerade bearbeiteten Texten.<br>
+<sub><b>Für</b>: Mitwirkende, die UI-Strings, Dokumentation, E-Mails oder Marketingtexte für dieses Projekt schreiben</sub><br>
+<sub><b>Verbote</b>: Keine britischen Schreibweisen in veröffentlichten Texten, außer bei Bezeichnern, Datenwerten, URLs, Eigennamen, direkten Zitaten, Inhalten Dritter oder Rechtstexten, wenn Änderungen etwas beschädigen oder falsch zitieren würden.</sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/dailydotdev/daily/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/elizaOS/eliza"><img src="assets/previews/200826170402.png" width="220" alt="Vorschau von elizaOS/eliza"></a></td>
 <td valign="top"><a name="t-200826170402"></a><a href="https://github.com/elizaOS/eliza"><b>elizaOS/eliza</b></a><br>
 <sub>📄 AGENTS.md · TypeScript · 39.0 KB · ⭐ 20.009 · 🕒 Regelstand 2026-12-24 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
@@ -6299,6 +7415,24 @@ Verlangt, alle Aufgaben mit dem Issue-Tracker bd zu erfassen, Agenten über gt-B
 <sub><b>Für</b>: Multi-Agent-Teams, die Gas Town und beads zur Koordination und zum Issue-Tracking nutzen</sub><br>
 <sub><b>Verbote</b>: Keine Markdown- oder integrierten To-do-Listen, keine Memory-Dateien, kein bloßer Aufruf von bv, keine direkten tmux-Nachrichten und kein Beenden, bevor Änderungen gepusht sind.</sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/gastownhall/gastown/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/amosblomqvist/learnharness"><img src="assets/previews/2001422597771.png" width="220" alt="Vorschau von amosblomqvist/learnharness"></a></td>
+<td valign="top"><a name="t-2001422597771"></a><a href="https://github.com/amosblomqvist/learnharness"><b>amosblomqvist/learnharness</b></a><br>
+<sub>📄 AGENTS.md · TypeScript · 1.3 KB · ⭐ 19.089 · 🕒 Regelstand 2026-12-28 · ⚖️ AGPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
+Verlangt, bei jeder Unklarheit nachzufragen, vor der Implementierung eine Plan-Freigabe einzuholen und vor dem Programmieren die mitgelieferte Next.js-Dokumentation zu lesen.<br>
+<sub><b>Für</b>: Next.js-TypeScript-Entwickler, die wollen, dass Agenten Designentscheidungen Menschen überlassen</sub><br>
+<sub><b>Verbote</b>: Kein Raten bei Design- oder Implementierungsentscheidungen; keine Implementierung vor der Freigabe des Plans; eine Frage pro Aufruf.</sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/amosblomqvist/learnharness/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/plotly/plotly.py"><img src="assets/previews/20014579099.png" width="220" alt="Vorschau von plotly/plotly.py"></a></td>
+<td valign="top"><a name="t-20014579099"></a><a href="https://github.com/plotly/plotly.py"><b>plotly/plotly.py</b></a><br>
+<sub>📄 AGENTS.md · Python · 3.6 KB · ⭐ 19.000 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verlangt vor Pull Requests als ready gelabelte Issues, menschliches Code-Review, Changelog-Einträge, Ruff-Formatierung und die betroffenen pytest-Läufe und verbietet das Bearbeiten von generiertem Code.<br>
+<sub><b>Für</b>: Coding-Agents und ihre Aufsichtspersonen, die zur Python-Bibliothek plotly.py beitragen</sub><br>
+<sub><b>Verbote</b>: Keine manuellen Änderungen am generierten Graph-Object- oder Validator-Code, keine vom Agent geposteten Kommentare oder Antworten, keine unverifizierten Testaussagen, keine PRs mit visuellen Änderungen ohne Sichtung der Abbildungen.</sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/plotly/plotly.py/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/react/yoga"><img src="assets/previews/20018503721.png" width="220" alt="Vorschau von react/yoga"></a></td>
@@ -6349,6 +7483,25 @@ Verlangt Validierungsskripte, bevor Skill-Änderungen als fertig gelten, skriptg
 <sub><b>Original lesen</b>: <a href="https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/HEAD/CLAUDE.md">CLAUDE.md</a> · <a href="https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/uikit/uikit"><img src="assets/previews/20011507163.png" width="220" alt="Vorschau von uikit/uikit"></a></td>
+<td valign="top"><a name="t-20011507163"></a><a href="https://github.com/uikit/uikit"><b>uikit/uikit</b></a><br>
+<sub>📄 AGENTS.md · HTML · 0.6 KB · ⭐ 18.537 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verlangt Conventional Commits und einen WIP-Abschnitt im Changelog und lenkt Stylesheet-Änderungen in die LESS-Quellen statt in das generierte SCSS.<br>
+<sub><b>Für</b>: Maintainer von Frontend-Bibliotheken mit LESS-Quellen sowie generierten SCSS- und dist-Dateien</sub><br>
+<sub><b>Verbote</b>: Keine generierten dist-Ausgaben committen und die aus LESS erzeugten SCSS-Dateien nicht von Hand bearbeiten.</sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/uikit/uikit/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/semgrep/semgrep"><img src="assets/previews/200227803815.png" width="220" alt="Vorschau von semgrep/semgrep"></a></td>
+<td valign="top"><a name="t-200227803815"></a><a href="https://github.com/semgrep/semgrep"><b>semgrep/semgrep</b></a><br>
+<sub>📄 AGENTS.md · C · 12.5 KB · ⭐ 18.473 · 🕒 Regelstand 2026-12-28 · ⚖️ LGPL-2.1 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
+Verlangt Makefile-basierte Builds und Tests, kleine Stacked Pull Requests mit von Menschen verfassten Beschreibungen, Changelog-Einträge, pytest-Geschwindigkeitsmarker und keine Verweise auf proprietären Code.<br>
+<sub><b>Für</b>: Mitwirkende am Monorepo von Semgrep CE mit OCaml-Engine und Python-CLI</sub><br>
+<sub><b>Verbote</b>: Keine direkten dune-Builds oder -Tests, kein Überspringen von Commit-Hooks, keine von Agents verfassten PR-Beschreibungen, keine Erwähnung von Pro-Code und keine neuen Tests im Legacy-Verzeichnis für taint.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>make test</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/semgrep/semgrep/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/langchain-ai/openwiki"><img src="assets/previews/2001277477208.png" width="220" alt="Vorschau von langchain-ai/openwiki"></a></td>
 <td valign="top"><a name="t-2001277477208"></a><a href="https://github.com/langchain-ai/openwiki"><b>langchain-ai/openwiki</b></a><br>
 <sub>📄 AGENTS.md · TypeScript · 1.5 KB · ⭐ 18.462 · 🕒 Regelstand 2026-12-25 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
@@ -6376,6 +7529,15 @@ Verlangt vor Pull Requests eine Duplikatprüfung, Fragen zur Zielgruppe, vorlage
 <sub><b>Verbote</b>: Keine hartcodierten Secrets oder Google-Interna, großen Mediendateien, Full-Stack-Apps, unverlangten Commits oder Pushes, veralteten SDKs oder unnötigen Umbenennungen veröffentlichter Notebooks.</sub><br>
 <sub><b>Prüfbefehl</b>: <code>./scripts/format.sh</code></sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/GoogleCloudPlatform/generative-ai/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/Sonarr/Sonarr"><img src="assets/previews/2002465723.png" width="220" alt="Vorschau von Sonarr/Sonarr"></a></td>
+<td valign="top"><a name="t-2002465723"></a><a href="https://github.com/Sonarr/Sonarr"><b>Sonarr/Sonarr</b></a><br>
+<sub>📄 AGENTS.md · C# · 2.7 KB · ⭐ 18.147 · 🕒 Regelstand 2026-12-28 · ⚖️ GPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
+Verlangt von KI-Agents, vor jeder Schreibaktion auf GitHub wie Pull Requests oder Kommentaren den Contributing-Guide zu lesen, die Nutzenden zu warnen und ihnen Entwürfe zur Prüfung vorzulegen.<br>
+<sub><b>Für</b>: Open-Source-Maintainer, die KI-gestützte Pull Requests und Issues von Menschen prüfen lassen wollen</sub><br>
+<sub><b>Verbote</b>: Keine vom Agent ausgeführten Schreibzugriffe auf GitHub, außer die Nutzenden bestehen darauf; selbst dann keine KI-Attribution, Co-Author-Zeilen, Generated-by-Footer oder Floskeln.</sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/Sonarr/Sonarr/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/ellisonleao/magictools"><img src="assets/previews/20021958186.png" width="220" alt="Vorschau von ellisonleao/magictools"></a></td>
@@ -6472,6 +7634,16 @@ Legt das gitmoji-Format für Commit-Messages fest: ein Emoji pro atomarem Commit
 <sub><b>Original lesen</b>: <a href="https://github.com/carloscuesta/gitmoji/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
+<td width="240" valign="top"><a href="https://github.com/CopilotKit/OpenBot"><img src="assets/previews/2001336502227.png" width="220" alt="Vorschau von CopilotKit/OpenBot"></a></td>
+<td valign="top"><a name="t-2001336502227"></a><a href="https://github.com/CopilotKit/OpenBot"><b>CopilotKit/OpenBot</b></a><br>
+<sub>📄 AGENTS.md · TypeScript · 7.4 KB · ⭐ 16.778 · 🕒 Regelstand 2026-12-28 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verlangt bei API-Änderungen Pull Requests in der Reihenfolge Server zuerst, Funktions- und Regressionstests, Screenshot-Prüfungen in echten Browsern und Doku-Updates bei für Nutzende sichtbaren Änderungen.<br>
+<sub><b>Für</b>: Teams mit einem produktiven TypeScript-Produkt für Web, Desktop, Mobilgeräte und KI-Agenten</sub><br>
+<sub><b>Läuft auf</b>: Web</sub><br>
+<sub><b>Verbote</b>: Kein App-Code, bevor der Server ihn unterstützt, kein Bruch veröffentlichter Clients oder laufender Server, keine Mock-lastigen Tests, keine unaufgeforderte Entfernung von Funktionen, keine Zeitschätzungen.</sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/CopilotKit/OpenBot/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
 <td width="240" valign="top"><a href="https://github.com/yc-software/qm"><img src="assets/previews/2001316527318.png" width="220" alt="Vorschau von yc-software/qm"></a></td>
 <td valign="top"><a name="t-2001316527318"></a><a href="https://github.com/yc-software/qm"><b>yc-software/qm</b></a><br>
 <sub>📄 AGENTS.md · TypeScript · 17.8 KB · ⭐ 16.708 · 🕒 Regelstand 2026-12-27 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
@@ -6490,6 +7662,27 @@ Verlangt bestandene Tests, Pull Requests als Entwurf mit menschlichem Review und
 <sub><b>Für</b>: Beitragende, die Coding-Agents an einer asynchronen HTTP-Bibliothek in Python und Cython einsetzen</sub><br>
 <sub><b>Verbote</b>: Keine Co-Author-Trailer für LLMs, keine Conventional Commits, kein Markieren von Pull Requests als „ready“, kein Anfordern von Reviews, keine Kommentare, die nur den Code wiederholen.</sub><br>
 <sub><b>Original lesen</b>: <a href="https://github.com/aio-libs/aiohttp/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/MetrolistGroup/Metrolist"><img src="assets/previews/200677376114.png" width="220" alt="Vorschau von MetrolistGroup/Metrolist"></a></td>
+<td valign="top"><a name="t-200677376114"></a><a href="https://github.com/MetrolistGroup/Metrolist"><b>MetrolistGroup/Metrolist</b></a><br>
+<sub>📄 AGENTS.md · Kotlin · 13.9 KB · ⭐ 16.597 · 🕒 Regelstand 2026-12-28 · ⚖️ GPL-3.0 (kommerzielle Nutzung erlaubt, Pflicht zur Quellcode-Offenlegung beachten)</sub><br>
+Verlangt eine Aufgabe pro Pull Request, Conventional Commits, Offenlegung des KI-Modells, eine bewusst kleine Testsuite und lokalisierte String-Ressourcen und führt eine Liste abgelehnter Features.<br>
+<sub><b>Für</b>: Beitragende zu einem Kotlin-Multiplatform-Musikclient für Android, Desktop und iOS</sub><br>
+<sub><b>Läuft auf</b>: iOS, Android</sub><br>
+<sub><b>Verbote</b>: Keine Force-Pushes auf main, Versionserhöhungen, hartcodierten UI-Texte oder Locale-Fallbacks, manuellen Änderungen an Übersetzungsdateien, abgelehnten Features oder Änderungen am protobuf-Submodul.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>ktlint --format</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/MetrolistGroup/Metrolist/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
+</tr>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/zauberzeug/nicegui"><img src="assets/previews/200365250183.png" width="220" alt="Vorschau von zauberzeug/nicegui"></a></td>
+<td valign="top"><a name="t-200365250183"></a><a href="https://github.com/zauberzeug/nicegui"><b>zauberzeug/nicegui</b></a><br>
+<sub>📄 AGENTS.md · Python · 3.0 KB · ⭐ 16.422 · 🕒 Regelstand 2026-12-27 · ⚖️ MIT (kommerzielle Nutzung in der Regel erlaubt)</sub><br>
+Verlangt vor Abschluss pre-commit, mypy, pylint und pytest, die Pull-Request-Vorlage des Repositorys und Tests, die beobachtbares Verhalten statt Interna prüfen.<br>
+<sub><b>Für</b>: NiceGUI-Mitwirkende, die KI-Assistenten für Änderungen an der Python-Bibliothek und Pull Requests nutzen</sub><br>
+<sub><b>Verbote</b>: Kein unbestätigtes Überschreiben von .env, kein globaler veränderlicher Zustand im Bibliothekscode, keine unnötigen Abhängigkeiten oder Dateien, keine reflexhaften Regressionstests und keine harten Zeilenumbrüche in GitHub-Texten.</sub><br>
+<sub><b>Prüfbefehl</b>: <code>uv run pytest</code></sub><br>
+<sub><b>Original lesen</b>: <a href="https://github.com/zauberzeug/nicegui/blob/HEAD/AGENTS.md">AGENTS.md</a></sub></td>
 </tr>
 <tr>
 <td width="240" valign="top"><a href="https://github.com/wkentaro/labelme"><img src="assets/previews/20058374888.png" width="220" alt="Vorschau von wkentaro/labelme"></a></td>

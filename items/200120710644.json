@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Maintainers of multilingual, multi-edition Hugo book sites with offline Python tools",
+ "hardware": "AGENTS.md · Python · 3.3 KB",
+ "id": "200120710644",
+ "install": "make check PUBLIC=/absolute/tmp/dir",
+ "language": "Python",
+ "license": "CC-BY-4.0",
+ "license_kind": "permissive",
+ "limits": "No panic-on-warning builds; no large or generated files in Git; no force-adding ignored files; no history rewrites or file deletion under this rule.",
+ "name": "Vonng/ddia",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 3385,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 24092,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/Vonng/ddia",
+ "users": 1,
+ "what": "Sets a Hugo and OINK build baseline, multilingual content mount boundaries, legacy redirect preservation, a publish check, and rules keeping large files out of Git."
+}

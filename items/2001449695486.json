@@ -1,0 +1,28 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors and coding agents working on a Rust GPUI Windows file manager.",
+ "hardware": "AGENTS.md · Rust · 7.1 KB",
+ "id": "2001449695486",
+ "install": "cargo test -p rf-app -p rf-win -p rf-core",
+ "language": "Rust",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No cargo fmt, unrequested refactoring, new dependencies without asking, locale JSON edits, loosened speed limits, or tests that end Explorer, change the shell or need admin rights.",
+ "name": "gelenmedya/rustyfiles",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-28",
+ "rule_bytes": 7277,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 20591,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/gelenmedya/rustyfiles",
+ "users": 1,
+ "what": "Requires one cause-backed change per pull request, based on current main, with per-commit plain-English titles, visual proof and a statement of what went untested."
+}

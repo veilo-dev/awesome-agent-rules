@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Go application teams wanting detailed conventions for package layout, mocks and tests",
+ "hardware": "AGENTS.md · Go · 22.7 KB",
+ "id": "200120530079",
+ "install": "go build ./...",
+ "language": "Go",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No unapproved breaking changes to flags, environment variables or pkg APIs; no time.Sleep, http.DefaultClient, gomock.Any or AnyTimes; avoid most global variables.",
+ "name": "passteque/gluetun",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 23220,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 16516,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/passteque/gluetun",
+ "users": 1,
+ "what": "Maps Go package layout across cmd, internal and pkg, sets strict coding, mocking and testing conventions, and requires build, lint and test checks."
+}

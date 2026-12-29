@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Go contributors to Loki, especially those changing config options or opening pull requests.",
+ "hardware": "AGENTS.md · Go · 3.0 KB",
+ "id": "200129717717",
+ "install": "go test -v ./pkg/...",
+ "language": "Go",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "Run full make test targets only on request; do not alter shared config types to mark dataobj options experimental.",
+ "name": "grafana/loki",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 3117,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 29677,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/grafana/loki",
+ "users": 1,
+ "what": "Sets Go test commands, package tests before commits, testify require preference, experimental tagging for dataobj config options, and conventional commit format."
+}

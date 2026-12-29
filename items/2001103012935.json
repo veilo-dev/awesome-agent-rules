@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "TypeScript gateway and plugin contributors using coding agents on shared checkouts",
+ "hardware": "AGENTS.md · TypeScript · 10.3 KB",
+ "id": "2001103012935",
+ "install": "",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No unapproved destructive actions, stashing or releases; no logging message or tool content; no hand-editing vendored code; no running untrusted code locally.",
+ "name": "openclaw/openclaw",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 10531,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 396717,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/openclaw/openclaw",
+ "users": 1,
+ "what": "Requires approval for destructive actions, live Gateway changes and schema or permission shifts, plus secret redaction, isolated tests and upgrade-safe migrations."
+}

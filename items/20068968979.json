@@ -1,0 +1,28 @@
+{
+ "cat": "architecture",
+ "for_who": "Tauri, React and Rust pnpm monorepo contributors building views and plugin features",
+ "hardware": "AGENTS.md · TypeScript · 13.6 KB",
+ "id": "20068968979",
+ "install": "pnpm lint && pnpm type-check && pnpm test",
+ "language": "TypeScript",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No unrequested commits, code comments, hardcoded UI text, axios, querySelector or fireEvent in tests, or hand edits during release preparation.",
+ "name": "nukeop/nuclear",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-28",
+ "rule_bytes": 13962,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 19215,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/nukeop/nuclear",
+ "users": 1,
+ "what": "Maps a Tauri music player monorepo: package roles, Rust backend modules, plugin domain layers, UI component layout, and view-first testing with DOM test wrappers."
+}

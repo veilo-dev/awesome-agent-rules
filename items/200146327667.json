@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to Vector, a Rust observability pipeline with feature-gated components",
+ "hardware": "AGENTS.md · Rust · 9.0 KB",
+ "id": "200146327667",
+ "install": "make check-clippy",
+ "language": "Rust",
+ "license": "MPL-2.0",
+ "license_kind": "copyleft",
+ "limits": "No agent attribution in commits or PRs; no history rewrites or force pushes on branches with open PRs; new tooling belongs in vdev, with stated exceptions.",
+ "name": "vectordotdev/vector",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 9211,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 23204,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/vectordotdev/vector",
+ "users": 1,
+ "what": "Requires feature-scoped Clippy after Rust edits, then formatting and narrow tests, plus docs, license, markdown and workflow checks for matching changes."
+}

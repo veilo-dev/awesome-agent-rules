@@ -1,0 +1,25 @@
+{
+ "cat": "build_test",
+ "for_who": "Python knowledge-graph library contributors working with Neo4j or FalkorDB backends",
+ "hardware": "CLAUDE.md + AGENTS.md · Python · 13.2 KB",
+ "id": "200840056306",
+ "install": "make lint",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No evaluation, production or customer data, even paraphrased, in hardcoded prompt text; keep side effects in drivers, adapters and utilities.",
+ "name": "getzep/graphiti",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 13557,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 33875,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/getzep/graphiti",
+ "users": 2,
+ "what": "Requires Ruff, Pyright and pytest gates, explains database-backed versus no-database test runs, and forbids copying evaluation data into prompts."
+}

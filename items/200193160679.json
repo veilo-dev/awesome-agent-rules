@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to sqlc's Go compiler, database engines and code generation",
+ "hardware": "CLAUDE.md · Go · 14.1 KB",
+ "id": "200193160679",
+ "install": "go test ./...",
+ "language": "Go",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Do not fix or extend the old analyzers; pull requests changing them are closed. Avoid new unit tests where end-to-end cases can cover behavior.",
+ "name": "sqlc-dev/sqlc",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 14462,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 18656,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/sqlc-dev/sqlc",
+ "users": 1,
+ "what": "Requires end-to-end golden-output tests over unit tests, sets database-backed test commands, and freezes the old analyzers in favor of the core analyzer."
+}

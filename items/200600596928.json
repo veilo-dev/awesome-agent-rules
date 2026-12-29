@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors and coding agents working on LibreChat's TypeScript, Express and React monorepo",
+ "hardware": "AGENTS.md · TypeScript · 19.0 KB",
+ "id": "200600596928",
+ "install": "npm run typecheck",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No new logic in legacy api CJS, no Mongoose types in exported signatures, no raw errors to clients, no Radix dropdown menus, no backport PRs to main.",
+ "name": "LibreChat-AI/LibreChat",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 19493,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 48561,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/LibreChat-AI/LibreChat",
+ "users": 1,
+ "what": "Maps TypeScript backend, data and client package boundaries, and sets branch targets, typecheck gates, error-handling contracts and telemetry privacy rules for LibreChat."
+}

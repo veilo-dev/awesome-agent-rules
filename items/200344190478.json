@@ -1,0 +1,28 @@
+{
+ "cat": "safety",
+ "for_who": "Maintainers of Python and Jupyter AI courseware with machine translations and model-based samples.",
+ "hardware": "AGENTS.md · Jupyter Notebook · 23.5 KB",
+ "id": "200344190478",
+ "install": "python -m unittest discover -s etc/model-preflight/tests -v",
+ "language": "Jupyter Notebook",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No translation edits, deprecated models or committed secrets; ask before adding dependencies, deleting lessons or changing CI config; no unrequested pushes or merges.",
+ "name": "microsoft/AI-For-Beginners",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-28",
+ "rule_bytes": 24096,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 72184,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/microsoft/AI-For-Beginners",
+ "users": 1,
+ "what": "Forbids editing auto-generated translations and using deprecated or preview models, and requires labelling every check with how much actually ran."
+}

@@ -1,0 +1,27 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to pyenv, a shell tool that must keep working on Bash 3.2.",
+ "hardware": "AGENTS.md · Shell · 1.1 KB",
+ "id": "2005625464",
+ "install": "make test",
+ "language": "Shell",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Leave CI workflows and the Makefile alone unless the change needs them; do not set the test file filter for full or Docker test runs.",
+ "name": "pyenv/pyenv",
+ "platforms": [
+  "macOS",
+  "Linux"
+ ],
+ "pushed": "2026-12-28",
+ "rule_bytes": 1148,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 45200,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/pyenv/pyenv",
+ "users": 1,
+ "what": "Requires the full test suite before submitting, warns of Bash 3.2 compatibility, and sets per-file test runs and commit subject style."
+}

@@ -1,0 +1,28 @@
+{
+ "cat": "build_test",
+ "for_who": "React Native contributors changing JavaScript, C++, Android or Apple code in the monorepo",
+ "hardware": "AGENTS.md · C++ · 10.1 KB",
+ "id": "20029028775",
+ "install": "yarn lint && yarn flow-check",
+ "language": "C++",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No hand-editing generated output, committing install-induced file changes, unrelated refactors or dependency updates, post-OkHttp-3 APIs, or okhttp-urlconnection in main Android sources.",
+ "name": "react/react-native",
+ "platforms": [
+  "macOS",
+  "iOS",
+  "Android"
+ ],
+ "pushed": "2026-12-28",
+ "rule_bytes": 10314,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 127228,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/react/react-native",
+ "users": 1,
+ "what": "Requires Jest or Fantom tests, lint, Flow and format checks, API snapshot regeneration, and OkHttp 3 and 5 compatibility verification for Android networking changes."
+}

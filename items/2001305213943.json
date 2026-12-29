@@ -1,0 +1,28 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a self-hosted React, Node and Capacitor fitness tracker.",
+ "hardware": "CLAUDE.md · JavaScript · 12.3 KB",
+ "id": "2001305213943",
+ "install": "cd frontend && npm run typecheck",
+ "language": "JavaScript",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No hand edits to generated exercise files, committed data folder, changes to licensed media, larger media uploads or AI use of media; new dependencies discouraged.",
+ "name": "DuarteSantos8/openGym",
+ "platforms": [
+  "Web",
+  "iOS",
+  "Android"
+ ],
+ "pushed": "2026-12-28",
+ "rule_bytes": 12611,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 27578,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/DuarteSantos8/openGym",
+ "users": 1,
+ "what": "Maps frontend, API, sync, MCP and catalogue modules, lists hand-duplicated files that must change together, and requires unit tests for training-logic changes."
+}

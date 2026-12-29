@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to this TypeScript MCP server and CLI inside devtools-frontend.",
+ "hardware": "AGENTS.md · TypeScript · 8.4 KB",
+ "id": "2001054793726",
+ "install": "npm run build",
+ "language": "TypeScript",
+ "license": "BSD-3-Clause",
+ "license_kind": "permissive",
+ "limits": "No any, type casts, non-null assertions or TS suppression comments; no browser bundle value imports in startup modules; no secrets in logs.",
+ "name": "ChromeDevTools/chrome-devtools-mcp",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 8604,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 64498,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+ "users": 1,
+ "what": "Maps light versus lazy-loaded browser bundles and layer boundaries, forbids type escapes like any, and sets mock-first testing and pre-submit checks."
+}

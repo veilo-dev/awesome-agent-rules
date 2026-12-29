@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to a Python, Rust and Svelte distributed AI inference system.",
+ "hardware": "AGENTS.md · Python · 6.8 KB",
+ "id": "200819554665",
+ "install": "uv run basedpyright && uv run ruff check && nix fmt && uv run pytest",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Never bypass the type checker, never assume a node has seen every session event, and catch exceptions only where they can be handled meaningfully.",
+ "name": "exo-explore/exo",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 6925,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 48949,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/exo-explore/exo",
+ "users": 1,
+ "what": "Requires strict type checks, linting, Nix formatting and tests before commits, and maps the node components, pub/sub topics and event-sourced state."
+}

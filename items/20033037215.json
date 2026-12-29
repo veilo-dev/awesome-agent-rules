@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Dockerised Bash mail server with BATS integration tests",
+ "hardware": "AGENTS.md · Shell · 5.6 KB",
+ "id": "20033037215",
+ "install": "make lint",
+ "language": "Shell",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No editing built docs output; no bare echo, single-bracket tests or sleep-based waits; tests must not modify the shared test config.",
+ "name": "docker-mailserver/docker-mailserver",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 5730,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 19817,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/docker-mailserver/docker-mailserver",
+ "users": 1,
+ "what": "Maps the mail server's image layout and startup flow, and sets Bash, environment variable, BATS test and commit rules."
+}

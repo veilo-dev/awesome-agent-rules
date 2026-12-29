@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors writing UI strings, docs, emails or marketing copy for this project.",
+ "hardware": "AGENTS.md · JavaScript · 0.9 KB",
+ "id": "200110216866",
+ "install": "",
+ "language": "JavaScript",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No British spellings in published copy, except identifiers, data values, URLs, proper names, direct quotes, third-party content or legal text where changes would break or misquote.",
+ "name": "dailydotdev/daily",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 929,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 20199,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/dailydotdev/daily",
+ "users": 1,
+ "what": "Requires American English in all user-facing and externally published copy, and fixing British spellings in any copy being edited."
+}

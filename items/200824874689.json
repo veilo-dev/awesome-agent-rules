@@ -1,0 +1,26 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors and cloud agents working on a Bun-based TypeScript monorepo with VS Code extension.",
+ "hardware": "AGENTS.md · TypeScript · 5.3 KB",
+ "id": "200824874689",
+ "install": "bun run build:sdk",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No npm, yarn or pnpm. No changeset files or per-PR changelog entries; release notes are written at release time.",
+ "name": "cline/cline",
+ "platforms": [
+  "Linux"
+ ],
+ "pushed": "2026-12-28",
+ "rule_bytes": 5449,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 72333,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/cline/cline",
+ "users": 1,
+ "what": "Requires Bun over npm, yarn or pnpm, rebuilding SDK packages before CLI or SDK tests, and sets build and test commands for CLI, VS Code and desktop apps."
+}

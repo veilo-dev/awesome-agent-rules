@@ -1,0 +1,28 @@
+{
+ "cat": "build_test",
+ "for_who": "C++/Qt contributors to Telegram Desktop using coding agents on Windows, macOS or Linux.",
+ "hardware": "AGENTS.md · C++ · 29.3 KB",
+ "id": "20019374812",
+ "install": "cmake --build out --config Debug --target Telegram",
+ "language": "C++",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No Xcode cleans of the build tree, debug code in production files, unrequested CI pushes, AI attribution trailers, casts discarding results, or new comments beyond brief reasons.",
+ "name": "telegramdesktop/tdesktop",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-28",
+ "rule_bytes": 30018,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 34023,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/telegramdesktop/tdesktop",
+ "users": 1,
+ "what": "Requires a build-reservation wait before Debug builds, forbids Xcode cleans on macOS, and sets commit format, serialization order and API callback lifetime rules."
+}

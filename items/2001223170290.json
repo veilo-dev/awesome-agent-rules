@@ -1,0 +1,28 @@
+{
+ "cat": "architecture",
+ "for_who": "TypeScript pnpm monorepo teams with a local daemon, web app and Electron shell",
+ "hardware": "AGENTS.md · TypeScript · 58.1 KB",
+ "id": "2001223170290",
+ "install": "pnpm guard && pnpm typecheck",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No root build or test aliases, old lifecycle scripts or removed directories; no invented data paths; no full daemon or web suites locally unless asked.",
+ "name": "nexu-io/open-design",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-28",
+ "rule_bytes": 59510,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 113383,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/nexu-io/open-design",
+ "users": 1,
+ "what": "Maps monorepo app, package and tool boundaries, fixes one daemon data-root rule, and sets guard, typecheck, CI and release-channel rules."
+}

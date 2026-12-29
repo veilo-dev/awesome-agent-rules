@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to Livewire, a Laravel PHP framework with vanilla JavaScript front end.",
+ "hardware": "CLAUDE.md · PHP · 2.6 KB",
+ "id": "200170355508",
+ "install": "composer test:unit",
+ "language": "PHP",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Do not commit built dist files or run the whole browser test suite locally; avoid semicolons and const in JavaScript.",
+ "name": "livewire/livewire",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 2625,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 23583,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/livewire/livewire",
+ "users": 1,
+ "what": "Requires filtered browser test runs, sets JavaScript style rules (no semicolons, let only), and maps PHP feature modules, JavaScript sources and tests."
+}

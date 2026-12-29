@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Go infrastructure teams wanting security-focused agent code reviews.",
+ "hardware": "AGENTS.md · Go · 1.2 KB",
+ "id": "20031558937",
+ "install": "",
+ "language": "Go",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "Reviews should skip style, readability nitpicks and minor optimizations unless they lead to a significant failure.",
+ "name": "gravitational/teleport",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 1209,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 21225,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/gravitational/teleport",
+ "users": 1,
+ "what": "Sets code review priorities: only serious security, reliability, performance and scalability problems, checked against RFD 153 resource guidelines and product docs."
+}

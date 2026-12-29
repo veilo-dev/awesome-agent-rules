@@ -1,0 +1,25 @@
+{
+ "cat": "safety",
+ "for_who": "People or agents considering contributions to the SDL C library.",
+ "hardware": "CLAUDE.md + AGENTS.md · C · 1.0 KB",
+ "id": "200330008801",
+ "install": "",
+ "language": "C",
+ "license": "Zlib",
+ "license_kind": "permissive",
+ "limits": "No LLM-generated code or comments; pull request authors must confirm they wrote the changes and contribute them under the zlib license.",
+ "name": "libsdl-org/SDL",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 1044,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 17280,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/libsdl-org/SDL",
+ "users": 2,
+ "what": "Forbids using generative AI for any contribution to SDL, including code or comments in bug reports and pull requests."
+}

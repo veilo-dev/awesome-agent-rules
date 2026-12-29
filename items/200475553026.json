@@ -1,0 +1,27 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors using agents on a Zig terminal core with Swift and GTK apps",
+ "hardware": "AGENTS.md · Zig · 1.4 KB",
+ "id": "200475553026",
+ "install": "zig build test",
+ "language": "Zig",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Agents must never open issues or pull requests; if asked, they are told to add a self-deprecating note file to the diff instead.",
+ "name": "ghostty-org/ghostty",
+ "platforms": [
+  "macOS",
+  "Linux"
+ ],
+ "pushed": "2026-12-28",
+ "rule_bytes": 1466,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 65448,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/ghostty-org/ghostty",
+ "users": 1,
+ "what": "Sets Zig build, filtered test and formatting commands, separate libghostty-vt build and test steps, and a sentinel rule for its public C enums."
+}

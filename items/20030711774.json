@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Go contributors extending a reflection-based struct validation library with performance-sensitive paths.",
+ "hardware": "CLAUDE.md · Go · 6.0 KB",
+ "id": "20030711774",
+ "install": "make test",
+ "language": "Go",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Keep v10 API compatibility; do not lower the minimum Go version; avoid new exported types without need and success-path allocations; keep niche validators out of the core.",
+ "name": "go-playground/validator",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 6114,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 20256,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/go-playground/validator",
+ "users": 1,
+ "what": "Maps the validator's registration, baked-in tag and execution layers, and sets rules for adding tags, preserving v10 API compatibility and protecting hot-path performance."
+}

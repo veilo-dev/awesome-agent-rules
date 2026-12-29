@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Teams running parallel agents on an open-source Go retrieval engine.",
+ "hardware": "AGENTS.md · Go · 7.4 KB",
+ "id": "200640079149",
+ "install": "make verify",
+ "language": "Go",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No customer-specific content, business rules in the core, edits to accepted ADRs or dated docs, other embedding models, tracked secrets, or merging by workers.",
+ "name": "The-Vibe-Company/quivr",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 7603,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 39719,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/The-Vibe-Company/quivr",
+ "users": 1,
+ "what": "Requires OpenBoard task claims for all agent work, denylist checks against customer content, frozen ADRs, and a single mandated embedding model."
+}

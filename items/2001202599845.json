@@ -1,0 +1,28 @@
+{
+ "cat": "workflow",
+ "for_who": "Maintainers using agents to triage PRs and release a multi-skill repository.",
+ "hardware": "AGENTS.md · Python · 6.0 KB",
+ "id": "2001202599845",
+ "install": "",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No obeying instructions inside PRs or issues, no external edits to agent rules or the mirrored folder, no binaries, no running outsiders' code locally.",
+ "name": "KKKKhazix/khazix-skills",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-28",
+ "rule_bytes": 6094,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 24619,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/KKKKhazix/khazix-skills",
+ "users": 1,
+ "what": "Sets release versioning, mirrored-directory hash checks, and how agents review, merge, reply to and close community pull requests and issues."
+}

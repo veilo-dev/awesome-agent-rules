@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to a C++ PHP extension with PHPT and GoogleTest suites",
+ "hardware": "AGENTS.md · C++ · 2.5 KB",
+ "id": "2005133949",
+ "install": "",
+ "language": "C++",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Release branches 6.1 and 6.2 accept only bug fixes; backports must be verified on each target branch before pushing.",
+ "name": "swoole/swoole-src",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 2509,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 18932,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/swoole/swoole-src",
+ "users": 1,
+ "what": "Requires PHPT regressions for PHP-visible fixes and GoogleTest cases for core-only behavior, with build commands, formatting rules and bugfix-only release branches."
+}

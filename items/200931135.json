@@ -1,0 +1,26 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to a JavaScript mapping library using ES modules and JSDoc types",
+ "hardware": "AGENTS.md · JavaScript · 1.6 KB",
+ "id": "200931135",
+ "install": "npm run lint && npm run typecheck",
+ "language": "JavaScript",
+ "license": "BSD-2-Clause",
+ "license_kind": "permissive",
+ "limits": "Keep core changes minimal and justified by real user needs; read the contributing guide before touching docs, changelog or releases.",
+ "name": "Leaflet/Leaflet",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-28",
+ "rule_bytes": 1678,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 46119,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/Leaflet/Leaflet",
+ "users": 1,
+ "what": "Requires lint, typecheck and relevant specs before finishing, plus docs lint for public API changes, and favors small changes with minimal new API."
+}

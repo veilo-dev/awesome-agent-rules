@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Front-end library maintainers using LESS sources with generated SCSS and dist files",
+ "hardware": "AGENTS.md · HTML · 0.6 KB",
+ "id": "20011507163",
+ "install": "",
+ "language": "HTML",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Do not commit generated dist output or hand-edit SCSS files, which are produced from LESS.",
+ "name": "uikit/uikit",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 599,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 18537,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/uikit/uikit",
+ "users": 1,
+ "what": "Requires Conventional Commits and a WIP changelog section, and directs stylesheet edits to LESS sources rather than generated SCSS."
+}

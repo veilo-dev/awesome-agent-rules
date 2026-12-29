@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors and coding agents working on Uppy's TypeScript Yarn-workspaces monorepo",
+ "hardware": "AGENTS.md · TypeScript · 5.9 KB",
+ "id": "20046273445",
+ "install": "yarn check && yarn typecheck",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No committing API keys or tokens; no breaking Companion endpoints, config, OAuth redirects or client compatibility; no merging without independent agent review.",
+ "name": "transloadit/uppy",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 6062,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 31124,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/transloadit/uppy",
+ "users": 1,
+ "what": "Maps Uppy's monorepo packages and plugin types, requires Biome and typecheck before commits, forbids breaking Companion API changes, and requires independent AI review of pull requests."
+}

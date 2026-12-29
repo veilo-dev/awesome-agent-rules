@@ -1,0 +1,25 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to Lerna's TypeScript monorepo using npm, Nx and Vitest",
+ "hardware": "CLAUDE.md + AGENTS.md · TypeScript · 9.8 KB",
+ "id": "20047394776",
+ "install": "npm run lint",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Never run versioning or publishing commands; use npm rather than pnpm or yarn; test-only changes must not use fix or feat commit types.",
+ "name": "lerna/lerna",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 10061,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 36020,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/lerna/lerna",
+ "users": 2,
+ "what": "Requires format, lint, unit and integration checks, runs end-to-end tests only after those and the build pass, and pins the Node version from package.json."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to Python-based scientific Agent Skills collections using uv.",
+ "hardware": "AGENTS.md · Python · 18.1 KB",
+ "id": "2001079456184",
+ "install": "uv run --with pytest python -m pytest tests/_meta -q",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No secrets or private data, no tests or diagrams inside skill folders, no extra top-level frontmatter fields, no out-of-scope general-purpose skills.",
+ "name": "K-Dense-AI/scientific-agent-skills",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 18546,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 61625,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+ "users": 1,
+ "what": "Requires spec validation, security scans, per-skill pytest processes, versioned frontmatter and test suites outside skill directories for scientific Agent Skills."
+}

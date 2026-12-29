@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Open-source maintainers wanting human review of AI-assisted pull requests and issues.",
+ "hardware": "AGENTS.md · C# · 2.7 KB",
+ "id": "2002465723",
+ "install": "",
+ "language": "C#",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No agent-run GitHub writes unless the user insists; even then, no AI attribution, co-author lines, generated-by footers or boilerplate.",
+ "name": "Sonarr/Sonarr",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 2792,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 18147,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/Sonarr/Sonarr",
+ "users": 1,
+ "what": "Requires AI agents to read the contribution guide, warn users, and hand them drafts for review before any GitHub write action such as pull requests or comments."
+}

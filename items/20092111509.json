@@ -1,0 +1,29 @@
+{
+ "cat": "architecture",
+ "for_who": "TypeScript monorepo contributors on Trilium's server, Preact client, Electron and browser builds",
+ "hardware": "CLAUDE.md · TypeScript · 52.7 KB",
+ "id": "20092111509",
+ "install": "pnpm typecheck",
+ "language": "TypeScript",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No ESLint runs, full test suites during development, tree-wide git operations, issue comments, direct database writes, or Node built-ins in shared core.",
+ "name": "TriliumNext/Trilium",
+ "platforms": [
+  "Linux",
+  "Web",
+  "iOS",
+  "Android"
+ ],
+ "pushed": "2026-12-28",
+ "rule_bytes": 53914,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 39653,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/TriliumNext/Trilium",
+ "users": 1,
+ "what": "Maps a pnpm monorepo's apps, shared core, cache layers and UI conventions, and sets rules for typechecking, narrow tests and git use."
+}

@@ -1,0 +1,25 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Go and React AI API gateway with billing and multiple databases",
+ "hardware": "CLAUDE.md + AGENTS.md · Go · 27.0 KB",
+ "id": "200717197250",
+ "install": "GOWORK=off go build ./...",
+ "language": "Go",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No direct encoding/json calls in business code, root imports from independent modules, unrequested files under docs/, plugin documentation files, or secrets in authentication audit logs.",
+ "name": "QuantumNous/new-api",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 27604,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 54150,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/QuantumNous/new-api",
+ "users": 2,
+ "what": "Requires three independently buildable Go modules, SQLite, MySQL and PostgreSQL compatibility, shared JSON wrappers, OWASP-compliant authentication changes, and a mandatory billing-rules read."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "PHP HTTP library contributors handling credentials, cURL handlers and PHP 7.4 support.",
+ "hardware": "AGENTS.md · PHP · 5.6 KB",
+ "id": "2001420053",
+ "install": "",
+ "language": "PHP",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No PHPStan or PHP-CS-Fixer outside PHP 7.4, no locale-sensitive case functions, no default trim characters, no raw control bytes in diagnostics.",
+ "name": "guzzle/guzzle",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 5767,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 23445,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/guzzle/guzzle",
+ "users": 1,
+ "what": "Requires PHP 7.4 compatibility, secret redaction attributes, fail-closed regex handling, restricted exception catching, and guarded serialization in Guzzle code."
+}

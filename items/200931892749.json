@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "TypeScript contributors to an MCP server feeding Figma designs to AI tools",
+ "hardware": "CLAUDE.md · TypeScript · 8.6 KB",
+ "id": "200931892749",
+ "install": "pnpm type-check",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No image manipulation, CMS syncing, code generation or third-party integrations; no commented-out code; no defensive checks for impossible cases; mock only at system boundaries.",
+ "name": "GLips/Figma-Context-MCP",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 8831,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 16482,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/GLips/Figma-Context-MCP",
+ "users": 1,
+ "what": "Maps the Figma MCP server's entry points, transports, extractor and transformer layers, and sets rules for lean output, testing, comments and Conventional Commit PR titles."
+}

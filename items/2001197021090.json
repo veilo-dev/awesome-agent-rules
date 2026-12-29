@@ -1,0 +1,25 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors and coding agents working on a Rust CLI agent harness",
+ "hardware": "CLAUDE.md + AGENTS.md · Rust · 7.3 KB",
+ "id": "2001197021090",
+ "install": "cd rust && cargo test --workspace",
+ "language": "Rust",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No unsafe code, direct pushes to main, installing the deprecated crates.io package, or automated merging or closing of remote PRs and issues.",
+ "name": "ultraworkers/claw-code",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 7497,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 194121,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/ultraworkers/claw-code",
+ "users": 2,
+ "what": "Maps a Rust CLI agent workspace and its Python parity code, sets fmt, clippy and test gates, and forbids unsafe code and direct pushes to main."
+}

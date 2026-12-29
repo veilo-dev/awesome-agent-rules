@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors and agents working on the Fiber Go web framework",
+ "hardware": "AGENTS.md · Go · 8.2 KB",
+ "id": "200234231371",
+ "install": "make lint",
+ "language": "Go",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No discarding type assertions or errors with blank identifiers, no hand-written storage fakes, no new legacy test exemption markers.",
+ "name": "gofiber/fiber",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 8414,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 41189,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/gofiber/fiber",
+ "users": 1,
+ "what": "Requires parallel Go tests using shared helpers and fakes, strict errcheck linting, and passing audit, generate, format, lint and test targets before pull requests."
+}

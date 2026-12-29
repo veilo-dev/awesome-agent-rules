@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "JavaScript maintainers of agent Skill packages using pnpm and coding agents.",
+ "hardware": "AGENTS.md · JavaScript · 2.6 KB",
+ "id": "2001211139949",
+ "install": "pnpm run test:changed",
+ "language": "JavaScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No unrequested install, update or removal; no scope-expanding bulk or force options; preserve unmanaged files; no live symlinks into temporary checkouts.",
+ "name": "tt-a1i/archify",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 2621,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 113840,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/tt-a1i/archify",
+ "users": 1,
+ "what": "Forbids touching live Archify installations without an explicit user request, and requires scoped test selection and CI verification against the final revision."
+}

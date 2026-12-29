@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Bun and TypeScript CLI coding agent with Rust crates",
+ "hardware": "AGENTS.md · TypeScript · 32.3 KB",
+ "id": "2001125856365",
+ "install": "bun check",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No unrequested commits, unconfirmed GitHub posts, hand-edited generated model files, inline imports, direct tsc or cargo test, or console logging under the TUI.",
+ "name": "can1357/oh-my-pi",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 33121,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 41911,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/can1357/oh-my-pi",
+ "users": 1,
+ "what": "Maps monorepo packages and fixes where model policy, shell command behavior, prompts and shared utilities belong, with TypeScript and Bun coding conventions."
+}

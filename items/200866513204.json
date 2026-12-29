@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Python RAG framework with pluggable storage and a React WebUI.",
+ "hardware": "AGENTS.md · Python · 45.9 KB",
+ "id": "200866513204",
+ "install": "bun test",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Never lose data or swallow failures; no live services in unit tests; never backfill write-state metadata; the CLI package must not import the core library.",
+ "name": "HKUDS/LightRAG",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 47016,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 41310,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/HKUDS/LightRAG",
+ "users": 1,
+ "what": "Maps LightRAG's module layout and requires reading design contracts before changing storage, pipeline concurrency, purge recovery, configuration or relation-weight code."
+}

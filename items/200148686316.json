@@ -1,0 +1,27 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to the wgpu Rust graphics stack handling untrusted shader and API input",
+ "hardware": "CLAUDE.md + AGENTS.md · Rust · 14.5 KB",
+ "id": "200148686316",
+ "install": "cargo clippy --all-targets --all-features",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No unasked commits, agent co-authorship, hand edits to generated agent files, or emoji; fully agentic pull requests are disallowed and disclosure is mandatory.",
+ "name": "gfx-rs/wgpu",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-28",
+ "rule_bytes": 14876,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 18913,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/gfx-rs/wgpu",
+ "users": 2,
+ "what": "Maps wgpu's crate layers and trust boundaries, requiring validation at the safe boundary, no undefined behavior from safe APIs, and relevant clippy, format and test checks."
+}

@@ -1,0 +1,26 @@
+{
+ "cat": "workflow",
+ "for_who": "FastAPI and Next.js contributors preparing pull requests with AI coding agents",
+ "hardware": "AGENTS.md · Python · 9.6 KB",
+ "id": "200253975496",
+ "install": "uv run ruff check",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No unrelated edits or repo-wide formatting, no committing personal data or secrets, no unrequested CI or Docker changes or test removal, no other component toolkits.",
+ "name": "srbhr/Resume-Matcher",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-28",
+ "rule_bytes": 9855,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 29707,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/srbhr/Resume-Matcher",
+ "users": 1,
+ "what": "Requires single-purpose pull requests with failing-without-fix tests and reported check results, plus a ui-sdk wrapper-only import boundary for frontend components."
+}

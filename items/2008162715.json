@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Python Django GraphQL teams running multi-tenant services across many pods and Celery workers",
+ "hardware": "AGENTS.md · Python · 30.2 KB",
+ "id": "2008162715",
+ "install": "pytest --reuse-db",
+ "language": "Python",
+ "license": "BSD-3-Clause",
+ "license_kind": "permissive",
+ "limits": "No Django signals, local state as truth, direct SITE_ID reads, blocking sleeps or unbounded retries, bare broad exception catches, or host-run commands in worktrees.",
+ "name": "saleor/saleor",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 30916,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 23678,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/saleor/saleor",
+ "users": 1,
+ "what": "Requires horizontally safe Django code: atomic database operations, post-commit task scheduling, no signals, no domain imports from GraphQL, and exact test assertions."
+}

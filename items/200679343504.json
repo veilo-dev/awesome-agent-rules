@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "Python 3.10–3.14 contributors to Cognee's SDK, API, pipelines and adapters",
+ "hardware": "AGENTS.md · Python · 7.8 KB",
+ "id": "200679343504",
+ "install": "uv run pytest cognee/tests/unit/",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No fallbacks, backups or unrequested limits and expiries; ask before changing existing bounds; keep blocking work off async request paths; make surgical changes only.",
+ "name": "topoteretes/cognee",
+ "platforms": [
+  "Windows"
+ ],
+ "pushed": "2026-12-28",
+ "rule_bytes": 7956,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 34157,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/topoteretes/cognee",
+ "users": 1,
+ "what": "Maps the Python repository layout, sets design principles like fail-fast and no fallbacks, and checks layer boundaries with enola against a declared intent file."
+}

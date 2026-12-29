@@ -1,0 +1,23 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to a curated Docker list maintained with a Go CLI",
+ "hardware": "AGENTS.md · 2.7 KB",
+ "id": "20024297122",
+ "install": "make test",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Entries must be built for Docker, not merely use it; one link each; no duplicate or redirect variants; remove archived or deprecated projects.",
+ "name": "veggiemonk/awesome-docker",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 2765,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 37419,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/veggiemonk/awesome-docker",
+ "users": 1,
+ "what": "Requires Make-based Go tests, README lint and link checks, maps CLI packages, and sets entry rules for a curated Docker list."
+}

@@ -1,0 +1,26 @@
+{
+ "cat": "build_test",
+ "for_who": "TypeScript web projects using the Vite+ unified toolchain.",
+ "hardware": "AGENTS.md · TypeScript · 4.1 KB",
+ "id": "20062607227",
+ "install": "vp check",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No direct pnpm, npm or Yarn use; no separate installs of Vitest, Oxlint, Oxfmt or tsdown; import from vite-plus rather than vite or vitest.",
+ "name": "yangshun/tech-interview-handbook",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-28",
+ "rule_bytes": 4153,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 144116,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/yangshun/tech-interview-handbook",
+ "users": 1,
+ "what": "Requires the Vite+ `vp` CLI for dependencies, dev, build and tests, with format, lint, type and test checks to validate changes."
+}

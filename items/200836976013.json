@@ -1,0 +1,25 @@
+{
+ "cat": "safety",
+ "for_who": "TypeScript pnpm projects where AI agents commit behind enforced pre-commit hooks",
+ "hardware": "CLAUDE.md + AGENTS.md · TypeScript · 1.2 KB",
+ "id": "200836976013",
+ "install": "pnpm run format:check && pnpm run lint:check && pnpm run typecheck",
+ "language": "TypeScript",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No skipping git hooks on commit or push; no direct edits to pnpm-lock.yaml, extra/sidecar/ or node_modules/.temp/.",
+ "name": "mihomo-party-org/clash-party",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 1245,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 27706,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/mihomo-party-org/clash-party",
+ "users": 2,
+ "what": "Forbids bypassing git hooks, requires format, lint and typecheck to pass before each commit, and bars hand edits to the lockfile and generated directories."
+}

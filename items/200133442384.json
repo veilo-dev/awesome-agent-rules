@@ -1,0 +1,27 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to the Deno Rust runtime and CLI changing code or tests",
+ "hardware": "CLAUDE.md · Rust · 11.6 KB",
+ "id": "200133442384",
+ "install": "./tools/format.js && ./tools/lint.js",
+ "language": "Rust",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No force pushes to pull requests, no unrelated changes in a PR, and no running unit tests directly with the built binary's test command.",
+ "name": "denoland/deno",
+ "platforms": [
+  "macOS",
+  "Linux"
+ ],
+ "pushed": "2026-12-28",
+ "rule_bytes": 11866,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 109073,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/denoland/deno",
+ "users": 1,
+ "what": "Requires format and lint scripts before commits, runs unit tests only through cargo, and maps the CLI, runtime, extension and spec test directories."
+}

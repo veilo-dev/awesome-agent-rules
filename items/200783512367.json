@@ -1,0 +1,28 @@
+{
+ "cat": "architecture",
+ "for_who": "TypeScript teams building Electron, web and Expo apps in one monorepo.",
+ "hardware": "AGENTS.md · TypeScript · 7.5 KB",
+ "id": "200783512367",
+ "install": "pnpm run typecheck",
+ "language": "TypeScript",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "Avoid `any`, inline JSX styles, `node:path`, i18n default values or nested-style keys, and external React Native stylesheets for new UI.",
+ "name": "RSSNext/Folo",
+ "platforms": [
+  "Web",
+  "iOS",
+  "Android"
+ ],
+ "pushed": "2026-12-28",
+ "rule_bytes": 7699,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 39558,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/RSSNext/Folo",
+ "users": 1,
+ "what": "Maps a pnpm and Turbo monorepo's apps and shared packages, sets UI color, icon and motion conventions, and requires typecheck, lint, then test."
+}

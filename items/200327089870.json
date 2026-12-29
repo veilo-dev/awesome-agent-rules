@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors and coding agents working on the Payload TypeScript monorepo.",
+ "hardware": "AGENTS.md · TypeScript · 6.7 KB",
+ "id": "200327089870",
+ "install": "",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No wildcard re-exports, hardcoded UI strings, access-control overrides for users, new SCSS or unflagged breaking changes; push or open pull requests only when asked.",
+ "name": "payloadcms/payload",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 6902,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 46375,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/payloadcms/payload",
+ "users": 1,
+ "what": "Sets TypeScript conventions, client/server export boundaries, access-control defaults, CSS token rules, integration test fixtures and dual-branch pull requests for Payload."
+}

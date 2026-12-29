@@ -1,0 +1,27 @@
+{
+ "cat": "architecture",
+ "for_who": "Node 22+ ESM developers working on browser-automation SDKs and agent skills",
+ "hardware": "AGENTS.md · JavaScript · 12.2 KB",
+ "id": "2001212503250",
+ "install": "npm test",
+ "language": "JavaScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Do not build SDK workarounds for browser gaps, hand-edit the plugin's skill copy, or take manual control or reuse spaces during E2E runs.",
+ "name": "citrolabs/ego-lite",
+ "platforms": [
+  "macOS",
+  "Windows"
+ ],
+ "pushed": "2026-12-28",
+ "rule_bytes": 12517,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 29627,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/citrolabs/ego-lite",
+ "users": 1,
+ "what": "Maps the ego-browser CDP harness's runtime modules and task-space model, defines which work belongs in the browser rather than the SDK, and sets test gates."
+}

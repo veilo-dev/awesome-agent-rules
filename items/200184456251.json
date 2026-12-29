@@ -1,0 +1,26 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors using AI agents on Windows C++/C# desktop utilities in PowerToys.",
+ "hardware": "AGENTS.md · C · 8.5 KB",
+ "id": "200184456251",
+ "install": "",
+ "language": "C",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No agent-written visible PR text, no dotnet test, no one-sided IPC/JSON contract changes, no unapproved third-party dependencies, no noisy hot-path logging.",
+ "name": "microsoft/PowerToys",
+ "platforms": [
+  "Windows"
+ ],
+ "pushed": "2026-12-28",
+ "rule_bytes": 8700,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 142878,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/microsoft/PowerToys",
+ "users": 1,
+ "what": "Requires scripted builds with exit code 0 before testing, VS Test Explorer or vstest instead of dotnet test, and human-written pull request descriptions."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors and coding agents changing the fastlane Ruby gem and its tools.",
+ "hardware": "AGENTS.md · Ruby · 1.5 KB",
+ "id": "20027442967",
+ "install": "bundle exec rake test_parallel",
+ "language": "Ruby",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No public discussion of security problems in issues, pull requests or reviews. No mixing concerns in one pull request.",
+ "name": "fastlane/fastlane",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 1576,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 42698,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/fastlane/fastlane",
+ "users": 1,
+ "what": "Requires spec, lint and docs checks before pushing, issue-first changes, one concern per pull request, and failing-first specs for fixes."
+}

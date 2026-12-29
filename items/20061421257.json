@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to Egg's TypeScript monorepo, especially tegg, plugin and snapshot work.",
+ "hardware": "AGENTS.md · TypeScript · 11.8 KB",
+ "id": "20061421257",
+ "install": "ut run check",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No new process-global mutable state in tegg, no runtime resources before configDidLoad, no unrequested wiki edits, no committed secrets or local-only URLs.",
+ "name": "eggjs/egg",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 12072,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 18981,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/eggjs/egg",
+ "users": 1,
+ "what": "Maps the Egg monorepo and sets rules for tegg per-app state isolation, V8 startup snapshot lifecycle and dependencies, and wiki edits only on request."
+}

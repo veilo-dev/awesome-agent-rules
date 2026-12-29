@@ -1,0 +1,25 @@
+{
+ "cat": "architecture",
+ "for_who": "Python and React contributors working on LLM-driven browser automation with Playwright",
+ "hardware": "CLAUDE.md + AGENTS.md · Python · 6.6 KB",
+ "id": "200764723738",
+ "install": "",
+ "language": "Python",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No committing secrets or credentials, no sensitive data in error messages, and pull requests need at least one approval before merging.",
+ "name": "Skyvern-AI/skyvern",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 6756,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 23750,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/Skyvern-AI/skyvern",
+ "users": 2,
+ "what": "Maps the Python browser-automation packages and React frontend, and sets ruff, mypy, pytest and pre-commit checks plus branch, commit and PR conventions."
+}

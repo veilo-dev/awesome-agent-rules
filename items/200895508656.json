@@ -1,0 +1,26 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to Python notebook courses using Microsoft Agent Framework and Foundry.",
+ "hardware": "AGENTS.md · Jupyter Notebook · 11.3 KB",
+ "id": "200895508656",
+ "install": "",
+ "language": "Jupyter Notebook",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Do not commit environment secret files, virtual environment or cache folders; remove temporary files and backup notebooks before submitting.",
+ "name": "microsoft/ai-agents-for-beginners",
+ "platforms": [
+  "Windows"
+ ],
+ "pushed": "2026-12-28",
+ "rule_bytes": 11581,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 84030,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/microsoft/ai-agents-for-beginners",
+ "users": 1,
+ "what": "Sets Python 3.12 setup, manual notebook execution checks, smoke tests for hosted agents, lesson folder layout, and pull request title and file rules."
+}

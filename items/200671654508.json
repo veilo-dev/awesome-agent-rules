@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors using coding agents on the Biome Rust toolchain repository",
+ "hardware": "AGENTS.md · Rust · 5.5 KB",
+ "id": "200671654508",
+ "install": "",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No emojis except a PR-title marker, no agent-written PR descriptions or co-author trailers, no untriaged or claimed issues, no reverting others' changes.",
+ "name": "biomejs/biome",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 5652,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 26529,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/biomejs/biome",
+ "users": 1,
+ "what": "Requires tests, formatting, linting, code generation, a fresh-context review and changesets for user-facing changes, with limits on which issues agents may take."
+}

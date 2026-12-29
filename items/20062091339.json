@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Go contributors to kOps changing APIs, cloud models, addons or CLI behaviour",
+ "hardware": "AGENTS.md · Go · 8.5 KB",
+ "id": "20062091339",
+ "install": "make quick-ci",
+ "language": "Go",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No hand-editing generated files, direct InstanceGroup role comparisons, hardcoded AWS ARN prefixes, fixed sleeps in tests, or AI co-author trailers and issue references in commits.",
+ "name": "kubernetes/kops",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 8717,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 16744,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/kubernetes/kops",
+ "users": 1,
+ "what": "Requires regenerating code and golden fixtures through make and hack scripts, running cross-module tests and verify checks, and keeping one concern per pull request."
+}

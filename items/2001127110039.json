@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Maintainer agents handling releases and contributor PRs for this agent skill repository.",
+ "hardware": "AGENTS.md · Shell · 4.6 KB",
+ "id": "2001127110039",
+ "install": "python -m pytest tests/ -q",
+ "language": "Shell",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No squash-merging contributor PRs, skipping hooks, unauthorised force pushes, co-author trailers, hand version bumps, or direct agent edits to task_plan.md and DESIGN.md.",
+ "name": "OthmanAdi/planning-with-files",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 4699,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 28774,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/OthmanAdi/planning-with-files",
+ "users": 1,
+ "what": "Sets release, merge and issue rules: preserve contributor authorship, run pytest around merges, bump versions by script, and keep user-owned planning files unedited."
+}

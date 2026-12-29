@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "TypeScript pnpm monorepo teams shipping web and Expo mobile apps together.",
+ "hardware": "AGENTS.md · TypeScript · 13.0 KB",
+ "id": "200249995750",
+ "install": "pnpm check:affected",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No AI attribution in commits, no credentials or personal data in source or logs, no hand-editing the generated route tree, no cross-package source-path imports.",
+ "name": "reactive-resume/reactive-resume",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-28",
+ "rule_bytes": 13328,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 46876,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/reactive-resume/reactive-resume",
+ "users": 1,
+ "what": "Maps package ownership and import boundaries across web, mobile and server, and requires web-mobile parity, backward-compatible APIs and affected-package checks before handoff."
+}

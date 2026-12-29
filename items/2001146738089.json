@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "TypeScript developers working on a containerised personal AI assistant with Node and Bun.",
+ "hardware": "CLAUDE.md · TypeScript · 33.6 KB",
+ "id": "2001146738089",
+ "install": "pnpm test",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No hand-merging v2 into v1 installs; never edit regenerated group files; secrets stay in the gateway; show PR diffs and await approval.",
+ "name": "nanocoai/nanoclaw",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 34421,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 31349,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/nanocoai/nanoclaw",
+ "users": 1,
+ "what": "Maps the host process, per-session agent containers, two-database message split, entity model and key source files, plus v1-to-v2 merge, credential and pull request rules."
+}

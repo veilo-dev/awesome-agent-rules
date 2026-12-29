@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "NiceGUI contributors using AI assistants on Python library changes and pull requests",
+ "hardware": "AGENTS.md · Python · 3.0 KB",
+ "id": "200365250183",
+ "install": "uv run pytest",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No unconfirmed .env overwrites, global mutable state in library code, unnecessary dependencies or files, reflexive regression tests, or hard-wrapped GitHub prose.",
+ "name": "zauberzeug/nicegui",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 3065,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 16422,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/zauberzeug/nicegui",
+ "users": 1,
+ "what": "Requires pre-commit, mypy, pylint and pytest before completion, the repository's pull request template, and tests that assert observable behavior rather than internals."
+}

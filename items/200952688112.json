@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors to an npm MCP server package wrapping pinned upstream Playwright",
+ "hardware": "AGENTS.md · TypeScript · 5.3 KB",
+ "id": "200952688112",
+ "install": "npm run lint",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No agent co-author lines in commits. Change copied or generated files upstream. Fix locally only what this repo owns. Roll only if all tests pass.",
+ "name": "microsoft/playwright-mcp",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 5434,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 41413,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/microsoft/playwright-mcp",
+ "users": 1,
+ "what": "Directs most fixes to upstream Playwright, and sets semantic commits, issue branch naming, a test-gated dependency roll procedure and bot-label automation."
+}

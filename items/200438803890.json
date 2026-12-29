@@ -1,0 +1,26 @@
+{
+ "cat": "build_test",
+ "for_who": "C++ contributors to Sunshine, including Windows MSYS2 UCRT64 builds",
+ "hardware": "AGENTS.md · C++ · 5.4 KB",
+ "id": "200438803890",
+ "install": "uv run --locked lb-update-clang-format",
+ "language": "C++",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No direct GoogleTest includes, non-English localization edits, decorative separator comments, or dedicated build-system test projects.",
+ "name": "SunshineStream/Sunshine",
+ "platforms": [
+  "Windows"
+ ],
+ "pushed": "2026-12-28",
+ "rule_bytes": 5512,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 45386,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/SunshineStream/Sunshine",
+ "users": 1,
+ "what": "Requires gtest regression tests through a shared header, targeting full coverage of changed code, plus Doxygen documentation and clang-format compliance."
+}

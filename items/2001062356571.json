@@ -1,0 +1,28 @@
+{
+ "cat": "safety",
+ "for_who": "Shell and Go maintainers of macOS cleanup tools that delete user files.",
+ "hardware": "AGENTS.md · Shell · 22.1 KB",
+ "id": "2001062356571",
+ "install": "MOLE_TEST_NO_AUTH=1 ./scripts/test.sh",
+ "language": "Shell",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No unannotated raw deletes, protected system path changes, published tag history rewrites, AI commit attribution, or unconfirmed user-facing changes and release channels.",
+ "name": "tw93/Mole",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-28",
+ "rule_bytes": 22644,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 78974,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/tw93/Mole",
+ "users": 1,
+ "what": "Requires deletions to go through shared safe helpers, protects system paths, mandates dry-run and no-auth test modes, and sets sudo, logging and release safeguards."
+}

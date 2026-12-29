@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "TypeScript Yarn monorepo contributors working on Backstage packages and plugins",
+ "hardware": "AGENTS.md · TypeScript · 8.7 KB",
+ "id": "200236095576",
+ "install": "yarn tsc",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No builds, releases or changeset CLI; no weakening lint or type rules to hide errors; no release note edits unless asked; keep existing copyright years.",
+ "name": "backstage/backstage",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 8958,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 35118,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/backstage/backstage",
+ "users": 1,
+ "what": "Sets changeset, version-bump, documentation and pull request template rules for a Yarn monorepo, plus path-scoped test, type-check and API report commands."
+}

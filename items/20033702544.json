@@ -1,0 +1,27 @@
+{
+ "cat": "workflow",
+ "for_who": "Coding agents contributing to the Dash Python and React framework.",
+ "hardware": "CLAUDE.md + AGENTS.md · Python · 6.0 KB",
+ "id": "20033702544",
+ "install": "",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No hand edits to generated component code, no agent-posted comments, no full integration suite runs, no unverified test claims, no unseen visible-change pull requests.",
+ "name": "plotly/dash",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-28",
+ "rule_bytes": 6105,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 24555,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/plotly/dash",
+ "users": 2,
+ "what": "Requires labeled issues before pull requests, human review and human-written replies, dev or next branch targeting, CHANGELOG entries, and failing-first dash_duo tests."
+}

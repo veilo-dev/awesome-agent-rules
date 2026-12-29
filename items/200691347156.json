@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to a Django and Vue AI agent platform with RAG",
+ "hardware": "AGENTS.md · Python · 5.4 KB",
+ "id": "200691347156",
+ "install": "npm run type-check",
+ "language": "Python",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "Keep test package init files free of test imports; keep shared fixtures out of test modules; keep tool-specific instruction files small.",
+ "name": "1Panel-dev/MaxKB",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 5538,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 23741,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/1Panel-dev/MaxKB",
+ "users": 1,
+ "what": "Requires ESLint and type checks for frontend changes, lays out Django and Vue directories, and sets per-app backend test layout with Ruff line length 120."
+}

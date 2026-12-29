@@ -1,0 +1,27 @@
+{
+ "cat": "architecture",
+ "for_who": "Maintainers of data-driven awesome lists using plain Node.js scripts and a companion site",
+ "hardware": "CLAUDE.md + AGENTS.md · JavaScript · 5.4 KB",
+ "id": "2001260652867",
+ "install": "node scripts/validate-data.mjs",
+ "language": "JavaScript",
+ "license": "CC-BY-4.0",
+ "license_kind": "permissive",
+ "limits": "No hand edits to generated README blocks; no duplicate entries or bulk reordering; keep uncommitted local changes; never record the Notion token anywhere.",
+ "name": "laoma528/awesome-zhuiju-free",
+ "platforms": [
+  "Windows"
+ ],
+ "pushed": "2026-12-28",
+ "rule_bytes": 5540,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 19247,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/laoma528/awesome-zhuiju-free",
+ "users": 2,
+ "what": "Maps a resource list where one JSON file feeds generated README sections, sets data schema constraints, and requires syncing featured entries with the zhuiju.me site."
+}

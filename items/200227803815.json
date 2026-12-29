@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors to Semgrep CE's OCaml engine and Python CLI monorepo.",
+ "hardware": "AGENTS.md · C · 12.5 KB",
+ "id": "200227803815",
+ "install": "make test",
+ "language": "C",
+ "license": "LGPL-2.1",
+ "license_kind": "copyleft",
+ "limits": "No direct dune builds or tests, skipping commit hooks, agent-written PR descriptions, mentions of Pro code, or new tests in the legacy taint directory.",
+ "name": "semgrep/semgrep",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 12771,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 18473,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/semgrep/semgrep",
+ "users": 1,
+ "what": "Requires Makefile-based builds and tests, small stacked pull requests with human-written descriptions, changelog entries, pytest speed markers, and no proprietary-code references."
+}

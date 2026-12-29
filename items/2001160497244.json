@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Java 25 and Quarkus contributors building AWS-compatible emulator services.",
+ "hardware": "AGENTS.md · Java · 29.9 KB",
+ "id": "2001160497244",
+ "install": "./mvnw test",
+ "language": "Java",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No custom endpoint shapes, convenience format changes, unrequested broad refactors, direct storage instantiation, hardcoded partition literals, empty catch blocks or latest image tags.",
+ "name": "floci-io/floci",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 30594,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 32691,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/floci-io/floci",
+ "users": 1,
+ "what": "Maps the layers, AWS wire protocols and storage factory of a Java AWS emulator, with steps for adding services and CloudFormation types and partition-literal checks."
+}

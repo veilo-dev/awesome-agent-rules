@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to PR-Agent, a Python AI pull request reviewer spanning several git providers.",
+ "hardware": "AGENTS.md · Python · 15.2 KB",
+ "id": "200662766482",
+ "install": "PYTHONPATH=. uv run pytest tests/unittest -v",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No committed secrets or global reformatting; maintainer approval to delete or rename config, prompt or workflow files; ask before adding dependencies or changing workflows.",
+ "name": "The-PR-Agent/pr-agent",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 15518,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 17252,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/The-PR-Agent/pr-agent",
+ "users": 1,
+ "what": "Maps PR-Agent's command dispatch, prompt, settings and git provider layers, with rules on capability checks, config synchronisation, linting and tests."
+}

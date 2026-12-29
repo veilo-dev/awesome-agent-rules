@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "Contributors and coding agents changing Spring Framework's Java and Gradle codebase.",
+ "hardware": "AGENTS.md · Java · 5.3 KB",
+ "id": "2001148753",
+ "install": "./gradlew :spring-webmvc:test",
+ "language": "Java",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No public PRs or issues for security fixes, no suppressing NullAway errors, no wildcard imports, no var in production code, no console printing.",
+ "name": "spring-projects/spring-framework",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 5412,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 60391,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/spring-projects/spring-framework",
+ "users": 1,
+ "what": "Requires stopping before patching potential security flaws, running module-level Gradle checks, and following detailed Java style, test and commit conventions."
+}

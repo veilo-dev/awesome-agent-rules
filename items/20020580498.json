@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "Kubernetes contributors using coding agents in this Go codebase.",
+ "hardware": "AGENTS.md · Go · 1.8 KB",
+ "id": "20020580498",
+ "install": "make verify",
+ "language": "Go",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No hand edits to generated files, no go mod tidy, no staging imports of the main module, no mentions, issue-closing keywords or co-author trailers in commits.",
+ "name": "kubernetes/kubernetes",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 1885,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 127810,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/kubernetes/kubernetes",
+ "users": 1,
+ "what": "Forbids hand-editing generated files and Go module files, requires license headers, keeps staging as the source for k8s.io modules, and sets commit and AI-disclosure rules."
+}

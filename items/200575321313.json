@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors and coding agents working on a Python bot platform with plugins and WebUI.",
+ "hardware": "AGENTS.md · Python · 20.4 KB",
+ "id": "200575321313",
+ "install": "uv run pytest tests/unit_tests -q",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No edits to legacy platform sources or archived repos, no upward layer imports, no database access from HTTP controllers, no silent no-ops, no side channels bypassing grants.",
+ "name": "langbot-app/LangBot",
+ "platforms": [
+  "Linux"
+ ],
+ "pushed": "2026-12-28",
+ "rule_bytes": 20895,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 26864,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/langbot-app/LangBot",
+ "users": 1,
+ "what": "Maps the LangBot monorepo and sets backend layer directions, storage boundaries, a unified operation API, adapter event standards and pre-merge cross-component acceptance checks."
+}

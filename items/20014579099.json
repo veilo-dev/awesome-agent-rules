@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Coding agents and their supervisors contributing to the plotly.py Python library.",
+ "hardware": "AGENTS.md · Python · 3.6 KB",
+ "id": "20014579099",
+ "install": "",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No hand edits to generated graph object or validator code, no agent-posted comments or replies, no unverified test claims, no visual-change PRs without seeing figures.",
+ "name": "plotly/plotly.py",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 3637,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 19000,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/plotly/plotly.py",
+ "users": 1,
+ "what": "Requires ready-labelled issues before pull requests, human code review, changelog entries, Ruff formatting and affected pytest runs, and forbids editing generated code."
+}

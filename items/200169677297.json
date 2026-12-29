@@ -1,0 +1,28 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors and agents working on the V compiler, standard library and tools",
+ "hardware": "AGENTS.md · V · 11.3 KB",
+ "id": "200169677297",
+ "install": "./vnew -silent test vlib/v/",
+ "language": "V",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No self-rebuilding over the working compiler, hiding test failures, or parsing C headers; ask before force pushes, large refactors, the full test suite, or editing CI.",
+ "name": "vlang/v",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-28",
+ "rule_bytes": 11608,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 38308,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/vlang/v",
+ "users": 1,
+ "what": "Requires building a separate ./vnew compiler, running scope-specific tests and formatting checks, and guarding compiler efficiency in V compiler and standard library changes."
+}

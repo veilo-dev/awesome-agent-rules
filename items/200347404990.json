@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "JavaScript project contributors using coding agents with GitNexus code analysis",
+ "hardware": "AGENTS.md · JavaScript · 3.3 KB",
+ "id": "200347404990",
+ "install": "npm run prettier:check",
+ "language": "JavaScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No symbol edits without impact analysis, no ignoring high-risk warnings, no find-and-replace renames, no commits without change detection or passing format checks.",
+ "name": "whyour/qinglong",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 3341,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 20212,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/whyour/qinglong",
+ "users": 1,
+ "what": "Requires Prettier formatting and checks after code edits, plus GitNexus impact analysis before editing symbols and change detection before commits."
+}

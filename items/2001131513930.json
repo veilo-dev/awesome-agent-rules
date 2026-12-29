@@ -1,0 +1,28 @@
+{
+ "cat": "workflow",
+ "for_who": "Python, FastAPI, React and Electron projects with AI-assisted PR review",
+ "hardware": "AGENTS.md · Python · 12.3 KB",
+ "id": "2001131513930",
+ "install": "python -m pytest -m \"not network\"",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No unconfirmed commits, tags or pushes; no hardcoded secrets, models or ports; no worktrees inside the repository; no AI-made human-verification declarations.",
+ "name": "ZhuLinsen/daily_stock_analysis",
+ "platforms": [
+  "macOS",
+  "Windows",
+  "Web"
+ ],
+ "pushed": "2026-12-28",
+ "rule_bytes": 12561,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 78693,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+ "users": 1,
+ "what": "Requires baseline refresh before PR or issue analysis, human-verified PR declarations, listed merge blockers, synced config docs, and a CI verification matrix."
+}

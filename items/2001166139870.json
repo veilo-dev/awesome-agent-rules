@@ -1,0 +1,26 @@
+{
+ "cat": "build_test",
+ "for_who": "Rust workspace developers adding API endpoints, config fields or dashboard features to OpenFang",
+ "hardware": "CLAUDE.md · Rust · 4.8 KB",
+ "id": "2001166139870",
+ "install": "cargo clippy --workspace --all-targets -- -D warnings",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Do not modify the openfang-cli crate, which the user is actively building. Unit tests alone do not count as sufficient verification.",
+ "name": "RightNow-AI/openfang",
+ "platforms": [
+  "Windows"
+ ],
+ "pushed": "2026-12-28",
+ "rule_bytes": 4936,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 18295,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/RightNow-AI/openfang",
+ "users": 1,
+ "what": "Requires workspace build, tests, warning-free clippy, and live daemon tests of new endpoints, including real LLM calls and budget tracking checks."
+}

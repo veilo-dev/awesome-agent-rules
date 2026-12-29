@@ -1,0 +1,25 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors to a TypeScript Nx monorepo building AI agent frontends and runtimes.",
+ "hardware": "CLAUDE.md + AGENTS.md · TypeScript · 14.2 KB",
+ "id": "200655515393",
+ "install": "",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No changeset files, manual version or changelog edits, recreating the old docs tree, hand-editing generated showcase data, or dispatching the promote workflow for docs-only changes.",
+ "name": "CopilotKit/CopilotKit",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 14572,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 39399,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/CopilotKit/CopilotKit",
+ "users": 2,
+ "what": "Requires Nx-run tasks, git worktrees based on freshly fetched remote main, frequent pushed commits, commit-driven releases, and docs authored under showcase/shell-docs."
+}

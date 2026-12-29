@@ -1,0 +1,26 @@
+{
+ "cat": "safety",
+ "for_who": "Contributors to a Windows C++ sandbox with kernel driver, services and Qt UI",
+ "hardware": "AGENTS.md · C++ · 7.9 KB",
+ "id": "200254327261",
+ "install": "",
+ "language": "C++",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No unrequested commits, branch changes, resets, cleans or pushes; no altering license headers, public vulnerability disclosure, mixed-change pull requests, or undocumented loosening of isolation.",
+ "name": "sandboxie-plus/Sandboxie",
+ "platforms": [
+  "Windows"
+ ],
+ "pushed": "2026-12-28",
+ "rule_bytes": 8132,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 20400,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/sandboxie-plus/Sandboxie",
+ "users": 1,
+ "what": "Requires minimal patches in the kernel driver and core, untrusted-input validation, preserved INI and IPC formats, and explicit user requests before any Git write operation."
+}

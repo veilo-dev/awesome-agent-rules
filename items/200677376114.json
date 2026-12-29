@@ -1,0 +1,27 @@
+{
+ "cat": "workflow",
+ "for_who": "Kotlin Multiplatform music client contributors on Android, desktop and iOS.",
+ "hardware": "AGENTS.md · Kotlin · 13.9 KB",
+ "id": "200677376114",
+ "install": "ktlint --format",
+ "language": "Kotlin",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No force pushes to main, version bumps, hardcoded UI text or locale fallbacks, manual translation file edits, rejected features or protobuf submodule changes.",
+ "name": "MetrolistGroup/Metrolist",
+ "platforms": [
+  "iOS",
+  "Android"
+ ],
+ "pushed": "2026-12-28",
+ "rule_bytes": 14279,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 16597,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/MetrolistGroup/Metrolist",
+ "users": 1,
+ "what": "Requires one task per pull request, Conventional Commits, AI model disclosure, a deliberately small test suite, localized string resources and a list of rejected features."
+}

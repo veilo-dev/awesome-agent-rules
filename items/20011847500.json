@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors using AI agents on an MIT-licensed Rust reimplementation of GNU coreutils.",
+ "hardware": "AGENTS.md · Rust · 2.5 KB",
+ "id": "20011847500",
+ "install": "",
+ "language": "Rust",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No reading or copying GNU code; no merge without tests; no replacement PRs; no verbose generated descriptions; reviewer replies must not be agent-written.",
+ "name": "uutils/coreutils",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 2603,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 24541,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/uutils/coreutils",
+ "users": 1,
+ "what": "Requires an existing-issue search, tests for every fix or feature, short human-written PR descriptions, and forbids reading or copying GNU coreutils code."
+}

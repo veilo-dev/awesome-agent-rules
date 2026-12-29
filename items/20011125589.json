@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors using AI agents on Keycloak's Java and Maven codebase.",
+ "hardware": "AGENTS.md · Java · 3.8 KB",
+ "id": "20011125589",
+ "install": "",
+ "language": "Java",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No blank or public security issues, no new test or mocking frameworks, no new integration tests in testsuite/, no unrequested pull requests.",
+ "name": "keycloak/keycloak",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 3874,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 38725,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/keycloak/keycloak",
+ "users": 1,
+ "what": "Requires templated issues, signed-off commits, short draft pull requests only when asked, Spotless formatting, and targeted Maven module builds and tests."
+}

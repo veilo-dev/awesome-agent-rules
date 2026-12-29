@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "Python contributors using coding agents on pipenv, especially alongside other active agents.",
+ "hardware": "AGENTS.md · Python · 4.3 KB",
+ "id": "20079510167",
+ "install": "ruff check . && ruff format --check .",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No commits to main, force pushes, hand edits to vendored code, version file or changelog, hook bypassing, unapproved dependencies, or agents merging their own PRs.",
+ "name": "pypa/pipenv",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 4371,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 25015,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/pypa/pipenv",
+ "users": 1,
+ "what": "Forbids hand-editing vendored or release-owned files, requires ruff, pytest and pre-commit checks, news fragments, and model disclosure in agent-opened pull requests."
+}

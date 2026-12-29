@@ -1,0 +1,25 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors editing a Chinese Markdown book with Node-based build and check scripts.",
+ "hardware": "CLAUDE.md + AGENTS.md · HTML · 126.3 KB",
+ "id": "2001359648985",
+ "install": "node tools/sync-stats.mjs --check",
+ "language": "HTML",
+ "license": "CC-BY-4.0",
+ "license_kind": "permissive",
+ "limits": "No secondhand reposts or self-media sources, no invented DOIs or numbers, no bare or relative entry references, no ranking entries by value, no committed build artifacts.",
+ "name": "eternity4719/HowToLiveBetter",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 129323,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 80023,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/eternity4719/HowToLiveBetter",
+ "users": 2,
+ "what": "Sets evidence grading, citation, entry format, plain-language and cross-reference rules for a Chinese life-advice book, with scripts that check statistics and references."
+}

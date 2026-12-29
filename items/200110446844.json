@@ -1,0 +1,28 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to an Electron and Vue 3 TypeScript markdown editor monorepo",
+ "hardware": "AGENTS.md · TypeScript · 17.1 KB",
+ "id": "200110446844",
+ "install": "pnpm run lint && pnpm run typecheck",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No require() in renderer code, no state changes inside conditions, no comments restating code, no committed PR screenshots; PRs target develop, not main.",
+ "name": "marktext/marktext",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-28",
+ "rule_bytes": 17483,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 65265,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/marktext/marktext",
+ "users": 1,
+ "what": "Maps the pnpm monorepo and Electron process boundaries, keeps the renderer sandboxed with typed IPC, and requires lint and typecheck before commits."
+}

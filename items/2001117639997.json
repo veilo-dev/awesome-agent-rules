@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to the Agent Skills specification and its Mintlify documentation site.",
+ "hardware": "AGENTS.md · Python · 1.9 KB",
+ "id": "2001117639997",
+ "install": "",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Do not add speculative format requirements, treat implementation behaviour as normative, or change skills-ref/ unless the task explicitly scopes it.",
+ "name": "agentskills/agentskills",
+ "platforms": [],
+ "pushed": "2026-12-28",
+ "rule_bytes": 1960,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 28392,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/agentskills/agentskills",
+ "users": 1,
+ "what": "Sets the specification file as sole authority for the format, limits work on the demo reference library, and points contributors to CONTRIBUTING.md."
+}

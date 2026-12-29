@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to PGlite's TypeScript packages, PostgreSQL WASM backend and extensions.",
+ "hardware": "AGENTS.md · TypeScript · 2.0 KB",
+ "id": "200759893102",
+ "install": "",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Don't duplicate logic across layers or reimplement database behaviour in TypeScript; extension ports should avoid modifying core PGlite or PostgreSQL code where possible.",
+ "name": "electric-sql/pglite",
+ "platforms": [],
+ "pushed": "2026-12-27",
+ "rule_bytes": 2058,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 16480,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/electric-sql/pglite",
+ "users": 1,
+ "what": "Maps the boundary between the PostgreSQL backend submodule and the TypeScript packages, and says which layer should own each kind of change."
+}
