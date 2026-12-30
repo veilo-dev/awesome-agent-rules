@@ -10,7 +10,7 @@
 <img src="https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E4%BB%93%E5%BA%93-799-2dd4bf?style=flat-square&amp;labelColor=161b29" alt="收录仓库: 799">
 <img src="https://img.shields.io/badge/%E4%B8%A4%E7%A7%8D%E6%96%87%E4%BB%B6%E9%83%BD%E6%9C%89-71-fbbf24?style=flat-square&amp;labelColor=161b29" alt="两种文件都有: 71">
 <img src="https://img.shields.io/badge/%E6%9D%A5%E6%BA%90%E6%96%87%E4%BB%B6-%E6%AF%8F%E5%91%A8%E5%A4%8D%E6%9F%A5-38bdf8?style=flat-square&amp;labelColor=161b29" alt="来源文件: 每周复查">
-<img src="https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%A3%80%E6%9F%A5-2026--12--29-64748b?style=flat-square&amp;labelColor=161b29" alt="最近检查: 2026-12-29"><br>
+<img src="https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%A3%80%E6%9F%A5-2026--12--30-64748b?style=flat-square&amp;labelColor=161b29" alt="最近检查: 2026-12-30"><br>
 <a href="https://www.veilo.dev/resources/agent-rules"><img src="https://img.shields.io/badge/%E7%BD%91%E7%AB%99-%E5%9C%A8%E7%BA%BF%E7%AD%9B%E9%80%89-a78bfa?style=flat-square&amp;labelColor=161b29" alt="网站: 在线筛选"></a>
 <a href="https://www.veilo.dev/go/x?from=repo_rules_top"><img src="https://img.shields.io/badge/%E5%85%B3%E6%B3%A8-%40yanqingbuilds-0f1419?style=flat-square&amp;labelColor=161b29&amp;logo=x" alt="关注: @yanqingbuilds"></a>
 </p>
@@ -36,11 +36,9 @@ npx skills add veilo-dev/awesome-agent-rules
 - **来源文件：** 每个仓库的 CLAUDE.md 和 AGENTS.md 约每周重读一次
 - **每次检查：** 文件是否还在、内容有没有变化，以及仓库的许可证
 - **自动移除：** 已归档的仓库、长期没有推送的仓库，以及已删除的规则文件
-- **当前数据：** 规则版本与仓库信息截至 2026-12-29
+- **当前数据：** 规则版本与仓库信息截至 2026-12-30
 
-首份星数快照记录于 2026-12-29。之后刷新时，这里会显示星数变化和新收录的仓库。
-
-### ⭐ 星数最高的仓库
+### 🆕 2026-12-24 之后新收录
 
 <table>
 <tr>
@@ -58,18 +56,18 @@ npx skills add veilo-dev/awesome-agent-rules
 <sub>📄 AGENTS.md · TypeScript · 16.1 KB</sub></td>
 </tr>
 <tr>
-<td width="25%" valign="top"><a href="https://github.com/react/react"><img src="assets/previews/20010270250.png" width="190" alt="react/react 效果预览"></a><br>
-<a href="https://github.com/react/react"><b>react/react</b></a><br>
-<sub>📄 CLAUDE.md · JavaScript · 0.4 KB</sub></td>
 <td width="25%" valign="top"><a href="https://github.com/anomalyco/opencode"><img src="assets/previews/200975734319.png" width="190" alt="anomalyco/opencode 效果预览"></a><br>
 <a href="https://github.com/anomalyco/opencode"><b>anomalyco/opencode</b></a><br>
 <sub>📄 AGENTS.md · Rust · 21.0 KB</sub></td>
-<td width="25%" valign="top"><a href="https://github.com/firecrawl/firecrawl"><img src="assets/previews/200787076358.png" width="190" alt="firecrawl/firecrawl 效果预览"></a><br>
-<a href="https://github.com/firecrawl/firecrawl"><b>firecrawl/firecrawl</b></a><br>
-<sub>📄 CLAUDE.md + AGENTS.md · TypeScript · 3.1 KB</sub></td>
 <td width="25%" valign="top"><a href="https://github.com/DietrichGebert/ponytail"><img src="assets/previews/2001266797999.png" width="190" alt="DietrichGebert/ponytail 效果预览"></a><br>
 <a href="https://github.com/DietrichGebert/ponytail"><b>DietrichGebert/ponytail</b></a><br>
 <sub>📄 AGENTS.md · JavaScript · 2.7 KB</sub></td>
+<td width="25%" valign="top"><a href="https://github.com/stablyai/orca"><img src="assets/previews/2001183888342.png" width="190" alt="stablyai/orca 效果预览"></a><br>
+<a href="https://github.com/stablyai/orca"><b>stablyai/orca</b></a><br>
+<sub>📄 AGENTS.md · TypeScript · 5.5 KB</sub></td>
+<td width="25%" valign="top"><a href="https://github.com/ultraworkers/claw-code"><img src="assets/previews/2001197021090.png" width="190" alt="ultraworkers/claw-code 效果预览"></a><br>
+<a href="https://github.com/ultraworkers/claw-code"><b>ultraworkers/claw-code</b></a><br>
+<sub>📄 CLAUDE.md + AGENTS.md · Rust · 7.3 KB</sub></td>
 </tr>
 </table>
 

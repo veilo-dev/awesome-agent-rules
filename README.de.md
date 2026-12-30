@@ -10,7 +10,7 @@
 <img src="https://img.shields.io/badge/Repositorys-799-2dd4bf?style=flat-square&amp;labelColor=161b29" alt="Repositorys: 799">
 <img src="https://img.shields.io/badge/mit%20beiden%20Dateien-71-fbbf24?style=flat-square&amp;labelColor=161b29" alt="mit beiden Dateien: 71">
 <img src="https://img.shields.io/badge/Quelldateien-w%C3%B6chentlich%20gepr%C3%BCft-38bdf8?style=flat-square&amp;labelColor=161b29" alt="Quelldateien: wöchentlich geprüft">
-<img src="https://img.shields.io/badge/zuletzt%20gepr%C3%BCft-2026--12--29-64748b?style=flat-square&amp;labelColor=161b29" alt="zuletzt geprüft: 2026-12-29"><br>
+<img src="https://img.shields.io/badge/zuletzt%20gepr%C3%BCft-2026--12--30-64748b?style=flat-square&amp;labelColor=161b29" alt="zuletzt geprüft: 2026-12-30"><br>
 <a href="https://www.veilo.dev/resources/agent-rules"><img src="https://img.shields.io/badge/Website-suchen%20und%20filtern-a78bfa?style=flat-square&amp;labelColor=161b29" alt="Website: suchen und filtern"></a>
 <a href="https://www.veilo.dev/go/x?from=repo_rules_top"><img src="https://img.shields.io/badge/folgen-%40yanqingbuilds-0f1419?style=flat-square&amp;labelColor=161b29&amp;logo=x" alt="folgen: @yanqingbuilds"></a>
 </p>
@@ -36,11 +36,9 @@ npx skills add veilo-dev/awesome-agent-rules
 - **Quelldateien:** CLAUDE.md und AGENTS.md jedes Repositorys werden etwa einmal pro Woche neu gelesen
 - **Geprüft wird jedes Mal:** ob die Dateien noch vorhanden sind, ob sich ihr Inhalt geändert hat und welche Lizenz gilt
 - **Automatisch entfernt:** archivierte Repositorys, Repositorys ohne aktuelle Pushes und gelöschte Regeldateien
-- **Aktueller Stand:** Regeln und Repository-Daten vom 2026-12-29
+- **Aktueller Stand:** Regeln und Repository-Daten vom 2026-12-30
 
-Der erste Sterne-Stand wurde am 2026-12-29 erfasst. Veränderungen und Neuzugänge erscheinen hier nach einem späteren Update.
-
-### ⭐ Repositorys mit den meisten Sternen
+### 🆕 Neu aufgenommen seit 2026-12-24
 
 <table>
 <tr>
@@ -58,18 +56,18 @@ Der erste Sterne-Stand wurde am 2026-12-29 erfasst. Veränderungen und Neuzugän
 <sub>📄 AGENTS.md · TypeScript · 16.1 KB</sub></td>
 </tr>
 <tr>
-<td width="25%" valign="top"><a href="https://github.com/react/react"><img src="assets/previews/20010270250.png" width="190" alt="Vorschau von react/react"></a><br>
-<a href="https://github.com/react/react"><b>react/react</b></a><br>
-<sub>📄 CLAUDE.md · JavaScript · 0.4 KB</sub></td>
 <td width="25%" valign="top"><a href="https://github.com/anomalyco/opencode"><img src="assets/previews/200975734319.png" width="190" alt="Vorschau von anomalyco/opencode"></a><br>
 <a href="https://github.com/anomalyco/opencode"><b>anomalyco/opencode</b></a><br>
 <sub>📄 AGENTS.md · Rust · 21.0 KB</sub></td>
-<td width="25%" valign="top"><a href="https://github.com/firecrawl/firecrawl"><img src="assets/previews/200787076358.png" width="190" alt="Vorschau von firecrawl/firecrawl"></a><br>
-<a href="https://github.com/firecrawl/firecrawl"><b>firecrawl/firecrawl</b></a><br>
-<sub>📄 CLAUDE.md + AGENTS.md · TypeScript · 3.1 KB</sub></td>
 <td width="25%" valign="top"><a href="https://github.com/DietrichGebert/ponytail"><img src="assets/previews/2001266797999.png" width="190" alt="Vorschau von DietrichGebert/ponytail"></a><br>
 <a href="https://github.com/DietrichGebert/ponytail"><b>DietrichGebert/ponytail</b></a><br>
 <sub>📄 AGENTS.md · JavaScript · 2.7 KB</sub></td>
+<td width="25%" valign="top"><a href="https://github.com/stablyai/orca"><img src="assets/previews/2001183888342.png" width="190" alt="Vorschau von stablyai/orca"></a><br>
+<a href="https://github.com/stablyai/orca"><b>stablyai/orca</b></a><br>
+<sub>📄 AGENTS.md · TypeScript · 5.5 KB</sub></td>
+<td width="25%" valign="top"><a href="https://github.com/ultraworkers/claw-code"><img src="assets/previews/2001197021090.png" width="190" alt="Vorschau von ultraworkers/claw-code"></a><br>
+<a href="https://github.com/ultraworkers/claw-code"><b>ultraworkers/claw-code</b></a><br>
+<sub>📄 CLAUDE.md + AGENTS.md · Rust · 7.3 KB</sub></td>
 </tr>
 </table>
 
