@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "C++ speech library contributors maintaining multi-language bindings and cross-platform builds",
+ "hardware": "CLAUDE.md · C++ · 9.0 KB",
+ "id": "200531380835",
+ "install": "./scripts/check_style_cpplint.sh 1",
+ "language": "C++",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No unrequested commits or pushes, no staging unrelated files or generated HTML, no unsupported C# features, no claiming lint proves style compliance.",
+ "name": "k2-fsa/sherpa-onnx",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 9192,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 16853,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/k2-fsa/sherpa-onnx",
+ "users": 1,
+ "what": "Requires API and feature changes to update every affected language binding, model registration and build list, plus C++ style, lint and documentation checks."
+}

@@ -1,0 +1,31 @@
+{
+ "cat": "safety",
+ "for_who": "Contributors and AI agents on a local-first Electron, Python and native mobile voice app.",
+ "hardware": "CLAUDE.md + AGENTS.md · Python · 39.5 KB",
+ "id": "2001206390571",
+ "install": "",
+ "language": "Python",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No Tauri restoration, default-on telemetry or crash dumps, AI attribution in commits, release candidates, unreviewed merges, or cloud calls without explicit user consent.",
+ "name": "debpalash/VoiceStudio",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows",
+  "iOS",
+  "Android"
+ ],
+ "pushed": "2026-12-29",
+ "rule_bytes": 40428,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 135028,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/debpalash/VoiceStudio",
+ "users": 2,
+ "what": "Forbids reviving the Tauri shell, hardcoded CJK UI text and un-consented network calls; sets version lockstep, mobile parity, changelog, docs-sync and merge-review rules."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a TypeScript agent-memory server with MCP tools and REST endpoints",
+ "hardware": "AGENTS.md · TypeScript · 9.8 KB",
+ "id": "2001166408297",
+ "install": "npm run typecheck",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No bypassing iii-engine with standalone storage, no hand-editing synced counts, versions or generated diagrams, no forwarding raw request bodies, no comments explaining what code does.",
+ "name": "rohitg00/agentmemory",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 10021,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 31095,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/rohitg00/agentmemory",
+ "users": 1,
+ "what": "Requires all work to go through iii-engine functions and triggers, lists files to update for new tools or endpoints, and sets pre-commit build, docs-sync and test gates."
+}

@@ -1,0 +1,26 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors and coding agents changing the Hallmark design skill and its Node scripts.",
+ "hardware": "AGENTS.md · CSS · 3.9 KB",
+ "id": "2001222917575",
+ "install": "node --test skills/hallmark/scripts/*.test.mjs skills/hallmark/scripts/fixtures/*/*.test.mjs",
+ "language": "CSS",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No new dependencies, package or lockfile edits, CI workflow changes, unrelated refactors, em or en dashes, or committed notes and plans.",
+ "name": "Nutlope/hallmark",
+ "platforms": [
+  "Windows"
+ ],
+ "pushed": "2026-12-29",
+ "rule_bytes": 3947,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 72486,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/Nutlope/hallmark",
+ "users": 1,
+ "what": "Requires reference, theme and Node test checks to pass, a failing-first test for fixes, matching gate tiers, and one change per pull request."
+}

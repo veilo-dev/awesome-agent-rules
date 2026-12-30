@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "TypeScript desktop app teams with separate main and renderer processes, using Bun",
+ "hardware": "AGENTS.md · TypeScript · 7.6 KB",
+ "id": "2001033778670",
+ "install": "bun run test",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No DOM in main or Node APIs in renderer, no any, hardcoded colors or UI strings, raw interactive HTML, AI signatures, or unrequested pushes.",
+ "name": "iOfficeAI/AionUi",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 7768,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 35007,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/iOfficeAI/AionUi",
+ "users": 1,
+ "what": "Separates main and renderer process code with an IPC bridge, and requires passing type checks and tests, i18n keys and Arco UI components."
+}

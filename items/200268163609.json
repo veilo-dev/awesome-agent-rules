@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to Qdrant's Rust vector search engine, including AI-assisted pull requests",
+ "hardware": "CLAUDE.md · Rust · 5.5 KB",
+ "id": "200268163609",
+ "install": "cargo clippy --workspace --all-targets -- -D warnings",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No hand edits to openapi.json or the generated edge crate; PRs avoid the release-only master branch; no transmute helpers, wildcard match arms or default struct filling.",
+ "name": "qdrant/qdrant",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 5589,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 36174,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/qdrant/qdrant",
+ "users": 1,
+ "what": "Maps Qdrant's layers from API handlers down to segments, and sets lint gates, multi-step API change procedures and defensive Rust conventions."
+}

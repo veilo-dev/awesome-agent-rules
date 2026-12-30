@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to an Electron desktop host that wraps a Harness runtime and plugins",
+ "hardware": "AGENTS.md · JavaScript · 14.4 KB",
+ "id": "2001333165619",
+ "install": "npm run typecheck",
+ "language": "JavaScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No separate agent runtime or frontend, no competing lockfiles, no secrets in logs or fixtures, no bypassing strict typing, no resetting user profiles as default troubleshooting.",
+ "name": "dataelement/dsh-desktop",
+ "platforms": [
+  "Windows"
+ ],
+ "pushed": "2026-12-29",
+ "rule_bytes": 14737,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 19031,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/dataelement/dsh-desktop",
+ "users": 1,
+ "what": "Maps Electron process boundaries, profile and plugin resolution, and backend-to-client loading stages, with required regression tests and typecheck before delivery."
+}

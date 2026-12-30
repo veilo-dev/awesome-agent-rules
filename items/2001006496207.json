@@ -1,0 +1,25 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to a Python CLI and pytest plugin that extends Claude Code",
+ "hardware": "CLAUDE.md + AGENTS.md · Python · 15.5 KB",
+ "id": "2001006496207",
+ "install": "uv run pytest",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No direct pip install, python -m or direct script runs; adjust coverage configuration rather than skipping logic.",
+ "name": "SuperClaude-Org/SuperClaude_Framework",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 15842,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 24029,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/SuperClaude-Org/SuperClaude_Framework",
+ "users": 2,
+ "what": "Requires UV for all Python operations, sets Make targets for tests and Ruff linting, and maps the package, agent and test directories."
+}

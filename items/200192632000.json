@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Go contributors to the Dapr runtime, sidecar and control plane services",
+ "hardware": "AGENTS.md · Go · 8.3 KB",
+ "id": "200192632000",
+ "install": "go test -tags=unit,allcomponents ./pkg/actors/...",
+ "language": "Go",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No hand-editing generated files (one CRD section excepted), committing uncommented local module replacements, concurrent test suites, unrelated refactors, or public security vulnerability reports.",
+ "name": "dapr/dapr",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 8464,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 26267,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/dapr/dapr",
+ "users": 1,
+ "what": "Requires tests for every code change, tagged unit runs, focused integration suites, linting before pushes, regenerated code after schema changes, and signed-off commits."
+}

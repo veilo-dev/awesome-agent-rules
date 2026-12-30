@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Teams coordinating several coding agents on pull reviews in open-source TypeScript projects.",
+ "hardware": "AGENTS.md · TypeScript · 8.0 KB",
+ "id": "20057602001",
+ "install": "",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No merging without authorization and passed gates, no force pushes on memory, no storing secrets, no repeating actions with unknown outcomes.",
+ "name": "wechaty/wechaty",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 8222,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 23673,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/wechaty/wechaty",
+ "users": 1,
+ "what": "Requires coding agents to follow task-specific rule files, record native pull request reviews, pass merge gates, and write only to permitted shared-memory locations."
+}

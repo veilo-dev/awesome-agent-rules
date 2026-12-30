@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": ".NET Clean Architecture teams using the template or solutions generated from it",
+ "hardware": "AGENTS.md · C# · 7.0 KB",
+ "id": "200213460285",
+ "install": "",
+ "language": "C#",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No outward dependencies from Domain or Application; no generic repository over EF Core; no committed secrets or build artifacts; no editing generated output; no new warnings.",
+ "name": "jasontaylordev/CleanArchitecture",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 7144,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 20774,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/jasontaylordev/CleanArchitecture",
+ "users": 1,
+ "what": "Maps inward-only layer dependencies across Domain, Application, Infrastructure and Web, with CQRS feature folders, ADR requirements, template directive handling and test placement."
+}

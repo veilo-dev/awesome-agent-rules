@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Kodi contributors using AI agents on C++ changes and code reviews.",
+ "hardware": "AGENTS.md · C++ · 4.9 KB",
+ "id": "2001217614",
+ "install": "",
+ "language": "C++",
+ "license": "GPL-2.0",
+ "license_kind": "copyleft",
+ "limits": "No unrelated cleanup or refactors, speculative hardening, rewriting existing human comments without need, or optional review suggestions unless asked.",
+ "name": "xbmc/xbmc",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 5010,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 21663,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/xbmc/xbmc",
+ "users": 1,
+ "what": "Requires narrowly scoped changes, concise comments and commit messages wrapped at 76 columns, blocker-only reviews, and low-risk fixes during release stabilization."
+}

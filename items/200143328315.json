@@ -1,0 +1,27 @@
+{
+ "cat": "workflow",
+ "for_who": "Developers working across a multi-repo submodule platform with Electron and FastAPI apps.",
+ "hardware": "CLAUDE.md · Makefile · 7.3 KB",
+ "id": "200143328315",
+ "install": "",
+ "language": "Makefile",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Push inside a submodule before updating its parent pointer; restore the git dependency source before pushing; flushing local installs irreversibly erases conversations and provider keys.",
+ "name": "mindsdb/mindshub",
+ "platforms": [
+  "macOS",
+  "Web"
+ ],
+ "pushed": "2026-12-29",
+ "rule_bytes": 7452,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 39919,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/mindsdb/mindshub",
+ "users": 1,
+ "what": "Sets a four-submodule workflow: choose refs in dev.env, push submodule commits first, bump parent pins deliberately with make pin, and keep server refs matched."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Solidity library contributors preserving compatibility for downstream inheritors and upgradeable proxies",
+ "hardware": "CLAUDE.md · Solidity · 10.2 KB",
+ "id": "20064700934",
+ "install": "npm run lint && npm test",
+ "language": "Solidity",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No hand-editing generated files or release version headers, no breaking public APIs or storage layouts, no unapproved dependencies, no security assessments or invented bounty claims.",
+ "name": "OpenZeppelin/openzeppelin-contracts",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 10493,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 27402,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+ "users": 1,
+ "what": "Maps the Solidity library's directories and requires backward-compatible APIs and storage layouts, template-driven code generation, script-selected pragmas and inheritance-order checks."
+}

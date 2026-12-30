@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Open-source maintainers limiting AI agent activity on GitHub, especially C++ projects like LightGBM.",
+ "hardware": "AGENTS.md · C++ · 1.0 KB",
+ "id": "20064991887",
+ "install": "",
+ "language": "C++",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No agent-posted comments, reviews, issues or pull requests; users write PR titles and descriptions; agent-written description text must be labelled as AI.",
+ "name": "lightgbm-org/LightGBM",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 1056,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 19123,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/lightgbm-org/LightGBM",
+ "users": 1,
+ "what": "Forbids agents from posting comments, reviews, issues or pull requests for users, and requires reading contribution guidelines before touching GitHub or a clone."
+}

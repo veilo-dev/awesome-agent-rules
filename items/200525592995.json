@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Python and web AI image-generation codebases where agents delegate and review work",
+ "hardware": "AGENTS.md · Python · 9.1 KB",
+ "id": "200525592995",
+ "install": "uv sync --locked --extra test",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No npm or yarn, no weakening gates to pass, no committing planning notes, no stashing or resetting shared worktrees, no unrequested end-to-end runs or commits.",
+ "name": "invoke-ai/InvokeAI",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 9362,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 29478,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/invoke-ai/InvokeAI",
+ "users": 1,
+ "what": "Sets risk-based review tiers requiring up to three independent reviewers, routes edits to scoped AGENTS.md files, and keeps planning notes out of commits."
+}

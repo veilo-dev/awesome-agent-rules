@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Python and JavaScript monorepo shipping agent skills and plugins",
+ "hardware": "AGENTS.md · Python · 9.1 KB",
+ "id": "2001217522067",
+ "install": "scripts/test/test-global.sh",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No pushing main or writing release branches, no unapproved version bumps, no React in core, no cross-app imports, no retried flaky tests, no CAD files in Git.",
+ "name": "earthtojake/text-to-cad",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 9270,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 29315,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/earthtojake/text-to-cad",
+ "users": 1,
+ "what": "Maps the CAD skills, Python package and JavaScript apps, sets import boundaries between them, and requires scoped test scripts, release approval and source-only Git."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors and coding agents changing Scrapy's Python code, tests or docs",
+ "hardware": "AGENTS.md · Python · 4.8 KB",
+ "id": "200529502",
+ "install": "",
+ "language": "Python",
+ "license": "BSD-3-Clause",
+ "license_kind": "permissive",
+ "limits": "No rebasing, amending or force pushes after review; no editing release notes; no speculative abstractions; no real domains in tests; no module docstrings.",
+ "name": "scrapy/scrapy",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 4920,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 66008,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/scrapy/scrapy",
+ "users": 1,
+ "what": "Requires pre-commit, mypy, pylint and targeted tox tests before finishing, full coverage of added lines, and specific code, documentation and pull request conventions."
+}

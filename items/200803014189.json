@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "TypeScript authentication library contributors working in a pnpm monorepo across several runtimes",
+ "hardware": "AGENTS.md · TypeScript · 6.4 KB",
+ "id": "200803014189",
+ "install": "pnpm typecheck",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No npm, yarn or bun; no whole-monorepo test run; no `any` or classes; no separate auth clients in tests; no commits unless asked.",
+ "name": "better-auth/better-auth",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 6526,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 31196,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/better-auth/better-auth",
+ "users": 1,
+ "what": "Requires pnpm, targeted Vitest runs, passing typecheck and tests for every fix or feature, and runtime-agnostic TypeScript without classes or `any`."
+}

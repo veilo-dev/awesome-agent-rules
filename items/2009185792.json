@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to Apache ECharts or similar TypeScript charting library codebases.",
+ "hardware": "AGENTS.md · TypeScript · 4.4 KB",
+ "id": "2009185792",
+ "install": "npm run checktype",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Keep build and generated locale output out of non-release pull requests; treat security-sensitive browser APIs cautiously and document warnings where such behaviour is allowed.",
+ "name": "apache/echarts",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 4545,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 68035,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/apache/echarts",
+ "users": 1,
+ "what": "Maps source, export and bundle entry layout, separates generated outputs from source, and lists type, lint and test checks."
+}

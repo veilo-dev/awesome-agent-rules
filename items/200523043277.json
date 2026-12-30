@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors and coding agents working on Ruff or the ty type checker in Rust.",
+ "hardware": "AGENTS.md · Rust · 21.3 KB",
+ "id": "200523043277",
+ "install": "CARGO_BUILD_WARNINGS=deny cargo clippy --workspace --all-targets --all-features",
+ "language": "Rust",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No hand-editing snapshots, no competing pull requests without maintainer agreement, no function-local imports or test_ prefixes; avoid panics and unwraps.",
+ "name": "astral-sh/ruff",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 21802,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 52104,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/astral-sh/ruff",
+ "users": 1,
+ "what": "Requires nextest or cargo test runs with snapshot updates, Clippy with warnings denied, prek hooks, and regeneration after configuration, CLI or lint-rule changes."
+}

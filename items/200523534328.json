@@ -1,0 +1,26 @@
+{
+ "cat": "safety",
+ "for_who": "Contributors and agents working on an Android-first Flutter app with community translations.",
+ "hardware": "AGENTS.md · Dart · 4.8 KB",
+ "id": "200523534328",
+ "install": "",
+ "language": "Dart",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No version changes, copying large code, editing other locales, blanket staging, unrequested comments, tool footers, launching emulators, or unrequested pushes, PRs or issue comments.",
+ "name": "ImranR98/Obtainium",
+ "platforms": [
+  "Android"
+ ],
+ "pushed": "2026-12-29",
+ "rule_bytes": 4876,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 23018,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/ImranR98/Obtainium",
+ "users": 1,
+ "what": "Forbids version bumps, hand-edited non-English locales and blanket git staging; requires clean analyze, format, tests and live device verification for behavior changes."
+}

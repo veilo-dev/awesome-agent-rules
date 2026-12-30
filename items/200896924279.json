@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "Vue and TypeScript monorepo teams shipping web, Electron and mobile apps",
+ "hardware": "AGENTS.md · TypeScript · 20.8 KB",
+ "id": "200896924279",
+ "install": "pnpm test:run",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No private data in the repo, no `any`, no tsconfig edits to hide errors, no compatibility guards, no unconfirmed analytics events or unapproved history rewrites.",
+ "name": "moeru-ai/airi",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-29",
+ "rule_bytes": 21258,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 52569,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/moeru-ai/airi",
+ "users": 1,
+ "what": "Maps a pnpm monorepo's apps and packages, and sets module boundary, IPC, injection, feature flag, typecheck, test and private data rules."
+}

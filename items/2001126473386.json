@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a sandboxed Node.js/TypeScript status line plugin for Claude Code.",
+ "hardware": "CLAUDE.md · JavaScript · 5.7 KB",
+ "id": "2001126473386",
+ "install": "npm test && npm run typecheck",
+ "language": "JavaScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Logic cannot modify owner files or write code it later runs; never edit or delete corpus fixtures; sanitize untrusted text; keep launcher stubs and version fields.",
+ "name": "jarrodwatts/claude-hud",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 5849,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 29440,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/jarrodwatts/claude-hud",
+ "users": 1,
+ "what": "Maps a capability split between caged logic in src/ and owner-controlled files, with a pure render pipeline, golden-output tests and append-only fixtures."
+}

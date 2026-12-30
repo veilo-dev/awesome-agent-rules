@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors and agents changing TiDB's Go distributed SQL database code.",
+ "hardware": "AGENTS.md · Go · 14.5 KB",
+ "id": "20041986369",
+ "install": "make lint",
+ "language": "Go",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No hand-editing generated code, logging secrets, importing two banned error packages, unrequested slow Bazel lint, or unrelated refactors.",
+ "name": "pingcap/tidb",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 14831,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 40889,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/pingcap/tidb",
+ "users": 1,
+ "what": "Requires Bazel preparation triggers, change-scoped validation per TiDB subsystem, failpoint handling, regression tests for bug fixes, and lint before delivering code."
+}

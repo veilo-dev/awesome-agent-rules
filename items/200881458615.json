@@ -1,0 +1,29 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Python LLM browser agent built on Pydantic AI",
+ "hardware": "CLAUDE.md + AGENTS.md · Python · 6.4 KB",
+ "id": "200881458615",
+ "install": "uv run pytest tests/ci",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No paid API calls or cloud browsers in tests, no replacing model names, no feature demo files, no casual edits to the system prompt.",
+ "name": "browser-use/browser-use",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-29",
+ "rule_bytes": 6592,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 124258,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/browser-use/browser-use",
+ "users": 2,
+ "what": "Maps the Python browser agent's call path across modules and requires uv, pytest, ruff and pyright gates, with regression tests that avoid paid APIs."
+}

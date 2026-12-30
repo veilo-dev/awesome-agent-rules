@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to a Go backend and TypeScript React container management platform.",
+ "hardware": "CLAUDE.md · TypeScript · 2.5 KB",
+ "id": "20059239347",
+ "install": "pnpm typecheck",
+ "language": "TypeScript",
+ "license": "Zlib",
+ "license_kind": "permissive",
+ "limits": "",
+ "name": "portainer/portainer",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 2513,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 39068,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/portainer/portainer",
+ "users": 1,
+ "what": "Lists make and pnpm commands for building, testing, linting and type-checking, and points to separate frontend and Go backend guideline documents."
+}

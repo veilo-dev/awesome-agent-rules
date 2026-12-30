@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "Contributors to a Rime input method config with Lua, YAML and Chinese dictionaries.",
+ "hardware": "AGENTS.md · Lua · 4.9 KB",
+ "id": "200334110599",
+ "install": "make -C others/script/ lint",
+ "language": "Lua",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No file deletion, README edits, or changes to radical pinyin YAML and lua/search.lua; edit source files rather than main dictionaries or generated output.",
+ "name": "iDvel/rime-ice",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 5061,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 20896,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/iDvel/rime-ice",
+ "users": 1,
+ "what": "Forbids deleting files or editing README and upstream-synced radical files, routes dictionary entries to specific files, and requires build and lint validation."
+}

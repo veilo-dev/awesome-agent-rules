@@ -1,0 +1,26 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors using coding agents on a Python MLX server with macOS app.",
+ "hardware": "AGENTS.md · Python · 7.3 KB",
+ "id": "2001157171418",
+ "install": "python -m pytest",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No AI-written TL;DR, behaviour-switching environment variables, hidden exceptions, linter suppressions, unconfirmed fixes, unrelated cleanup, or skipped and loosened tests.",
+ "name": "jundot/omlx",
+ "platforms": [
+  "macOS"
+ ],
+ "pushed": "2026-12-29",
+ "rule_bytes": 7427,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 26217,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/jundot/omlx",
+ "users": 1,
+ "what": "Requires root-cause fixes with minimal diffs and regression tests, and forbids agents from writing or editing the pull request TL;DR or ticking its checklist."
+}

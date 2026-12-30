@@ -1,0 +1,26 @@
+{
+ "cat": "build_test",
+ "for_who": "Android Kotlin teams using Jetpack Compose, Hilt and multi-module Gradle builds",
+ "hardware": "AGENTS.md · Kotlin · 3.0 KB",
+ "id": "200483402734",
+ "install": "",
+ "language": "Kotlin",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Screenshot images are produced by CI and should not be committed from a workstation; feature UI tests should use only a ComposeTestRule with ComponentActivity.",
+ "name": "android/nowinandroid",
+ "platforms": [
+  "Android"
+ ],
+ "pushed": "2026-12-29",
+ "rule_bytes": 3021,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 22233,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/android/nowinandroid",
+ "users": 1,
+ "what": "Gives Gradle commands for building, formatting, local, screenshot and managed-device tests, plus rules on where each kind of UI test belongs."
+}

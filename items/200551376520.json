@@ -1,0 +1,28 @@
+{
+ "cat": "workflow",
+ "for_who": "Maintainers of Rust Tauri desktop apps with a TypeScript CLI published to npm",
+ "hardware": "AGENTS.md · Rust · 12.7 KB",
+ "id": "200551376520",
+ "install": "pnpm run cli:build",
+ "language": "Rust",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No Chinese source comments, no publish, tag or issue closure without maintainer approval, no auto-closing keywords for user bugs, no automatic China mirror switching.",
+ "name": "tw93/Pake",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-29",
+ "rule_bytes": 12992,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 64709,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/tw93/Pake",
+ "users": 1,
+ "what": "Requires rebuilding the committed CLI artifact, verifying each release surface separately, triaging community PRs, and closing user bugs only after the npm fix ships."
+}

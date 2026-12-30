@@ -1,0 +1,26 @@
+{
+ "cat": "workflow",
+ "for_who": "C++ autopilot contributors using AI assistants on safety-critical ArduPilot firmware.",
+ "hardware": "AGENTS.md · C++ · 19.1 KB",
+ "id": "2007512484",
+ "install": "",
+ "language": "C++",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No fabricated tests or APIs, submodule edits, parameter index changes, merge or fixup commits, weakened tests, weaponization code, or running the build tool with sudo.",
+ "name": "ArduPilot/ardupilot",
+ "platforms": [
+  "Linux"
+ ],
+ "pushed": "2026-12-29",
+ "rule_bytes": 19519,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 16649,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/ArduPilot/ardupilot",
+ "users": 1,
+ "what": "Requires one subsystem prefix per commit, tested changes with real evidence, disclosed AI involvement, and unchanged parameter indices and submodules."
+}

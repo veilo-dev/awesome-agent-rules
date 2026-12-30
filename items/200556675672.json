@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "C++ PS4 emulator contributors using AI agents on shadPS4",
+ "hardware": "AGENTS.md · C++ · 2.0 KB",
+ "id": "200556675672",
+ "install": "",
+ "language": "C++",
+ "license": "GPL-2.0",
+ "license_kind": "copyleft",
+ "limits": "No game or shader special cases, no in-repo tests, no unnecessary comments, no unrelated refactoring, no merging main into feature branches. External contributors' agents must add a disclaimer file.",
+ "name": "shadps4-emu/shadPS4",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 2001,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 34557,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/shadps4-emu/shadPS4",
+ "users": 1,
+ "what": "Forbids title-specific hacks and in-repo tests, requires hardware-verified homebrew tests for emulation changes, rebasing over merging, and a contributor permission check for agents."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to a Rust backend with a web UI and enterprise feature flags.",
+ "hardware": "AGENTS.md · TypeScript · 6.6 KB",
+ "id": "200596377730",
+ "install": "cargo clippy --workspace --all-targets -- -W clippy::too_many_lines -W clippy::cognitive_complexity -W clippy::excessive_nesting -W clippy::items_after_statements -D warnings",
+ "language": "TypeScript",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No release builds unless asked, no comments over two lines, no per-object permission loops over growing collections, avoid distinct counts unless exactness is required.",
+ "name": "openobserve/openobserve",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 6725,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 23501,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/openobserve/openobserve",
+ "users": 1,
+ "what": "Requires cargo fmt, strict workspace clippy and Prettier checks, and sets Rust item order, two-line comment limits, SQL aggregation and PR label rules."
+}

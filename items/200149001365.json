@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors to multi-language algorithm solution collections with bilingual Chinese and English write-ups.",
+ "hardware": "AGENTS.md · Java · 9.9 KB",
+ "id": "200149001365",
+ "install": "node scripts/run-py.js run_format.py",
+ "language": "Java",
+ "license": "CC-BY-SA-4.0",
+ "license_kind": "copyleft",
+ "limits": "No formulas in code fences or inline code; keep existing algorithm steps and code unchanged when adding Thinking blocks; don't add CSharpier.",
+ "name": "doocs/leetcode",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 10181,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 36833,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/doocs/leetcode",
+ "users": 1,
+ "what": "Sets solution-adding steps, per-language formatting before commits, Markdown math notation rules and an optional Thinking section format for algorithm problem READMEs."
+}

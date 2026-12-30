@@ -1,0 +1,26 @@
+{
+ "cat": "build_test",
+ "for_who": "TypeScript pnpm monorepo contributors shipping a canvas library to browsers and Node",
+ "hardware": "AGENTS.md · TypeScript · 4.3 KB",
+ "id": "200712530",
+ "install": "pnpm run lint",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No manual changelog edits, destructive git commands without instruction, discarding user changes, unrequested broad refactors, or Node-specific dependencies in core or browser packages.",
+ "name": "fabricjs/fabric.js",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-29",
+ "rule_bytes": 4403,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 31603,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/fabricjs/fabric.js",
+ "users": 1,
+ "what": "Requires lint, Prettier and typecheck gates, Vitest runs across Node, Chromium and Firefox, and keeps Node-only dependencies out of core and browser packages."
+}

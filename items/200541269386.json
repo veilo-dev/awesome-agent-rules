@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors using AI assistants on the whisper.cpp C++ project",
+ "hardware": "AGENTS.md · C++ · 6.0 KB",
+ "id": "200541269386",
+ "install": "",
+ "language": "C++",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No automated commits or submissions, no unapproved commits or pushes, no features the contributor does not understand, no changes too large to review.",
+ "name": "ggml-org/whisper.cpp",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 6192,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 56420,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/ggml-org/whisper.cpp",
+ "users": 1,
+ "what": "Forbids mostly AI-generated pull requests and AI-written descriptions, commit messages or review replies; requires disclosure and explicit human approval for each commit or push."
+}

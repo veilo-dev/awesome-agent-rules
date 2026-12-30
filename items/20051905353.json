@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors using AI agents on Apache Arrow's C++, Python, R and binding code.",
+ "hardware": "AGENTS.md · C++ · 9.5 KB",
+ "id": "20051905353",
+ "install": "",
+ "language": "C++",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No hand-editing generated files, no direct pushes to the upstream repository, no agent-opened PRs or review replies, no pinging maintainers, ask before altering environments.",
+ "name": "apache/arrow",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 9731,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 17472,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/apache/arrow",
+ "users": 1,
+ "what": "Sets contributor workflow rules for Arrow: feature branches, CI-checked PR titles, human-written PR descriptions, honest AI disclosure, local tests, and no hand-editing generated files."
+}

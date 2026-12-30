@@ -1,0 +1,25 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a TypeScript React grid layout library using Yarn and Jest",
+ "hardware": "CLAUDE.md + AGENTS.md · TypeScript · 11.8 KB",
+ "id": "20028538501",
+ "install": "yarn test",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No npm in place of Yarn, no direct version bumping with npm, no React dependencies in core, no hand edits to generated codemaps.",
+ "name": "react-grid-layout/react-grid-layout",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 12059,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 22521,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/react-grid-layout/react-grid-layout",
+ "users": 2,
+ "what": "Maps the core, React and extras layers, keeps core free of React, and requires Yarn and formatting before commits."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to an Nx backend and Next.js frontend with China and international environments.",
+ "hardware": "AGENTS.md · TypeScript · 2.0 KB",
+ "id": "200937970237",
+ "install": "pnpm run type-check",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No install or build from the repository root; no mixing China and international keys and URLs; no test or dev notes in user-facing docs.",
+ "name": "yikart/AiToEarn",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 2056,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 31036,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/yikart/AiToEarn",
+ "users": 1,
+ "what": "Requires pnpm validation per backend or web workspace, three-language README sync, and matching API keys to China or international service domains."
+}

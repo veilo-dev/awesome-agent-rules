@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors and agents filing issues or pull requests to the EGM Python repository",
+ "hardware": "AGENTS.md · Python · 4.7 KB",
+ "id": "2001368596582",
+ "install": "",
+ "language": "Python",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No unapproved pull requests, design docs for bug fixes, PR splitting to dodge size limits, maintainer-only labels, or closing issues for missing fields or duplication.",
+ "name": "google/elephant-goldfish-model",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 4784,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 28160,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/google/elephant-goldfish-model",
+ "users": 1,
+ "what": "Requires human approval and CLA confirmation before pull requests, separate design and implementation PRs for large changes, templated descriptions, and complete issue intake fields."
+}

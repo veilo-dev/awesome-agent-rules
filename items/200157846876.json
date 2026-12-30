@@ -1,0 +1,27 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to a TypeScript animation library monorepo with React and vanilla JS packages.",
+ "hardware": "CLAUDE.md + AGENTS.md · TypeScript · 14.1 KB",
+ "id": "200157846876",
+ "install": "yarn test",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No default exports or var. No guessing missing bug reproductions, overlapping installs, global test port with Turbo, or background Cypress runs.",
+ "name": "motiondivision/motion",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-29",
+ "rule_bytes": 14484,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 37331,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/motiondivision/motion",
+ "users": 2,
+ "what": "Requires a failing test before each fix or feature, Jest, Cypress or Playwright by behaviour, and new Cypress tests passing on React 18 and 19."
+}

@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Rust, Tauri and Svelte/React Windows desktop environment",
+ "hardware": "AGENTS.md · Rust · 21.1 KB",
+ "id": "200758623687",
+ "install": "just lint",
+ "language": "Rust",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No release builds for iteration, no editing non-English translations, no breaking API changes, no hand-written Tauri commands, no legacy Svelte, no GUI-dependent automated tests.",
+ "name": "eythaann/Seelen-UI",
+ "platforms": [
+  "Windows"
+ ],
+ "pushed": "2026-12-29",
+ "rule_bytes": 21652,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 19166,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/eythaann/Seelen-UI",
+ "users": 1,
+ "what": "Maps backend system modules and UI layers, and sets mutex locking, API backward-compatibility, translation, design-token and no-GUI testing rules."
+}

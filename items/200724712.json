@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "Contributors using coding agents on the Rust compiler and standard library repository.",
+ "hardware": "AGENTS.md · Rust · 14.2 KB",
+ "id": "200724712",
+ "install": "./x test tidy",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No agent-written PR text, comments, docs or diagnostics; no standalone external-tool edits; no co-author trailers; no direct rustfmt. Personal-use work is partly exempt.",
+ "name": "rust-lang/rust",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 14532,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 121990,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/rust-lang/rust",
+ "users": 1,
+ "what": "Forbids LLM-written prose and soundness-sensitive compiler changes, and requires a named human reviewer and an observed failing test before bug fixes."
+}

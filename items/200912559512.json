@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Bun-based TypeScript and Next.js monorepo contributors working on Sim",
+ "hardware": "CLAUDE.md · TypeScript · 16.1 KB",
+ "id": "200912559512",
+ "install": "bun run type-check",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No npm or npx, console logging, any types, non-null assertions, or packages importing apps. Don't weaken checks to pass them, or put ticket text in public code.",
+ "name": "simstudioai/sim",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 16520,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 30365,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/simstudioai/sim",
+ "users": 1,
+ "what": "Maps the monorepo's package boundaries, routes protected operations through authorized application use cases, and requires contract-defined API routes plus a local audit, lint and test gate."
+}

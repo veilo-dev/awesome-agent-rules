@@ -1,0 +1,28 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a multi-crate Rust desktop app handling Logitech HID devices",
+ "hardware": "AGENTS.md · Rust · 19.0 KB",
+ "id": "2001248194723",
+ "install": "cargo check -p openlogi-core",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No AI attribution, hand-created release tags, re-running failed release jobs, bypassing hooks, pushing known-red code, or replying publicly for the maintainer without approval.",
+ "name": "AprilNEA/OpenLogi",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-29",
+ "rule_bytes": 19412,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 27537,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/AprilNEA/OpenLogi",
+ "users": 1,
+ "what": "Maps Rust crates and GUI, agent and overlay process boundaries, requires single-owner decisions with ast-grep guards, and sets tiered verification and Git rules."
+}

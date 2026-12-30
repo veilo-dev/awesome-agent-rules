@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Python agent-skill tooling contributors who want evidence-gated changes and evaluations",
+ "hardware": "AGENTS.md · Python · 5.6 KB",
+ "id": "2001226123343",
+ "install": "pytest -q",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No unapproved PRs, raw copyrighted book text, hand-edited CHANGELOG, weakened security checks, unproven claims, or unauthorized breaking changes; avoid new runtime dependencies for evaluation.",
+ "name": "virgiliojr94/book-to-skill",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 5693,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 40834,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/virgiliojr94/book-to-skill",
+ "users": 1,
+ "what": "Requires maintainer-approved issues before implementation PRs, a gated plan-implement-prove loop with pytest and ruff checks, and reproducible evidence for improvement claims."
+}

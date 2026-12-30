@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Python and Jupyter repositories publishing Claude API example notebooks",
+ "hardware": "CLAUDE.md · Jupyter Notebook · 3.6 KB",
+ "id": "200678973052",
+ "install": "make check",
+ "language": "Jupyter Notebook",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No committing .env files, no hand-editing pyproject.toml, no dated Claude model IDs except where Bedrock InvokeModel requires them.",
+ "name": "anthropics/claude-cookbooks",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 3733,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 56719,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/anthropics/claude-cookbooks",
+ "users": 1,
+ "what": "Requires make check before commits, Ruff style, uv-managed dependencies, undated Claude model aliases and notebooks that run top to bottom."
+}

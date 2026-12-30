@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to multi-language MCP tutorials and samples targeting the 2026-07-28 specification.",
+ "hardware": "AGENTS.md · Python · 19.3 KB",
+ "id": "200960665821",
+ "install": "cd 03-GettingStarted/samples/java/calculator && mvn -B -ntp test verify",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No manual edits to translations or translated images, no large binaries or translation workflow changes without coordination, no targeting draft specs, no presenting legacy behaviour as current.",
+ "name": "microsoft/mcp-for-beginners",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 19775,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 17931,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/microsoft/mcp-for-beginners",
+ "users": 1,
+ "what": "Sets pinned MCP SDK and runtime targets, exact docs lint and TypeScript, Python and Java sample test commands, and bans hand edits to translated content."
+}

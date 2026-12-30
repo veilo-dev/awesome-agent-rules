@@ -1,0 +1,31 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors using AI agents on a cross-platform Rust egui desktop app.",
+ "hardware": "CLAUDE.md + AGENTS.md · Rust · 11.4 KB",
+ "id": "2001437814166",
+ "install": "cargo clippy --all-targets",
+ "language": "Rust",
+ "license": "GPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No code or assets from other download managers, no decompiling IDM, no direct CHANGELOG or ROADMAP edits, no unsafe code outside platform files.",
+ "name": "anefzaoui/misterdownloadmanager",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows",
+  "Web",
+  "Android"
+ ],
+ "pushed": "2026-12-29",
+ "rule_bytes": 11704,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 26937,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/anefzaoui/misterdownloadmanager",
+ "users": 2,
+ "what": "Requires before/after screenshots for visible changes, an issue before new features, real-run verification notes, per-branch changelog and roadmap files, and clean-room development."
+}

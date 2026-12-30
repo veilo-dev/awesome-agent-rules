@@ -1,0 +1,26 @@
+{
+ "cat": "build_test",
+ "for_who": "Rust workspace contributors, including macOS developers running focused local tests",
+ "hardware": "AGENTS.md · Rust · 0.6 KB",
+ "id": "2001329849289",
+ "install": "cargo clippy --workspace --all-targets --all-features -- -D warnings",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Do not commit Rust or build metadata changes until checks pass; change sets without them are exempt.",
+ "name": "lexmount/moli",
+ "platforms": [
+  "macOS"
+ ],
+ "pushed": "2026-12-29",
+ "rule_bytes": 609,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 25486,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/lexmount/moli",
+ "users": 1,
+ "what": "Requires formatting, warning-free Clippy and passing Nextest runs before committing changes to Rust source or build metadata."
+}

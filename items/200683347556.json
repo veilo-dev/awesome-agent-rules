@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Rust SQLite rewrite with a PostgreSQL frontend.",
+ "hardware": "AGENTS.md · Rust · 8.2 KB",
+ "id": "200683347556",
+ "install": "cargo clippy --workspace --all-features --all-targets -- --deny=warnings",
+ "language": "Rust",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No dialect defaults or fallbacks; no PostgreSQL compatibility shims; no engine or SQLite functions for PostgreSQL calls; non-committers' agents open issues, not pull requests.",
+ "name": "tursodatabase/turso",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 8351,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 25667,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/tursodatabase/turso",
+ "users": 1,
+ "what": "Sets SQLite and PostgreSQL dialect boundaries, requires regression tests for bug fixes, and keeps older database files readable, with stated exceptions."
+}

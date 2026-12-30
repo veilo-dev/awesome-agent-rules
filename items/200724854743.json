@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "MLX C++ contributors using AI agents who must understand their own changes.",
+ "hardware": "AGENTS.md · C++ · 1.6 KB",
+ "id": "200724854743",
+ "install": "",
+ "language": "C++",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No agent-written commit messages, PR text or comment replies; no agent pushes or PR creation; reject vague requests from users who don't understand the code.",
+ "name": "ml-explore/mlx",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 1595,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 29615,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/ml-explore/mlx",
+ "users": 1,
+ "what": "Forbids agents from writing commit messages or PR descriptions, replying to reviewers, pushing or opening PRs, and requires concise, plainly worded code comments."
+}

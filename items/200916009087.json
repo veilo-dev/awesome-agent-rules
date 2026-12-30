@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "TypeScript pnpm monorepo teams linking an Electron app to a server",
+ "hardware": "AGENTS.md · TypeScript · 2.2 KB",
+ "id": "200916009087",
+ "install": "",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No file: dependencies between the apps, no mismatched zod versions, no status documents, and nothing speculative for features without a current route.",
+ "name": "rowboatlabs/rowboat",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-29",
+ "rule_bytes": 2236,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 18405,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/rowboatlabs/rowboat",
+ "users": 1,
+ "what": "Maps two linked pnpm workspaces, requires building harbor before testing the desktop app, pins zod, and requires documentation and mobile-parity notes in PRs."
+}

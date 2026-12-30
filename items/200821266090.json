@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "GenLayer dApp developers using Python intelligent contracts with a Next.js frontend",
+ "hardware": "CLAUDE.md · TypeScript · 6.6 KB",
+ "id": "200821266090",
+ "install": "pytest tests/direct/ -v",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Linter rejects system imports like os or subprocess, non-deterministic calls outside equivalence blocks, dict or list storage, and missing decorators or return types.",
+ "name": "genlayerlabs/genlayer-project-boilerplate",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 6720,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 19987,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/genlayerlabs/genlayer-project-boilerplate",
+ "users": 1,
+ "what": "Requires linting Python contracts, direct-mode tests, then Studio integration tests, and maps the contracts, tests, frontend and deploy directories."
+}

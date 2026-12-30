@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "Go contributors to etcd or similar distributed stores using AI agents.",
+ "hardware": "AGENTS.md · Go · 1.8 KB",
+ "id": "20011225014",
+ "install": "make verify",
+ "language": "Go",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No hand-edited generated code, wrapped client-facing errors, unrelated changes in PRs, AI co-author trailers, commit-message mentions or issue-closing keywords, or work on No AI issues.",
+ "name": "etcd-io/etcd",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 1871,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 52848,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/etcd-io/etcd",
+ "users": 1,
+ "what": "Forbids hand-editing generated protobuf files and nondeterminism in apply, requires module boundaries and version annotations on new proto fields, and sets AI contribution rules."
+}

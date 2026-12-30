@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors and coding agents changing the three.js JavaScript 3D library",
+ "hardware": "AGENTS.md · JavaScript · 2.9 KB",
+ "id": "200576201",
+ "install": "npm run test",
+ "language": "JavaScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No committing or editing generated build and docs folders, no speculative fixes, no unrelated refactors, no per-frame allocations in hot loops.",
+ "name": "mrdoob/three.js",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 2949,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 122522,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/mrdoob/three.js",
+ "users": 1,
+ "what": "Requires lint and unit tests, tree-shaking checks for core source changes, dev-branch pull requests, and no commits of generated build or docs folders."
+}

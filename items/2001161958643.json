@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a Rust accessibility CLI and C library used by AI agents",
+ "hardware": "AGENTS.md · Rust · 0.7 KB",
+ "id": "2001161958643",
+ "install": "bash scripts/verify.sh --help",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No app-specific branches or symptom-only fixes; the tool embeds no LLM and does not automate web pages.",
+ "name": "vercel-labs/agent-desktop",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 667,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 29515,
+ "subs": 1,
+ "threads": 1,
+ "url": "https://github.com/vercel-labs/agent-desktop",
+ "users": 1,
+ "what": "Forbids app-specific branches, requiring fixes to go through shared platform accessibility and lifecycle contracts, checked by scripts and verified across multiple apps."
+}

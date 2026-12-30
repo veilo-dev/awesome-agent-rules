@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors using AI agents on Lima's Go virtual machine codebase",
+ "hardware": "AGENTS.md · Go · 4.2 KB",
+ "id": "200367284699",
+ "install": "go test ./...",
+ "language": "Go",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Agents must not file GitHub issues, open rule-violating or untested pull requests, or independently review changes they helped write.",
+ "name": "lima-vm/lima",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 4286,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 22720,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/lima-vm/lima",
+ "users": 1,
+ "what": "Requires issue-first contributions tested on a running Lima VM, signed-off commits and fresh-session AI review, and maps Go packages and make gates."
+}

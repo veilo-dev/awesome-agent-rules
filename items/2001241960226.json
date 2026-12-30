@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors using AI assistants on a Go CLI code review tool.",
+ "hardware": "AGENTS.md · Go · 6.0 KB",
+ "id": "2001241960226",
+ "install": "make check && make test",
+ "language": "Go",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No AI attribution in commits, no hand-editing generated provider files, no non-English source text outside exemptions, no CRLF line endings, no redundant comments.",
+ "name": "alibaba/open-code-review",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 6144,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 60670,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/alibaba/open-code-review",
+ "users": 1,
+ "what": "Requires AI-use disclosure, pre-commit review, make check and make test, SPDX headers, English-only source, regenerated provider files and synced localized READMEs."
+}

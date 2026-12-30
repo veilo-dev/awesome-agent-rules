@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Go browser automation projects using go-rod against a live social platform",
+ "hardware": "AGENTS.md · Go · 2.0 KB",
+ "id": "2001031215137",
+ "install": "",
+ "language": "Go",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No publishing without approval or revealing test activity in posts; no bulk or concurrent live actions, detail-page crawling or rapid comment fetching; no unapproved pushes.",
+ "name": "xpzouying/xiaohongshu-mcp",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 2096,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 17880,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/xpzouying/xiaohongshu-mcp",
+ "users": 1,
+ "what": "Requires user review before commits and consent before pushes, gofmt on Go changes, semantic version release tags, and restrained, low-volume testing on the live platform."
+}

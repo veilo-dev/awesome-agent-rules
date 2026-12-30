@@ -1,0 +1,27 @@
+{
+ "cat": "architecture",
+ "for_who": "React Native library maintainers porting to Nitro Modules alongside a shipping version",
+ "hardware": "AGENTS.md · TypeScript · 4.1 KB",
+ "id": "20080233816",
+ "install": "yarn nitro:tsc:lib",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No hand edits to generated code; no v8 comments outside exemptions; do not apply v8 policy to v7; never merge stacked PRs with gh.",
+ "name": "lottie-react-native/lottie-react-native",
+ "platforms": [
+  "iOS",
+  "Android"
+ ],
+ "pushed": "2026-12-29",
+ "rule_bytes": 4180,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 17229,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/lottie-react-native/lottie-react-native",
+ "users": 1,
+ "what": "Maps the v7 and v8 Nitro packages, bans comments in v8 sources with listed exceptions, and requires regenerating committed codegen after spec changes."
+}

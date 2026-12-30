@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "JavaScript CLI and browser-bridge contributors building agent-facing site adapters",
+ "hardware": "AGENTS.md · JavaScript · 4.4 KB",
+ "id": "2001181982220",
+ "install": "npm run check",
+ "language": "JavaScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No unapproved publishing or releases; no secrets in the repo or agent context; no silent error swallowing or faked values; offline tests avoid network and real config.",
+ "name": "jackwener/OpenCLI",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 4548,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 33777,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/jackwener/OpenCLI",
+ "users": 1,
+ "what": "Forbids unapproved publishing, release tags and untrusted PR code near logged-in browsers; requires structured CLI errors, contract gates and regression tests that fail first."
+}

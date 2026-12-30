@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a TypeScript JavaScript obfuscator using InversifyJS and Mocha",
+ "hardware": "CLAUDE.md · TypeScript · 44.5 KB",
+ "id": "20058360147",
+ "install": "npm run eslint",
+ "language": "TypeScript",
+ "license": "BSD-2-Clause",
+ "license_kind": "permissive",
+ "limits": "",
+ "name": "javascript-obfuscator/javascript-obfuscator",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-28",
+ "rule_bytes": 45556,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 16388,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/javascript-obfuscator/javascript-obfuscator",
+ "users": 1,
+ "what": "Maps the source directories, staged AST transformation pipeline and dependency injection modules, and lists Mocha test, lint and Webpack build commands."
+}

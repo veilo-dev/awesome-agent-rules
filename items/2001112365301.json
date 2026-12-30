@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "TypeScript and Bun developers working on a local Markdown search CLI.",
+ "hardware": "CLAUDE.md · TypeScript · 7.4 KB",
+ "id": "2001112365301",
+ "install": "npx vitest run --reporter=verbose test/",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No automatic collection adding, embedding or updating; no direct database edits; no Bun compile builds; do not replace the qmd shell wrapper.",
+ "name": "tobi/qmd",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 7566,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 32257,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/tobi/qmd",
+ "users": 1,
+ "what": "Forbids agents from auto-running indexing or embedding commands, editing the SQLite index directly, or compiling a Bun binary; sets Bun usage and Vitest/Bun test commands."
+}

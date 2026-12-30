@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "Contributors using coding agents on containerd's Go daemon, APIs and CRI plugin",
+ "hardware": "AGENTS.md · Go · 4.4 KB",
+ "id": "20046089560",
+ "install": "make check",
+ "language": "Go",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No hand edits to vendored or generated files, no lint suppressions or test removal, no automated PRs without maintainer approval, no public vulnerability disclosure.",
+ "name": "containerd/containerd",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 4513,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 21656,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/containerd/containerd",
+ "users": 1,
+ "what": "Forbids hand-editing vendored or generated protobuf code, weakening tests to pass CI, and public disclosure of suspected vulnerabilities; requires lint and suitable test suites."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "C system-software contributors using Meson and mkosi with AI coding agents",
+ "hardware": "AGENTS.md · C · 4.3 KB",
+ "id": "20032873313",
+ "install": "meson test -C build --suite clang-tidy-network --print-errorlogs",
+ "language": "C",
+ "license": "GPL-2.0",
+ "license_kind": "copyleft",
+ "limits": "No AI credit in commits, no compiling single files, no wrapping commands in mkosi box, no truncating or piping build output; agents never remove the review marker.",
+ "name": "systemd/systemd",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 4389,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 17170,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/systemd/systemd",
+ "users": 1,
+ "what": "Requires Meson test and build commands with unpiped output, clang-tidy on changed C code, and a README review marker whenever source files change."
+}

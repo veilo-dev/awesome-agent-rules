@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "Rust storage teams needing strict data-layout invariants and diff-scoped verification.",
+ "hardware": "AGENTS.md · Rust · 15.5 KB",
+ "id": "200722597620",
+ "install": "cargo fmt --all --check",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No committing secrets or planning notes, no weakening gates for green builds, no external skills; merges, releases and user-data deletion need explicit authorization.",
+ "name": "rustfs/rustfs",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 15846,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 37523,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/rustfs/rustfs",
+ "users": 1,
+ "what": "Forbids changing established erasure stripe width or parity, and sets tiered verification gates, logging rules and security requirements for a Rust object store."
+}

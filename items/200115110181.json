@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to Rust compiler workspaces with fixture tests, wasm and Node bindings.",
+ "hardware": "AGENTS.md · Rust · 10.1 KB",
+ "id": "200115110181",
+ "install": "cargo clippy --all --all-targets -- -D warnings",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No skipping commit hooks, nightly Rust features, weakening execution tests, reusing linked pull requests or others' forks, or unrelated changes in pull requests.",
+ "name": "swc-project/swc",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 10360,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 34233,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/swc-project/swc",
+ "users": 1,
+ "what": "Requires formatting, warning-free Clippy, per-crate tests and execution tests for runtime changes, with extra checks for wasm and Node bindings."
+}

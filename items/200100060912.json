@@ -1,0 +1,24 @@
+{
+ "cat": "safety",
+ "for_who": "Contributors and AI agents preparing public contributions to this C++ terminal project.",
+ "hardware": "AGENTS.md · C++ · 2.2 KB",
+ "id": "200100060912",
+ "install": "",
+ "language": "C++",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No disallowed AI-written comments, AI co-author trailers, or localization changes beyond sr-Cyrl-rs and uk-ua; agents must stop rather than work around prohibitions.",
+ "name": "microsoft/terminal",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 2264,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 105770,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/microsoft/terminal",
+ "users": 1,
+ "what": "Forbids most AI-authored public contributions and AI co-author commit credits, limits localization edits, and requires human review and testing before code submission."
+}

@@ -1,0 +1,27 @@
+{
+ "cat": "architecture",
+ "for_who": "C#/.NET Avalonia contributors adding or changing package manager integrations.",
+ "hardware": "AGENTS.md · C# · 37.5 KB",
+ "id": "200377163326",
+ "install": "",
+ "language": "C#",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "NuGet manifests from local folders are untrusted and size-bounded without DTDs; feed credentials go only to their own server; PowerShell source URLs must not be rewritten.",
+ "name": "Devolutions/UniGetUI",
+ "platforms": [
+  "macOS",
+  "Windows"
+ ],
+ "pushed": "2026-12-29",
+ "rule_bytes": 38419,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 27966,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/Devolutions/UniGetUI",
+ "users": 1,
+ "what": "Maps UniGetUI's layered C# projects, the methods and helpers new package managers must implement, NuGet and installer feed handling, and per-ecosystem version comparison."
+}

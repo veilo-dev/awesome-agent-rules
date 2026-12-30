@@ -1,0 +1,28 @@
+{
+ "cat": "workflow",
+ "for_who": "Teams shipping native iOS and Android apps plus a CLI with agents.",
+ "hardware": "AGENTS.md · Swift · 4.1 KB",
+ "id": "2001021895365",
+ "install": "",
+ "language": "Swift",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No writing to the system temp folder, Unix sockets in tests, off-main releases without explicit request, unrequested GitHub Actions workflows or triggers, or force pushes when syncing.",
+ "name": "slopus/happy",
+ "platforms": [
+  "macOS",
+  "iOS",
+  "Android"
+ ],
+ "pushed": "2026-12-29",
+ "rule_bytes": 4211,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 25190,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/slopus/happy",
+ "users": 1,
+ "what": "Requires releases from a clean local main matching origin/main, sets scratch-directory and loopback test rules, and defines mobile build and sync-to-main steps."
+}

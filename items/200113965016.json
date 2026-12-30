@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to an Electron, React and TypeScript desktop app using Zustand",
+ "hardware": "AGENTS.md · TypeScript · 11.6 KB",
+ "id": "200113965016",
+ "install": "pnpm check",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No npm installs, `as any` casts, void-prefixed calls, hardcoded user-facing strings, ad-hoc IPC modules, mirrored server data in Zustand, or merge/rebase merges.",
+ "name": "Molunerfinn/PicGo",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 11848,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 27604,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/Molunerfinn/PicGo",
+ "users": 1,
+ "what": "Maps PicGo's main, renderer and universal layers, and sets Zustand store separation, RPC-based IPC, i18n keys and a pre-completion typecheck and lint gate."
+}

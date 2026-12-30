@@ -1,0 +1,26 @@
+{
+ "cat": "safety",
+ "for_who": "Rust and GPUI Windows desktop projects where agents work on an in-use dev machine",
+ "hardware": "AGENTS.md · Rust · 12.8 KB",
+ "id": "2001415551131",
+ "install": "cargo build -p argus --bin argus",
+ "language": "Rust",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No unrequested pushes, tags or releases; no replacing the updater public key or reading private keys; no running packaged installers locally; no sensitive data in logs.",
+ "name": "Ray-lea/Argus",
+ "platforms": [
+  "Windows"
+ ],
+ "pushed": "2026-12-29",
+ "rule_bytes": 13109,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 35738,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/Ray-lea/Argus",
+ "users": 1,
+ "what": "Forbids self-elevation, unapproved privileged or breaking changes and disrupting the live desktop; sets change-scoped verification, commit and log-privacy rules for a Windows task manager."
+}

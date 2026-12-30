@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to a TypeScript GraphQL client library with React integration.",
+ "hardware": "CLAUDE.md · TypeScript · 4.4 KB",
+ "id": "20052630616",
+ "install": "npm run typecheck && npm run lint && npm test",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Changes need a changeset, large features need prior design discussion, and merging requires core contributor review and passing CI.",
+ "name": "apollographql/apollo-client",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 4486,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 19780,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/apollographql/apollo-client",
+ "users": 1,
+ "what": "Maps Apollo Client's source modules and npm workspaces, lists test, typecheck and lint commands, and requires a changeset for every change."
+}

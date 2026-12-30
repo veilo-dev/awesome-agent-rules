@@ -1,0 +1,25 @@
+{
+ "cat": "workflow",
+ "for_who": "TypeScript teams coordinating Claude Code and Codex agents with Ruflo",
+ "hardware": "CLAUDE.md + AGENTS.md · TypeScript · 94.8 KB",
+ "id": "200995029641",
+ "install": "npx ruflo policy verify",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No committing secrets or .env files, no two writers per worktree, no unauthorized commits, pushes, merges or releases, no saving working files to root.",
+ "name": "ruvnet/ruflo",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 97097,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 85104,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/ruvnet/ruflo",
+ "users": 2,
+ "what": "Sets multi-agent workflow rules: isolated worktrees per writing agent, swarm topology and routing, Ruflo as coordination ledger, and separately authorized publishing."
+}

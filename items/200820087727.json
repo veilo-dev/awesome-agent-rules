@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "TypeScript Electron and React teams using Bun who embed coding agents",
+ "hardware": "AGENTS.md · TypeScript · 9.7 KB",
+ "id": "200820087727",
+ "install": "bun run verify",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "Renderer must not bypass the bridge; shared events package avoids Electron and Node imports; never alter others' changesets or imported folders' files; run token-spending tests deliberately.",
+ "name": "onlook-dev/onlook",
+ "platforms": [
+  "macOS"
+ ],
+ "pushed": "2026-12-29",
+ "rule_bytes": 9975,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 28608,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/onlook-dev/onlook",
+ "users": 1,
+ "what": "Maps Onlook's Electron layers, bridge-only renderer access and typed IPC channels, and requires a verify run, changesets and hand-written translations on PRs."
+}

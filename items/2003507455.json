@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to a Scala and TypeScript chess server with a modular monorepo",
+ "hardware": "AGENTS.md · Scala · 7.3 KB",
+ "id": "2003507455",
+ "install": "pnpm check-format && pnpm lint",
+ "language": "Scala",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "Read the AI policy and contributing guide first; add no new unit or Playwright tests unless changes are complex and span multiple files.",
+ "name": "lichess-org/lila",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 7434,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 19192,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/lichess-org/lila",
+ "users": 1,
+ "what": "Requires Java 21, Node and PNPM versions, plus format, lint and test checks before commits to the Scala backend and TypeScript UI."
+}

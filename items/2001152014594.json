@@ -1,0 +1,25 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to Python-based agent skills, especially SEO tooling across several agent harnesses.",
+ "hardware": "CLAUDE.md + AGENTS.md · Python · 31.3 KB",
+ "id": "2001152014594",
+ "install": "python3 -m pytest tests/",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No committed credentials, hardcoded user paths or autonomous pushes to main; release tags are never moved or deleted; remotes need explicit permission to rewrite.",
+ "name": "AgriciDaniel/claude-seo",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 32073,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 36750,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/AgriciDaniel/claude-seo",
+ "users": 2,
+ "what": "Maps the skills, subagents, scripts and extensions of an SEO analysis plugin, and requires shared URL safety checks, credential hygiene and a canonical report generator."
+}

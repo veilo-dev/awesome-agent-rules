@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to QuestDB's Java database engine with Rust and native components",
+ "hardware": "CLAUDE.md · Java · 35.4 KB",
+ "id": "20019257422",
+ "install": "python3 ci/diff_coverage.py --tests 'FooTest,BarTest#testBaz*'",
+ "language": "Java",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No weakening existing tests, side effects in asserts, reflection or mocked internals in tests, non-ASCII log messages, or agent-filed issues without user approval.",
+ "name": "questdb/questdb",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 36235,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 17613,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/questdb/questdb",
+ "users": 1,
+ "what": "Requires exhaustive tests, written failing first, with diff coverage, independent expected results and leak checks, plus Java performance rules and PR title and body conventions."
+}

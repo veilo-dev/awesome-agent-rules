@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors and AI agents working on Renovate's TypeScript codebase with pnpm.",
+ "hardware": "AGENTS.md · TypeScript · 5.4 KB",
+ "id": "20076734068",
+ "install": "pnpm check --all",
+ "language": "TypeScript",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No direct GitHub Issues, no force pushes to PR branches except stacked ones, no editing generated files, no npm or npx, no public vulnerability reports.",
+ "name": "renovatebot/renovate",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 5519,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 23641,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/renovatebot/renovate",
+ "users": 1,
+ "what": "Requires 100% test coverage, draft pull requests following the repository template, Discussions instead of Issues, and a single pnpm check command for verification."
+}

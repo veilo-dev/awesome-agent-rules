@@ -1,0 +1,26 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to a Kotlin Android library published with strict public API compatibility.",
+ "hardware": "AGENTS.md · Kotlin · 9.6 KB",
+ "id": "20034824499",
+ "install": "./gradlew build",
+ "language": "Kotlin",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No legacy ABI tasks, bumping pinned compileOnly AndroidX versions, auto-merge before CI passes, committed binary heap dumps, leftover test-only code, or Shark Dive changelog.",
+ "name": "square/leakcanary",
+ "platforms": [
+  "Android"
+ ],
+ "pushed": "2026-12-29",
+ "rule_bytes": 9842,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 30023,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/square/leakcanary",
+ "users": 1,
+ "what": "Requires ABI dump updates after public API changes, detekt before pushing, green CI before merging, and investigation before changing frozen performance-test numbers."
+}

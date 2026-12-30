@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "Contributors and coding agents working on Envoy's C++ and Bazel codebase.",
+ "hardware": "AGENTS.md · C++ · 12.4 KB",
+ "id": "20065214191",
+ "install": "bazel test -c dbg //test/common/http/...",
+ "language": "C++",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No commits to main, no history rewrites or force pushes after human review, no hand-written sign-off trailers, no sanitizers or coverage runs unless asked.",
+ "name": "envoyproxy/envoy",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 12655,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 29453,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/envoyproxy/envoy",
+ "users": 1,
+ "what": "Requires signed-off commits, format checks, personal-fork branches, templated PR descriptions, release note fragments and full test coverage for new code."
+}

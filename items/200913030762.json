@@ -1,0 +1,24 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors to a Go and React/TypeScript monorepo for AI-agent security testing",
+ "hardware": "CLAUDE.md · Go · 33.9 KB",
+ "id": "200913030762",
+ "install": "go test ./...",
+ "language": "Go",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No hand edits to generated GraphQL types, no triple-quoted schema descriptions, no history comments, no host visual snapshots, no frontend-only password validation.",
+ "name": "vxcontrol/pentagi",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 34667,
+ "rule_files": [
+  "CLAUDE.md"
+ ],
+ "stars": 36844,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/vxcontrol/pentagi",
+ "users": 1,
+ "what": "Requires tiered Go, Vitest and Playwright tests, one test file per source file, proof that new tests can fail, and strict comment rules."
+}

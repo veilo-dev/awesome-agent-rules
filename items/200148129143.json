@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Developers extending Bagisto, a Laravel and Vue e-commerce platform, with coding agents",
+ "hardware": "AGENTS.md · PHP · 15.9 KB",
+ "id": "200148129143",
+ "install": "vendor/bin/pint --test",
+ "language": "PHP",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No editing vendor, lockfiles or build output; no unapproved dependency changes or test deletions; no unrequested docs; no querying models directly outside DataGrids.",
+ "name": "bagisto/bagisto",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 16248,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 28618,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/bagisto/bagisto",
+ "users": 1,
+ "what": "Requires repository-only data access and Contract, Model, Proxy entities in Laravel packages, plus Pint, PHPStan, Pest and translation gates across three databases."
+}

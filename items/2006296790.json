@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "People using agents to contribute issues or pull requests to Spring Boot.",
+ "hardware": "AGENTS.md · Java · 3.4 KB",
+ "id": "2006296790",
+ "install": "",
+ "language": "Java",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No public fixes for possible vulnerabilities, drive-by or simple dependency-upgrade PRs, offers to take issues, or invented context. Human review is required before submission.",
+ "name": "spring-projects/spring-boot",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 3487,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 82067,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/spring-projects/spring-boot",
+ "users": 1,
+ "what": "Sets contribution rules: report suspected security flaws privately, skip untriaged or assigned issues, keep pull request descriptions short, and sign off every commit."
+}

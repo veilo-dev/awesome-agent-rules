@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "NestJS and React contributors working across community and enterprise editions with submodules",
+ "hardware": "AGENTS.md · HTML · 14.3 KB",
+ "id": "200352933140",
+ "install": "cd server && npm test",
+ "language": "HTML",
+ "license": "AGPL-3.0",
+ "license_kind": "copyleft",
+ "limits": "No enterprise or cloud imports from community code, no skipping commit hooks unasked, no leaking private submodule details, no unauthorised submodule access.",
+ "name": "ToolJet/ToolJet",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 14647,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 41407,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/ToolJet/ToolJet",
+ "users": 1,
+ "what": "Maps CE, EE and cloud edition boundaries across NestJS and React code, with public/private submodule rules, lint gates and layered context files to keep updated."
+}

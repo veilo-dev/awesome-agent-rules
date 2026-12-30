@@ -1,0 +1,26 @@
+{
+ "cat": "architecture",
+ "for_who": "TypeScript pnpm monorepo contributors working on micro-frontend loading and sandboxing",
+ "hardware": "AGENTS.md · TypeScript · 7.1 KB",
+ "id": "200186754830",
+ "install": "pnpm run test",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No npm or yarn at root, no `any` or TS ignore comments, no hand-written changesets, no inverted dependencies, no real window access in sandbox code, no fixed sleeps.",
+ "name": "umijs/qiankun",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-29",
+ "rule_bytes": 7311,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 16739,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/umijs/qiankun",
+ "users": 1,
+ "what": "Maps a micro-frontend monorepo's packages and one-way dependency graph, with sandbox boundaries, strict TypeScript rules, browser-first testing and a CI coverage gate."
+}

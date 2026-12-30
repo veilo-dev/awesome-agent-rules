@@ -1,0 +1,25 @@
+{
+ "cat": "build_test",
+ "for_who": "Python async client, CLI, MCP and REST contributors using uv",
+ "hardware": "CLAUDE.md + AGENTS.md · Python · 7.3 KB",
+ "id": "2001129786550",
+ "install": "uv run ruff check . && uv run ruff format --check .",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Don't reuse a client across event loops or auth tenants; don't pipe test output through filters; don't merge with failing checks or unresolved review threads.",
+ "name": "teng-lin/notebooklm-py",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 7449,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 20650,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/teng-lin/notebooklm-py",
+ "users": 2,
+ "what": "Requires Ruff, mypy and pytest checks with 90% coverage, maps adapter-to-backend layers, and sets a PR review-resolution process before merging."
+}

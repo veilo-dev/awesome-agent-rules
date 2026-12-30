@@ -1,0 +1,27 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to Theia's TypeScript monorepo building browser or Electron IDE features.",
+ "hardware": "CLAUDE.md + AGENTS.md · TypeScript · 17.5 KB",
+ "id": "20083050680",
+ "install": "npm run lint",
+ "language": "TypeScript",
+ "license": "EPL-2.0",
+ "license_kind": "copyleft",
+ "limits": "No yarn, null values or trailing whitespace; reviews skip style nitpicks; compiling alone is not enough before UI testing.",
+ "name": "eclipse-theia/theia",
+ "platforms": [
+  "Web"
+ ],
+ "pushed": "2026-12-29",
+ "rule_bytes": 17941,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 21853,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/eclipse-theia/theia",
+ "users": 2,
+ "what": "Maps Theia's extension packages, platform-specific source folders, dependency injection and plugin API layers, with coding rules such as forbidding null and requiring npm."
+}

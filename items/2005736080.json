@@ -1,0 +1,24 @@
+{
+ "cat": "workflow",
+ "for_who": "FreeCAD contributors using AI assistance on C++ or Python changes.",
+ "hardware": "AGENTS.md · C++ · 4.8 KB",
+ "id": "2005736080",
+ "install": "",
+ "language": "C++",
+ "license": "LGPL-2.1",
+ "license_kind": "copyleft",
+ "limits": "No posting on issues or PRs, drafting commit or PR text, unrequested commits or history rewrites, AI co-author trailers, or unverified testing claims.",
+ "name": "FreeCAD/FreeCAD",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 4870,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 36885,
+ "subs": 1,
+ "threads": 2,
+ "url": "https://github.com/FreeCAD/FreeCAD",
+ "users": 1,
+ "what": "Requires agents to read task-specific contributor guides, leave GitHub communication and commit or PR wording to humans, and report validation honestly."
+}

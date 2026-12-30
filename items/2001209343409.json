@@ -1,0 +1,26 @@
+{
+ "cat": "build_test",
+ "for_who": "Contributors and coding agents working on a Rust, V8-based headless browser engine.",
+ "hardware": "AGENTS.md · Rust · 9.3 KB",
+ "id": "2001209343409",
+ "install": "",
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No plain cargo test, blanket formatting, hostname-specific rendering hacks, committed screenshots or private handover notes, or removal of hang and crash safeguards.",
+ "name": "h4ckf0r0day/obscura",
+ "platforms": [
+  "Linux"
+ ],
+ "pushed": "2026-12-29",
+ "rule_bytes": 9548,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 43126,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/h4ckf0r0day/obscura",
+ "users": 1,
+ "what": "Requires release-mode nextest runs, a release build and a 33-stage obstacle course, plus panic-safe ops, watchdog and SSRF invariants in a Rust headless browser."
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Multi-language monorepo contributors keeping API specs, server, SDKs and Kubernetes aligned",
+ "hardware": "AGENTS.md · Go · 13.5 KB",
+ "id": "2001118085970",
+ "install": "cd docs && pnpm docs:build",
+ "language": "Go",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No fixing only generated output, mixing unrelated components, or editing accurate docs in code PRs; ask before breaking public API, config or CRD changes.",
+ "name": "opensandbox-group/OpenSandbox",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 13781,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 18609,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/opensandbox-group/OpenSandbox",
+ "users": 1,
+ "what": "Maps the monorepo's directories to local guides, treats specs as public contracts, and sets rules for when and how to edit documentation."
+}

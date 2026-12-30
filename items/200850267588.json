@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "ESP-IDF C++ firmware developers adding boards or changing voice-assistant core code",
+ "hardware": "AGENTS.md · C++ · 5.1 KB",
+ "id": "200850267588",
+ "install": "python3 -m unittest discover -s scripts/tests -v",
+ "language": "C++",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No repinning existing boards for different hardware, hand-editing generated or vendor output, blocking main or audio tasks, or mass reformatting.",
+ "name": "78/xiaozhi-esp32",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 5194,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 35017,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/78/xiaozhi-esp32",
+ "users": 1,
+ "what": "Maps firmware layers and board selection, requiring one board factory per build, core code using board interfaces, state-machine transitions and non-blocking audio paths."
+}

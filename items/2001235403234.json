@@ -1,0 +1,25 @@
+{
+ "cat": "architecture",
+ "for_who": "TypeScript teams with a Hono API, SPA Studio and MCP agent access",
+ "hardware": "CLAUDE.md + AGENTS.md · TypeScript · 52.7 KB",
+ "id": "2001235403234",
+ "install": "npm run check && npm run typecheck:studio && npm run build:studio",
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "license_kind": "permissive",
+ "limits": "No static feature-page imports in the app shell, hard-coded interface colors, hand-edited generated CSS, workspace-only dependencies, non-English commits or PRs, or unauthorized merging or publishing.",
+ "name": "nexu-io/openmotion",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 53998,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 20822,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/nexu-io/openmotion",
+ "users": 2,
+ "what": "Sets module boundaries for a lazy-loaded Studio shell, a single shared design system, and shared HTTP/MCP services, with boundary-specific local checks and PR follow-up steps."
+}

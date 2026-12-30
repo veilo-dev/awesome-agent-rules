@@ -1,0 +1,25 @@
+{
+ "cat": "build_test",
+ "for_who": "React Router contributors working in its TypeScript pnpm monorepo across multiple modes",
+ "hardware": "CLAUDE.md + AGENTS.md · TypeScript · 8.4 KB",
+ "id": "20019872456",
+ "install": "pnpm run typecheck",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "Do not edit generated API docs or type files, guess command syntax, or break existing behaviour without a future flag.",
+ "name": "remix-run/react-router",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 8564,
+ "rule_files": [
+  "CLAUDE.md",
+  "AGENTS.md"
+ ],
+ "stars": 56675,
+ "subs": 1,
+ "threads": 5,
+ "url": "https://github.com/remix-run/react-router",
+ "users": 2,
+ "what": "Sets Jest, Playwright, typecheck and lint commands, maps monorepo packages and five router modes, and requires change files for user-facing changes."
+}

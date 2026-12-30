@@ -1,0 +1,24 @@
+{
+ "cat": "architecture",
+ "for_who": "Contributors to Wasp's Haskell compiler and TypeScript monorepo.",
+ "hardware": "AGENTS.md · TypeScript · 5.2 KB",
+ "id": "200237222619",
+ "install": "mise run build",
+ "language": "TypeScript",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No hand-edited snapshots or versioned docs, no unagreed non-trivial changes, no rebasing PR stacks, no removing PR template checkboxes.",
+ "name": "wasp-lang/wasp",
+ "platforms": [],
+ "pushed": "2026-12-29",
+ "rule_bytes": 5342,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 18850,
+ "subs": 1,
+ "threads": 3,
+ "url": "https://github.com/wasp-lang/wasp",
+ "users": 1,
+ "what": "Maps the Haskell compiler and TypeScript packages, sets mise build tasks, forbids hand-editing snapshots, and requires maintainer agreement before non-trivial pull requests."
+}

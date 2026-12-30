@@ -1,0 +1,28 @@
+{
+ "cat": "architecture",
+ "for_who": "Python computer vision library contributors and agents changing the supervision codebase",
+ "hardware": "AGENTS.md · Python · 18.1 KB",
+ "id": "200571613891",
+ "install": "uv run pytest --cov=supervision",
+ "language": "Python",
+ "license": "MIT",
+ "license_kind": "permissive",
+ "limits": "No breaking API changes without deprecation or proven bug; no top-level heavy imports, per-detection loops, or self-review by the authoring agent; CI must not run untrusted PR code.",
+ "name": "roboflow/supervision",
+ "platforms": [
+  "macOS",
+  "Linux",
+  "Windows"
+ ],
+ "pushed": "2026-12-29",
+ "rule_bytes": 18565,
+ "rule_files": [
+  "AGENTS.md"
+ ],
+ "stars": 52290,
+ "subs": 1,
+ "threads": 4,
+ "url": "https://github.com/roboflow/supervision",
+ "users": 1,
+ "what": "Maps the supervision package layout and Detections design patterns, and requires deprecation windows, docstring and test conventions, changelog entries, and pytest plus pre-commit gates."
+}
