@@ -10,7 +10,7 @@
 <img src="https://img.shields.io/badge/repositories-915-2dd4bf?style=flat-square&amp;labelColor=161b29" alt="repositories: 915">
 <img src="https://img.shields.io/badge/with%20both%20files-83-fbbf24?style=flat-square&amp;labelColor=161b29" alt="with both files: 83">
 <img src="https://img.shields.io/badge/source%20files-re--checked%20weekly-38bdf8?style=flat-square&amp;labelColor=161b29" alt="source files: re-checked weekly">
-<img src="https://img.shields.io/badge/last%20checked-2026--12--30-64748b?style=flat-square&amp;labelColor=161b29" alt="last checked: 2026-12-30"><br>
+<img src="https://img.shields.io/badge/last%20checked-2027--01--01-64748b?style=flat-square&amp;labelColor=161b29" alt="last checked: 2027-01-01"><br>
 <a href="https://www.veilo.dev/resources/agent-rules"><img src="https://img.shields.io/badge/website-browse%20and%20filter-a78bfa?style=flat-square&amp;labelColor=161b29" alt="website: browse and filter"></a>
 <a href="https://www.veilo.dev/go/x?from=repo_rules_top"><img src="https://img.shields.io/badge/follow-%40yanqingbuilds-0f1419?style=flat-square&amp;labelColor=161b29&amp;logo=x" alt="follow: @yanqingbuilds"></a>
 </p>
@@ -36,9 +36,9 @@ npx skills add veilo-dev/awesome-agent-rules
 - **Source files:** each repository's CLAUDE.md and AGENTS.md are re-read about once a week
 - **Each pass checks:** whether the files still exist, whether their content changed, and the repository's licence
 - **Removed automatically:** archived repositories, repositories without recent pushes, and deleted rule files
-- **Current data:** rule versions and repository facts as of 2026-12-30
+- **Current data:** rule versions and repository facts as of 2027-01-01
 
-### 🆕 Newly listed since 2026-12-24
+### 🆕 Newly listed since 2026-12-26
 
 <table>
 <tr>
