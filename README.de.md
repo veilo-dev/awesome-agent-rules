@@ -10,7 +10,7 @@
 <img src="https://img.shields.io/badge/Repositorys-915-2dd4bf?style=flat-square&amp;labelColor=161b29" alt="Repositorys: 915">
 <img src="https://img.shields.io/badge/mit%20beiden%20Dateien-83-fbbf24?style=flat-square&amp;labelColor=161b29" alt="mit beiden Dateien: 83">
 <img src="https://img.shields.io/badge/Quelldateien-w%C3%B6chentlich%20gepr%C3%BCft-38bdf8?style=flat-square&amp;labelColor=161b29" alt="Quelldateien: wöchentlich geprüft">
-<img src="https://img.shields.io/badge/zuletzt%20gepr%C3%BCft-2027--01--01-64748b?style=flat-square&amp;labelColor=161b29" alt="zuletzt geprüft: 2027-01-01"><br>
+<img src="https://img.shields.io/badge/zuletzt%20gepr%C3%BCft-2027--01--02-64748b?style=flat-square&amp;labelColor=161b29" alt="zuletzt geprüft: 2027-01-02"><br>
 <a href="https://www.veilo.dev/resources/agent-rules"><img src="https://img.shields.io/badge/Website-suchen%20und%20filtern-a78bfa?style=flat-square&amp;labelColor=161b29" alt="Website: suchen und filtern"></a>
 <a href="https://www.veilo.dev/go/x?from=repo_rules_top"><img src="https://img.shields.io/badge/folgen-%40yanqingbuilds-0f1419?style=flat-square&amp;labelColor=161b29&amp;logo=x" alt="folgen: @yanqingbuilds"></a>
 </p>
@@ -36,38 +36,38 @@ npx skills add veilo-dev/awesome-agent-rules
 - **Quelldateien:** CLAUDE.md und AGENTS.md jedes Repositorys werden etwa einmal pro Woche neu gelesen
 - **Geprüft wird jedes Mal:** ob die Dateien noch vorhanden sind, ob sich ihr Inhalt geändert hat und welche Lizenz gilt
 - **Automatisch entfernt:** archivierte Repositorys, Repositorys ohne aktuelle Pushes und gelöschte Regeldateien
-- **Aktueller Stand:** Regeln und Repository-Daten vom 2027-01-01
+- **Aktueller Stand:** Regeln und Repository-Daten vom 2027-01-02
 
-### 🆕 Neu aufgenommen seit 2026-12-26
+### 🆕 Neu aufgenommen seit 2026-12-27
 
 <table>
 <tr>
 <td width="25%" valign="top"><a href="https://github.com/openclaw/openclaw"><img src="assets/previews/2001103012935.png" width="190" alt="Vorschau von openclaw/openclaw"></a><br>
 <a href="https://github.com/openclaw/openclaw"><b>openclaw/openclaw</b></a><br>
 <sub>📄 AGENTS.md · TypeScript · 10.3 KB</sub></td>
-<td width="25%" valign="top"><a href="https://github.com/mattpocock/skills"><img src="assets/previews/2001148788086.png" width="190" alt="Vorschau von mattpocock/skills"></a><br>
-<a href="https://github.com/mattpocock/skills"><b>mattpocock/skills</b></a><br>
-<sub>📄 AGENTS.md · Shell · 4.1 KB</sub></td>
-<td width="25%" valign="top"><a href="https://github.com/affaan-m/ECC"><img src="assets/previews/2001136590548.png" width="190" alt="Vorschau von affaan-m/ECC"></a><br>
-<a href="https://github.com/affaan-m/ECC"><b>affaan-m/ECC</b></a><br>
-<sub>📄 CLAUDE.md + AGENTS.md · JavaScript · 17.3 KB</sub></td>
 <td width="25%" valign="top"><a href="https://github.com/deepseek-ai/deepseek-harness"><img src="assets/previews/2001333065091.png" width="190" alt="Vorschau von deepseek-ai/deepseek-harness"></a><br>
 <a href="https://github.com/deepseek-ai/deepseek-harness"><b>deepseek-ai/deepseek-harness</b></a><br>
 <sub>📄 AGENTS.md · TypeScript · 16.1 KB</sub></td>
-</tr>
-<tr>
-<td width="25%" valign="top"><a href="https://github.com/anomalyco/opencode"><img src="assets/previews/200975734319.png" width="190" alt="Vorschau von anomalyco/opencode"></a><br>
-<a href="https://github.com/anomalyco/opencode"><b>anomalyco/opencode</b></a><br>
-<sub>📄 AGENTS.md · Rust · 21.0 KB</sub></td>
 <td width="25%" valign="top"><a href="https://github.com/DietrichGebert/ponytail"><img src="assets/previews/2001266797999.png" width="190" alt="Vorschau von DietrichGebert/ponytail"></a><br>
 <a href="https://github.com/DietrichGebert/ponytail"><b>DietrichGebert/ponytail</b></a><br>
 <sub>📄 AGENTS.md · JavaScript · 2.7 KB</sub></td>
 <td width="25%" valign="top"><a href="https://github.com/stablyai/orca"><img src="assets/previews/2001183888342.png" width="190" alt="Vorschau von stablyai/orca"></a><br>
 <a href="https://github.com/stablyai/orca"><b>stablyai/orca</b></a><br>
 <sub>📄 AGENTS.md · TypeScript · 5.5 KB</sub></td>
+</tr>
+<tr>
 <td width="25%" valign="top"><a href="https://github.com/ultraworkers/claw-code"><img src="assets/previews/2001197021090.png" width="190" alt="Vorschau von ultraworkers/claw-code"></a><br>
 <a href="https://github.com/ultraworkers/claw-code"><b>ultraworkers/claw-code</b></a><br>
 <sub>📄 CLAUDE.md + AGENTS.md · Rust · 7.3 KB</sub></td>
+<td width="25%" valign="top"><a href="https://github.com/huggingface/transformers"><img src="assets/previews/200155220641.png" width="190" alt="Vorschau von huggingface/transformers"></a><br>
+<a href="https://github.com/huggingface/transformers"><b>huggingface/transformers</b></a><br>
+<sub>📄 AGENTS.md · Python · 7.0 KB</sub></td>
+<td width="25%" valign="top"><a href="https://github.com/github/spec-kit"><img src="assets/previews/2001042367133.png" width="190" alt="Vorschau von github/spec-kit"></a><br>
+<a href="https://github.com/github/spec-kit"><b>github/spec-kit</b></a><br>
+<sub>📄 AGENTS.md · Python · 3.9 KB</sub></td>
+<td width="25%" valign="top"><a href="https://github.com/yangshun/tech-interview-handbook"><img src="assets/previews/20062607227.png" width="190" alt="Vorschau von yangshun/tech-interview-handbook"></a><br>
+<a href="https://github.com/yangshun/tech-interview-handbook"><b>yangshun/tech-interview-handbook</b></a><br>
+<sub>📄 AGENTS.md · TypeScript · 4.1 KB</sub></td>
 </tr>
 </table>
 

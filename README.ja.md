@@ -10,7 +10,7 @@
 <img src="https://img.shields.io/badge/%E5%8F%8E%E9%8C%B2%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA-915-2dd4bf?style=flat-square&amp;labelColor=161b29" alt="収録リポジトリ: 915">
 <img src="https://img.shields.io/badge/%E4%B8%A1%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%82%E3%82%8A-83-fbbf24?style=flat-square&amp;labelColor=161b29" alt="両ファイルあり: 83">
 <img src="https://img.shields.io/badge/%E5%85%83%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB-%E6%AF%8E%E9%80%B1%E5%86%8D%E7%A2%BA%E8%AA%8D-38bdf8?style=flat-square&amp;labelColor=161b29" alt="元ファイル: 毎週再確認">
-<img src="https://img.shields.io/badge/%E6%9C%80%E7%B5%82%E7%A2%BA%E8%AA%8D-2027--01--01-64748b?style=flat-square&amp;labelColor=161b29" alt="最終確認: 2027-01-01"><br>
+<img src="https://img.shields.io/badge/%E6%9C%80%E7%B5%82%E7%A2%BA%E8%AA%8D-2027--01--02-64748b?style=flat-square&amp;labelColor=161b29" alt="最終確認: 2027-01-02"><br>
 <a href="https://www.veilo.dev/resources/agent-rules"><img src="https://img.shields.io/badge/%E3%82%A6%E3%82%A7%E3%83%96%E3%82%B5%E3%82%A4%E3%83%88-%E7%B5%9E%E3%82%8A%E8%BE%BC%E3%81%BF%E6%A4%9C%E7%B4%A2-a78bfa?style=flat-square&amp;labelColor=161b29" alt="ウェブサイト: 絞り込み検索"></a>
 <a href="https://www.veilo.dev/go/x?from=repo_rules_top"><img src="https://img.shields.io/badge/%E3%83%95%E3%82%A9%E3%83%AD%E3%83%BC-%40yanqingbuilds-0f1419?style=flat-square&amp;labelColor=161b29&amp;logo=x" alt="フォロー: @yanqingbuilds"></a>
 </p>
@@ -36,38 +36,38 @@ npx skills add veilo-dev/awesome-agent-rules
 - **元ファイル：** 各リポジトリの CLAUDE.md と AGENTS.md をおよそ週 1 回読み直し
 - **毎回の確認内容：** ファイルの有無、内容の変化、リポジトリのライセンス
 - **自動で除外：** アーカイブ済みのリポジトリ、最近プッシュのないリポジトリ、削除されたルールファイル
-- **現在のデータ：** ルールとリポジトリ情報は 2027-01-01 時点
+- **現在のデータ：** ルールとリポジトリ情報は 2027-01-02 時点
 
-### 🆕 2026-12-26 以降の新規収録
+### 🆕 2026-12-27 以降の新規収録
 
 <table>
 <tr>
 <td width="25%" valign="top"><a href="https://github.com/openclaw/openclaw"><img src="assets/previews/2001103012935.png" width="190" alt="openclaw/openclaw のプレビュー"></a><br>
 <a href="https://github.com/openclaw/openclaw"><b>openclaw/openclaw</b></a><br>
 <sub>📄 AGENTS.md · TypeScript · 10.3 KB</sub></td>
-<td width="25%" valign="top"><a href="https://github.com/mattpocock/skills"><img src="assets/previews/2001148788086.png" width="190" alt="mattpocock/skills のプレビュー"></a><br>
-<a href="https://github.com/mattpocock/skills"><b>mattpocock/skills</b></a><br>
-<sub>📄 AGENTS.md · Shell · 4.1 KB</sub></td>
-<td width="25%" valign="top"><a href="https://github.com/affaan-m/ECC"><img src="assets/previews/2001136590548.png" width="190" alt="affaan-m/ECC のプレビュー"></a><br>
-<a href="https://github.com/affaan-m/ECC"><b>affaan-m/ECC</b></a><br>
-<sub>📄 CLAUDE.md + AGENTS.md · JavaScript · 17.3 KB</sub></td>
 <td width="25%" valign="top"><a href="https://github.com/deepseek-ai/deepseek-harness"><img src="assets/previews/2001333065091.png" width="190" alt="deepseek-ai/deepseek-harness のプレビュー"></a><br>
 <a href="https://github.com/deepseek-ai/deepseek-harness"><b>deepseek-ai/deepseek-harness</b></a><br>
 <sub>📄 AGENTS.md · TypeScript · 16.1 KB</sub></td>
-</tr>
-<tr>
-<td width="25%" valign="top"><a href="https://github.com/anomalyco/opencode"><img src="assets/previews/200975734319.png" width="190" alt="anomalyco/opencode のプレビュー"></a><br>
-<a href="https://github.com/anomalyco/opencode"><b>anomalyco/opencode</b></a><br>
-<sub>📄 AGENTS.md · Rust · 21.0 KB</sub></td>
 <td width="25%" valign="top"><a href="https://github.com/DietrichGebert/ponytail"><img src="assets/previews/2001266797999.png" width="190" alt="DietrichGebert/ponytail のプレビュー"></a><br>
 <a href="https://github.com/DietrichGebert/ponytail"><b>DietrichGebert/ponytail</b></a><br>
 <sub>📄 AGENTS.md · JavaScript · 2.7 KB</sub></td>
 <td width="25%" valign="top"><a href="https://github.com/stablyai/orca"><img src="assets/previews/2001183888342.png" width="190" alt="stablyai/orca のプレビュー"></a><br>
 <a href="https://github.com/stablyai/orca"><b>stablyai/orca</b></a><br>
 <sub>📄 AGENTS.md · TypeScript · 5.5 KB</sub></td>
+</tr>
+<tr>
 <td width="25%" valign="top"><a href="https://github.com/ultraworkers/claw-code"><img src="assets/previews/2001197021090.png" width="190" alt="ultraworkers/claw-code のプレビュー"></a><br>
 <a href="https://github.com/ultraworkers/claw-code"><b>ultraworkers/claw-code</b></a><br>
 <sub>📄 CLAUDE.md + AGENTS.md · Rust · 7.3 KB</sub></td>
+<td width="25%" valign="top"><a href="https://github.com/huggingface/transformers"><img src="assets/previews/200155220641.png" width="190" alt="huggingface/transformers のプレビュー"></a><br>
+<a href="https://github.com/huggingface/transformers"><b>huggingface/transformers</b></a><br>
+<sub>📄 AGENTS.md · Python · 7.0 KB</sub></td>
+<td width="25%" valign="top"><a href="https://github.com/github/spec-kit"><img src="assets/previews/2001042367133.png" width="190" alt="github/spec-kit のプレビュー"></a><br>
+<a href="https://github.com/github/spec-kit"><b>github/spec-kit</b></a><br>
+<sub>📄 AGENTS.md · Python · 3.9 KB</sub></td>
+<td width="25%" valign="top"><a href="https://github.com/yangshun/tech-interview-handbook"><img src="assets/previews/20062607227.png" width="190" alt="yangshun/tech-interview-handbook のプレビュー"></a><br>
+<a href="https://github.com/yangshun/tech-interview-handbook"><b>yangshun/tech-interview-handbook</b></a><br>
+<sub>📄 AGENTS.md · TypeScript · 4.1 KB</sub></td>
 </tr>
 </table>
 
